@@ -1,0 +1,39 @@
+field,unit_or_type,definition
+record_id,identifier,Stable identifier within this frozen edition.
+provider,text,Marketplace publishing the source card.
+city,text,Display city from listing title when parsed; otherwise card label. Not field-verified.
+city_display_basis,text,Listing-title or card-label basis for display city.
+city_in_listing_title,text,City wording extracted from the listing title; blank if unresolved.
+city_in_card_label,text,Separate city label printed above the title.
+source_city_labels_differ,boolean,True when normalized title and card city labels differ.
+state,text,State verified between the card label and listing URL.
+state_code,USPS code,Two-letter state abbreviation.
+collection_page_state,text,State page from which the featured card was collected.
+source_card_order,integer,One-based featured-card position on the source page.
+listing_title,text,Factual title identifying the advertised parking listing and visible restrictions.
+listing_url,URL,Listing URL linked by the card. Checkout was not completed.
+source_id,identifier,Join key to the source register.
+source_page_url,URL,Actual state page displaying the rates in this edition.
+checked_date,YYYY-MM-DD,Date source pages were reviewed.
+vehicle_class_as_titled,category,Vehicle class explicitly named in the card title; not a checkout-selected category.
+daily_usd,USD per advertised day,Displayed daily base rate; taxes/fees/precise billing period unknown.
+weekly_usd,USD per advertised week,Displayed weekly base rate; not part of the daily/monthly headline comparison.
+monthly_usd,USD per advertised month,Displayed monthly base rate; exact calendar/billing period and renewal terms unknown.
+currency,ISO currency,USD for all observed rates.
+rate_basis,text,Explains that prices are from the same card without dates or checkout selection.
+headline_included,boolean,Eligible explicit truck-and-trailer title with positive paired rates and no forced-detachment ambiguity.
+exclusion_reasons,semicolon-delimited codes,All exclusion reasons. Categories overlap.
+title_condition_flags,semicolon-delimited codes,Visible title restrictions or city-label discrepancy. Empty does not mean unrestricted.
+rate_from_qualifier_visible,boolean,Whether a from-dollar qualifier was visible on the price card.
+tax_and_fee_inclusion,text,Not established by the source card.
+availability,text,Not independently verified. Displayed space counts are deliberately not analyzed.
+monthly_period_and_renewal,text,Not established by the source card.
+full_access_terms,text,Not established by the source card; visible title flags retained separately.
+sleeping_permission,text,Explicit title prohibition when present; otherwise unknown.
+monthly_to_daily_rate_ratio,daily-charge equivalents,"Monthly divided by daily, rounded to six decimals after exact comparisons."
+first_whole_day_monthly_no_more_than_daily,whole daily charges,Ceiling(monthly/daily). Includes equality.
+first_whole_day_monthly_strictly_cheaper,whole daily charges,Floor(monthly/daily)+1. Equality is excluded.
+monthly_lower_than_14_daily_charges,boolean,Exact monthly <14*daily comparison.
+fourteen_daily_charges_usd,USD,14 times the displayed daily base rate. Not a quoted stay total.
+monthly_lower_than_30_daily_charges,boolean,Exact monthly <30*daily comparison. Does not define a month as 30 days.
+thirty_daily_charges_usd,USD,30 times the displayed daily base rate. Not a quoted stay total.

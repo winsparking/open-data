@@ -1,0 +1,50 @@
+state,matched_listing_count,median_daily_usd,median_monthly_usd,monthly_below_fourteen_daily_count,scope
+Alabama,6,15.0,200.0,4,selected featured listings; not state-market estimate
+Alaska,7,25.0,400.0,4,selected featured listings; not state-market estimate
+Arizona,3,18.0,150.0,3,selected featured listings; not state-market estimate
+Arkansas,7,12.0,150.0,5,selected featured listings; not state-market estimate
+California,6,20.0,192.5,5,selected featured listings; not state-market estimate
+Colorado,6,18.0,225.0,4,selected featured listings; not state-market estimate
+Connecticut,4,20.0,287.5,2,selected featured listings; not state-market estimate
+Delaware,4,23.0,322.5,2,selected featured listings; not state-market estimate
+Florida,2,24.995,323.5,1,selected featured listings; not state-market estimate
+Georgia,2,20.0,225.0,2,selected featured listings; not state-market estimate
+Idaho,7,12.0,150.0,6,selected featured listings; not state-market estimate
+Illinois,6,15.0,150.0,5,selected featured listings; not state-market estimate
+Indiana,7,15.0,150.0,7,selected featured listings; not state-market estimate
+Iowa,7,15.0,200.0,5,selected featured listings; not state-market estimate
+Kansas,7,15.0,150.0,5,selected featured listings; not state-market estimate
+Kentucky,7,15.0,200.0,4,selected featured listings; not state-market estimate
+Louisiana,7,16.0,300.0,1,selected featured listings; not state-market estimate
+Maine,7,22.0,250.0,6,selected featured listings; not state-market estimate
+Maryland,4,22.5,250.0,3,selected featured listings; not state-market estimate
+Massachusetts,4,20.0,200.0,3,selected featured listings; not state-market estimate
+Michigan,5,15.0,200.0,4,selected featured listings; not state-market estimate
+Minnesota,5,15.0,200.0,4,selected featured listings; not state-market estimate
+Mississippi,7,15.0,175.0,4,selected featured listings; not state-market estimate
+Missouri,6,15.0,202.5,5,selected featured listings; not state-market estimate
+Montana,7,15.0,200.0,4,selected featured listings; not state-market estimate
+Nebraska,8,13.775,150.0,7,selected featured listings; not state-market estimate
+Nevada,6,15.0,200.0,5,selected featured listings; not state-market estimate
+New Hampshire,4,25.0,367.5,1,selected featured listings; not state-market estimate
+New Jersey,3,50.0,400.0,3,selected featured listings; not state-market estimate
+New Mexico,8,13.5,137.5,7,selected featured listings; not state-market estimate
+New York,6,17.494999999999997,275.0,2,selected featured listings; not state-market estimate
+North Carolina,4,22.5,200.0,3,selected featured listings; not state-market estimate
+North Dakota,6,15.0,200.0,4,selected featured listings; not state-market estimate
+Ohio,7,15.0,150.0,5,selected featured listings; not state-market estimate
+Oklahoma,5,15.0,250.0,2,selected featured listings; not state-market estimate
+Oregon,4,14.5,145.0,4,selected featured listings; not state-market estimate
+Pennsylvania,6,22.5,312.5,3,selected featured listings; not state-market estimate
+Rhode Island,4,25.0,264.5,3,selected featured listings; not state-market estimate
+South Carolina,5,15.0,150.0,4,selected featured listings; not state-market estimate
+South Dakota,7,15.0,200.0,3,selected featured listings; not state-market estimate
+Tennessee,4,16.5,187.5,2,selected featured listings; not state-market estimate
+Texas,5,15.0,150.0,4,selected featured listings; not state-market estimate
+Utah,7,15.0,150.0,6,selected featured listings; not state-market estimate
+Vermont,2,16.0,225.0,1,selected featured listings; not state-market estimate
+Virginia,6,20.0,262.5,5,selected featured listings; not state-market estimate
+Washington,4,20.0,262.5,2,selected featured listings; not state-market estimate
+West Virginia,7,17.0,180.0,7,selected featured listings; not state-market estimate
+Wisconsin,6,17.5,250.0,2,selected featured listings; not state-market estimate
+Wyoming,8,16.5,202.5,6,selected featured listings; not state-market estimate

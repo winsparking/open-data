@@ -1,0 +1,51 @@
+city,state,population_rank,downtown_hourly_rate_usd,min_hourly_rate_usd,max_hourly_rate_usd,demand_based_pricing,max_time_limit_hours,enforcement_hours,enforced_sundays,pay_by_app_provider,app_convenience_fee_usd,source_url,checked_date
+New York,NY,1,5.50,1.50,5.50,no,15,Varies by posted sign; not in effect Sundays/major holidays,no,ParkNYC (Flowbird),0.20,https://www.nyc.gov/html/dot/html/motorist/parking-rates.shtml,2026-11-05
+Los Angeles,CA,2,,1.00,8.50,yes,,,,ParkMobile,,https://ladotparking.org/parking-meters/faq/,2026-11-05
+Chicago,IL,3,7.00,2.50,7.00,no,,Loop 24/7 ($3.50 9pm-8am); CBD 8am-midnight Mon-Sun; neighborhoods 8am-10pm Mon-Sat (some Sun),yes,ParkChicago,0.35,https://parkchicago.com/rates-hours,2026-11-05
+Houston,TX,4,,,,,10,Mon-Sat 7am-6pm unless posted,no,ParkHouston app; ParkMobile,0,https://www.houstontx.gov/parking/meters.html,2026-11-05
+Phoenix,AZ,5,1.50,1.50,1.50,no,8,8am-10pm daily incl. weekends/holidays,yes,ParkMobile,,https://www.phoenix.gov/administration/departments/streets/requests-services/parking.html,2026-11-05
+Philadelphia,PA,6,4.00,,,,,,,meterUP,0.40,https://philapark.org/2025/06/changes-to-philadelphia-parking-meter-rates-effective-july-1-2025/,2026-11-05
+San Antonio,TX,7,1.80,,,,,Mon-Sat 8am-6pm,no,SAPark,,https://sapark.sanantonio.gov/FAQs-Resources,2026-11-05
+San Diego,CA,8,,,,,,Most Mon-Sat 8am-6pm; Downtown Hospitality Zone/Hillcrest to 8pm,no,Park Smarter,0.35,https://www.sandiego.gov/parking/meterops,2026-11-05
+Dallas,TX,9,1.75,,,yes,,"7am-midnight (uniform, phased in Sep 1-Dec 15 2026)",,,,https://dallascityhall.com/government/citymanager/Documents/FY25-26%20Memos/7%20-%20Adjustment%20of%20On-Street%20Parking%20Rates%20and%20Effective%20Hours.pdf,2026-11-05
+Jacksonville,FL,10,,,,,,,,ParkMobile,0.45,https://www.jacksonville.gov/departments/office-of-public-parking/parkmobile,2026-11-05
+Fort Worth,TX,11,2.00,0.50,3.00,no,10,"Mon-Fri 8am-6pm (CBD, medical district, TCU); West 7th area 10am-10pm",no,FW PARK,,https://www.fortworthtexas.gov/departments/tpw/parking/meters,2026-11-05
+San Jose,CA,12,,,,,4,"Mon-Sat 9am-6pm (majority), except city holidays",no,,,https://www.sanjoseca.gov/your-government/departments-offices/transportation/parking/parking-meters/parking-meter-rates,2026-11-05
+Austin,TX,13,2.00,2.00,5.00,no,10,Downtown Mon-Tue 8am-6pm; Wed-Fri 8am-midnight; Sat 11am-midnight; other districts vary,no,Park ATX,0.40,https://www.austintexas.gov/transportation-public-works/paid-parking,2026-11-05
+Charlotte,NC,14,1.50,1.50,1.50,no,2,Free after 10pm and Sundays,no,ParkMobile,,https://www.charlottenc.gov/files/sharedassets/city/v/1/streets-and-neighborhoods/parking-and-streets/documents/on-street-parking-program_flyer_2025.pdf,2026-11-05
+Columbus,OH,15,,,,,,,,ParkColumbus (ParkMobile),,https://www.columbus.gov/Services/Make-a-Payment/Parking-Kiosks-and-Mobile-Payment,2026-11-05
+Indianapolis,IN,16,2.00,,,,,Mon-Sat 7am-11pm,no,,,https://www.parkindy.info/where-to-park,2026-11-05
+San Francisco,CA,17,,,,yes,4,Most meters Mon-Sat 9am-6pm; hours and rates vary,no,HotSpot; ParkMobile,0.35,https://www.sfmta.com/getting-around/drive-park/parking-meters,2026-11-05
+Seattle,WA,18,,1.00,8.00,yes,,Mon-Sat (morning/afternoon/evening rate periods),,PayByPhone,,https://www.seattle.gov/transportation/projects-and-programs/programs/parking-program/paid-parking-information/street-parking-rates,2026-11-05
+Denver,CO,19,,,,,,Posted on meters,no,PayByPhone,,https://www.denvergov.org/Vehicles-Parking/Parking/Street-Parking,2026-11-05
+Oklahoma City,OK,20,,,,,2,Mon-Fri 8am-6pm,no,Flowbird,,https://www.embarkok.com/parking/on-street-parking,2026-11-05
+Nashville,TN,21,2.00,1.00,6.00,no,10,Displayed on signage,,,,https://www.nashville.gov/departments/transportation/traffic-and-parking/parking/paid-parking,2026-11-05
+Washington,DC,22,2.30,,,yes,,Posted on meters/signs,,,,https://ddot.dc.gov/page/parking-meters,2026-11-05
+El Paso,TX,23,1.00,1.00,1.00,no,4,Downtown Mon-Sat 8am-6pm; Uptown Mon-Sat 8am-3am,no,Park 915,0.45,https://www.elpasotexas.gov/international-bridges/parking-meters,2026-11-05
+Las Vegas,NV,24,,,,,,,,Flowbird; ParkWhiz (QR/NFC),,https://www.lasvegasnevada.gov/Residents/Parking-Transportation/Parking,2026-11-05
+Boston,MA,25,2.00,2.00,3.75,no,,Most meters Mon-Sat 8am-8pm,no,ParkBoston,,https://www.boston.gov/departments/parking-clerk/how-do-parking-meters-work,2026-11-05
+Detroit,MI,26,1.00,1.00,1.00,no,4,Mon-Sat 7am-10pm,no,ParkDetroit,,https://www.parkdetroit.us/faq.html,2026-11-05
+Louisville,KY,27,2.25,2.25,3.35,no,4,Mon-Sat 7am-6pm,no,Passport; Go502; ParkMobile; PayByCell,,https://louisvilleky.gov/government/parking-authority-parc/parking-tips,2026-11-05
+Portland,OR,28,3.20,1.80,3.20,no,,Downtown Mon-Sat 8am-7pm and Sun 1pm-7pm; other districts vary,yes,Parking Kitty,0.65,https://www.portland.gov/transportation/parking/parking-guide,2026-11-05
+Memphis,TN,29,,,,,,,,,,,
+Baltimore,MD,30,,0.50,5.00,yes,,Most meters daytime Mon-Sat; varies by street,no,,,https://www.baltimorecity.gov/parking/our-work/parking-meter-rates-based-on-demand,2026-11-05
+Milwaukee,WI,31,,1.00,2.50,no,10,,no,MKE Park (ParkMobile),0.50,https://city.milwaukee.gov/Parking/ParkingMeters,2026-11-05
+Albuquerque,NM,32,1.00,1.00,1.00,no,,Mon-Sat 7am-6pm,no,,,https://www.cabq.gov/generalservices/parking-management/parking/meter-parking,2026-11-05
+Tucson,AZ,33,1.50,1.50,1.50,no,6,Downtown/Mercado/Main Gate Mon-Sat 8am-7pm,no,GoTucson Parking,,https://www.tucsonaz.gov/Departments/Transportation-Mobility/Park-Tucson,2026-11-05
+Fresno,CA,34,,1.00,1.50,no,10,Most meters Mon-Fri 6am-6pm; event-area meters to 10pm 7 days during events,no,ParkMobile,,https://www.fresno.gov/planning/parking/,2026-11-05
+Sacramento,CA,35,3.00,3.00,6.00,no,,7 days per week incl. holidays (hours vary by location),yes,ParkMobile,0.35,https://www.cityofsacramento.gov/public-works/parking/discounts-parking-rates/parking-meters,2026-11-05
+Atlanta,GA,36,,,,,,,,,,https://www.atlantaga.gov/government/departments/transportation/strategy-and-planning/parking-services/public-parking-management-program,
+Mesa,AZ,37,,,,,,,,,,,
+Kansas City,MO,38,,,,yes,,,,Park KC,,https://www.kcmo.gov/city-hall/departments/public-works/parking/on-street-parking,2026-11-05
+Raleigh,NC,39,1.50,1.50,1.50,no,,Mon-Fri 8am-6pm or 8pm depending on location,no,,,https://raleighnc.gov/transportation/news/new-parking-rates-now-effect,2026-11-05
+Colorado Springs,CO,40,1.50,1.00,1.50,no,,Mon-Sat 8am-8pm; Sun 1pm-8pm,yes,ParkMobile,,https://coloradosprings.gov/parking,2026-11-05
+Omaha,NE,41,1.00,0.50,,no,,Mon-Sat 9am-9pm,no,Park Omaha; ParkMobile,,https://www.parkomaha.com/parking/on-street-metered-parking/,2026-11-05
+Miami,FL,42,,,,,,,,PayByPhone; ParkMobile,0.35,https://www.miamiparking.com/mobile-payment-apps/,2026-11-05
+Virginia Beach,VA,43,,,,no,,"Resort Area 24 hours, 7 days a week, Apr 1-Oct 31 (some blocks year-round)",yes,,,https://pw.virginiabeach.gov/parking/resort-area-parking/parking-meters,2026-11-05
+Long Beach,CA,44,3.00,1.75,3.00,no,3,Downtown Mon-Sat 9am-6pm; Downtown Core 9am-9pm daily,yes,Passport Parking,,https://www.longbeach.gov/parking/meters/,2026-11-05
+Oakland,CA,45,3.50,1.00,4.00,yes,,"Most areas Mon-Sat 8am-6pm, Sun noon-6pm; Lake Merritt Mon-Sat 8am-8pm, Sun noon-8pm",yes,ParkMobile,0.25,https://www.oaklandca.gov/Public-Safety-Streets/Parking-Vehicles/Find-and-Pay-for-Parking,2026-11-05
+Minneapolis,MN,46,,,,,,,,MPLS Parking,,https://www.minneapolismn.gov/getting-around/parking-driving/street-parking-meters/parking-meters/,2026-11-05
+Bakersfield,CA,47,,,,,,,,,,https://www.bakersfieldcity.us/downtown-parking,
+Tulsa,OK,48,,,,no,2,Mon-Fri 8am-5pm,no,ParkMobile,,https://www.cityoftulsa.org/parking/,2026-11-05
+Tampa,FL,49,4.00,2.00,4.00,no,,,,Passport; PayByPhone; ParkMobile; Flowbird,,https://www.tampa.gov/parking/info/parking-hourly-and-daily-rates,2026-11-05
+Arlington,TX,50,,,,,,,,,,,

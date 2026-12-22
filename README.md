@@ -1,39 +1,60 @@
 # Open data on parking, EV charging, jobsites and streets
 
-Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https://chargingnear.me), [JOLT Rents](https://joltrents.com) and [Wins Parking](https://winsparking.com). Built from public records and official sources. Every dataset has a method, checks and limits in its README. License: CC BY 4.0 unless the dataset card says otherwise.
+Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https://chargingnear.me), [JOLT](https://joltrents.com) and [Wins Parking](https://winsparking.com). Built from public records and official sources. Every folder has a README with the method, the checks and the limits. License: CC BY 4.0 unless the folder has its own LICENSE.md.
 
-## In this repository
+## Parking
 
-| Folder | Question it answers | One finding |
+| Dataset | The question | One finding |
 |---|---|---|
+| [us-rest-area-overnight-parking-rules](us-rest-area-overnight-parking-rules) | Can you sleep in your car at a rest area? | You can park overnight in 15 states. 8 ban it |
 | [us-holiday-parking-tickets](us-holiday-parking-tickets) | Do they ticket on Christmas, Thanksgiving or Sundays? | New York City wrote 4,386 tickets on Christmas Day 2025. Cambridge wrote 0 |
+| [us-parking-ticket-fines-by-city](us-parking-ticket-fines-by-city) | What does a parking ticket cost? | An expired meter costs $108 in downtown San Francisco and $15 in Jacksonville |
+| [us-city-parking-meter-rates](us-city-parking-meter-rates) | What do parking meters cost? | The median downtown rate is $2.00 an hour |
+| [us-airport-parking-rates](us-airport-parking-rates) | What does airport parking cost? | The median terminal garage is $30 a day |
+| [us-parking-app-fees](us-parking-app-fees) | What do parking apps charge? | The median fee is $0.35 a session |
+| [us-truck-parking-daily-monthly-rates](us-truck-parking-daily-monthly-rates) | Is monthly truck parking cheaper than daily? | The median is $15 a day and $200 a month |
+| [us-truck-parking-by-state](us-truck-parking-by-state) | Where is truck parking short? | Public rest areas held 11.7% of truck spaces in the 2014 federal count |
+| [parking-qr-code-scam-warnings-global](parking-qr-code-scam-warnings-global) | Where have fake parking QR codes been found? | 125 official warnings in 18 countries |
+| [us-parking-qr-code-scam-warnings](us-parking-qr-code-scam-warnings) | Which U.S. cities have warned drivers? | 22 official U.S. warnings |
+
+## EV charging
+
+| Dataset | The question | One finding |
+|---|---|---|
+| [tesla-superchargers-open-to-non-tesla](tesla-superchargers-open-to-non-tesla) | Which Tesla Superchargers can other EVs use? | 72.7% of U.S. locations are open to other brands |
 | [us-national-park-ev-charging](us-national-park-ev-charging) | Which national parks have EV charging? | 42 of the 63 national parks have no public charging listed |
+| [us-public-ev-charging-stations](us-public-ev-charging-stations) | Where is every public charger? | 85,803 station records |
+| [us-ev-charging-by-state](us-ev-charging-by-state) | Which states have the most chargers? | Vermont leads per person |
+| [us-county-ev-charging-access](us-county-ev-charging-access) | Which counties have no charging? | 788 counties have no public port |
+| [us-ev-fast-charging-nevi-gaps](us-ev-fast-charging-nevi-gaps) | Where are the gaps on U.S. highways? | 954 stretches run more than 50 miles without a fast charger |
+| [us-ev-fast-charging-backup-distances](us-ev-fast-charging-backup-distances) | How far is the next charger if one is down? | 30 locations in the lower 48 are more than 50 miles from another |
+| [us-nacs-fast-chargers](us-nacs-fast-chargers) | Which fast chargers outside Tesla have NACS plugs? | 2,242 stations |
+| [us-airport-ev-charging](us-airport-ev-charging) | Which airports have EV charging? | The 50 busiest, ranked |
+| [tesla-megachargers-us](tesla-megachargers-us) | Where can electric semis charge? | 9 public Tesla Megacharger sites were open on December 8, 2026 |
+| [us-ev-tesla-share-new-fast-charging-ports](us-ev-tesla-share-new-fast-charging-ports) | How much new fast charging is Tesla? | 68.4% in 2022, 31.2% in 2026 through November 12 |
+| [colorado-ev-charging](colorado-ev-charging) | Where can you charge on Colorado highways? | Six highways in driving order |
+
+## Jobsites and construction
+
+| Dataset | The question | One finding |
+|---|---|---|
+| [us-freeze-dates-by-zip](us-freeze-dates-by-zip) | When is the first freeze in my ZIP code? | Chicago usually freezes by November 5 |
 | [us-concrete-pouring-calendar](us-concrete-pouring-calendar) | When can you pour concrete in your city? | Denver gets 151 cold-free days, May 7 to October 4 |
+| [us-data-center-construction-projects](us-data-center-construction-projects) | Where are data centers being built? | 77 projects in 29 states with 43,403 MW planned |
+| [us-jobsite-demand-index](us-jobsite-demand-index) | Which states are building the most? | Virginia ranked first in Q3 2026 |
+| [shipping-container-permit-atlas](shipping-container-permit-atlas) | Do you need a permit for a shipping container? | Rules for 21 cities and counties in five states |
+
+## Cities and streets
+
+| Dataset | The question | One finding |
+|---|---|---|
+| [us-car-break-ins-and-thefts-by-city](us-car-break-ins-and-thefts-by-city) | When and where do car break-ins happen? | 6 PM to midnight holds 36% of break-ins |
 | [us-pothole-repair-times](us-pothole-repair-times) | How long does a city take to close a pothole report? | 1 day in Austin, 9 in Chicago, 350 in Oakland |
+| [commercial-vehicle-overnight-street-parking-rules](commercial-vehicle-overnight-street-parking-rules) | Can you park a work truck on the street overnight? | Weight, size and time limits in 15 cities |
 
-## More datasets on Hugging Face
+## Where else to find it
 
-- [Commercial Vehicle and Work-Truck Street-Parking Rules: 15 U.S. Cities — December 2026](https://huggingface.co/datasets/winsparking/commercial-vehicle-overnight-street-parking-rules)
-- [JOLT Jobsite Demand Index (U.S. States, Q3 2026)](https://huggingface.co/datasets/winsparking/us-jobsite-demand-index)
-- [JOLT U.S. Data Center Construction Projects (Nov 2026)](https://huggingface.co/datasets/winsparking/us-data-center-construction-projects)
-- [Parking QR Code Scam Warnings Worldwide](https://huggingface.co/datasets/winsparking/parking-qr-code-scam-warnings-global)
-- [Shipping Container Permit Atlas: 21 Mountain West Jurisdictions — December 2026](https://huggingface.co/datasets/winsparking/shipping-container-permit-atlas)
-- [Tesla Megacharger and Heavy-Duty EV Truck Charging Sites (U.S.)](https://huggingface.co/datasets/winsparking/tesla-megachargers-us)
-- [Tesla Share of New U.S. DC Fast-Charging Ports by Year](https://huggingface.co/datasets/winsparking/us-ev-tesla-share-new-fast-charging-ports)
-- [U.S. Airport Parking Rates (Top 50 Airports)](https://huggingface.co/datasets/winsparking/us-airport-parking-rates)
-- [U.S. City Parking Meter Rates (50 Largest Cities)](https://huggingface.co/datasets/winsparking/us-city-parking-meter-rates)
-- [U.S. EV Charging by State (Rankings and Monthly Growth)](https://huggingface.co/datasets/winsparking/us-ev-charging-by-state)
-- [U.S. EV Fast Charging Open Data (NEVI Check and Highway Gaps)](https://huggingface.co/datasets/winsparking/us-ev-fast-charging-nevi-gaps)
-- [U.S. EV Fast-Charging Locations: Distance to the Next Listed Site — December 2026](https://huggingface.co/datasets/winsparking/us-ev-fast-charging-backup-distances)
-- [U.S. Parking App Convenience Fees](https://huggingface.co/datasets/winsparking/us-parking-app-fees)
-- [U.S. Parking QR Code Scam Warnings](https://huggingface.co/datasets/winsparking/us-parking-qr-code-scam-warnings)
-- [U.S. Parking Ticket Fines by City (50 Largest Cities)](https://huggingface.co/datasets/winsparking/us-parking-ticket-fines-by-city)
-- [U.S. Public EV Charging Stations](https://huggingface.co/datasets/winsparking/us-public-ev-charging-stations)
-- [U.S. Truck Parking Prices: Daily vs. Monthly Rates — December 2026](https://huggingface.co/datasets/winsparking/us-truck-parking-daily-monthly-rates)
-- [U.S. Truck Parking by State](https://huggingface.co/datasets/winsparking/us-truck-parking-by-state)
-
-## Data hubs
-
+- Hugging Face: https://huggingface.co/winsparking
 - Parking: https://parkgraph.com/data
 - EV charging: https://chargingnear.me/data
 - Containers and jobsites: https://joltrents.com/data/
@@ -43,8 +64,8 @@ Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https:
 
 ```python
 import pandas as pd
-url = "https://raw.githubusercontent.com/winsparking/open-data/main/us-holiday-parking-tickets/holiday_summary.csv"
-print(pd.read_csv(url).query("holiday == 'Christmas Day'")[["city", "tickets_total", "pct_of_normal"]])
+url = "https://raw.githubusercontent.com/winsparking/open-data/main/us-rest-area-overnight-parking-rules/states.csv"
+print(pd.read_csv(url)[["state", "overnight_answer", "time_limit_hours"]])
 ```
 
 Found an error? Open an issue with the row and a source.

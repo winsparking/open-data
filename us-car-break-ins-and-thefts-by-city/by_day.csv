@@ -1,0 +1,211 @@
+city,state,offense,day,reports,share_pct
+Atlanta,GA,Car break-in or theft from vehicle,Monday,797,13.16
+Atlanta,GA,Car break-in or theft from vehicle,Tuesday,736,12.15
+Atlanta,GA,Car break-in or theft from vehicle,Wednesday,794,13.11
+Atlanta,GA,Car break-in or theft from vehicle,Thursday,805,13.29
+Atlanta,GA,Car break-in or theft from vehicle,Friday,1012,16.71
+Atlanta,GA,Car break-in or theft from vehicle,Saturday,989,16.33
+Atlanta,GA,Car break-in or theft from vehicle,Sunday,925,15.27
+Atlanta,GA,Vehicle stolen,Monday,385,14.07
+Atlanta,GA,Vehicle stolen,Tuesday,360,13.15
+Atlanta,GA,Vehicle stolen,Wednesday,399,14.58
+Atlanta,GA,Vehicle stolen,Thursday,379,13.85
+Atlanta,GA,Vehicle stolen,Friday,403,14.72
+Atlanta,GA,Vehicle stolen,Saturday,416,15.2
+Atlanta,GA,Vehicle stolen,Sunday,395,14.43
+Austin,TX,Car break-in or theft from vehicle,Monday,888,12.86
+Austin,TX,Car break-in or theft from vehicle,Tuesday,980,14.19
+Austin,TX,Car break-in or theft from vehicle,Wednesday,980,14.19
+Austin,TX,Car break-in or theft from vehicle,Thursday,940,13.61
+Austin,TX,Car break-in or theft from vehicle,Friday,1074,15.55
+Austin,TX,Car break-in or theft from vehicle,Saturday,1054,15.26
+Austin,TX,Car break-in or theft from vehicle,Sunday,990,14.34
+Austin,TX,Vehicle stolen,Monday,633,14.83
+Austin,TX,Vehicle stolen,Tuesday,563,13.19
+Austin,TX,Vehicle stolen,Wednesday,601,14.08
+Austin,TX,Vehicle stolen,Thursday,584,13.68
+Austin,TX,Vehicle stolen,Friday,594,13.92
+Austin,TX,Vehicle stolen,Saturday,652,15.28
+Austin,TX,Vehicle stolen,Sunday,641,15.02
+Baltimore,MD,Car break-in or theft from vehicle,Monday,569,14.18
+Baltimore,MD,Car break-in or theft from vehicle,Tuesday,567,14.13
+Baltimore,MD,Car break-in or theft from vehicle,Wednesday,605,15.08
+Baltimore,MD,Car break-in or theft from vehicle,Thursday,552,13.76
+Baltimore,MD,Car break-in or theft from vehicle,Friday,593,14.78
+Baltimore,MD,Car break-in or theft from vehicle,Saturday,546,13.61
+Baltimore,MD,Car break-in or theft from vehicle,Sunday,581,14.48
+Baltimore,MD,Vehicle stolen,Monday,641,14.41
+Baltimore,MD,Vehicle stolen,Tuesday,650,14.61
+Baltimore,MD,Vehicle stolen,Wednesday,578,12.99
+Baltimore,MD,Vehicle stolen,Thursday,594,13.35
+Baltimore,MD,Vehicle stolen,Friday,683,15.36
+Baltimore,MD,Vehicle stolen,Saturday,630,14.16
+Baltimore,MD,Vehicle stolen,Sunday,672,15.11
+Charlotte,NC,Car break-in or theft from vehicle,Monday,1237,13.69
+Charlotte,NC,Car break-in or theft from vehicle,Tuesday,1227,13.58
+Charlotte,NC,Car break-in or theft from vehicle,Wednesday,1282,14.19
+Charlotte,NC,Car break-in or theft from vehicle,Thursday,1222,13.53
+Charlotte,NC,Car break-in or theft from vehicle,Friday,1325,14.67
+Charlotte,NC,Car break-in or theft from vehicle,Saturday,1377,15.24
+Charlotte,NC,Car break-in or theft from vehicle,Sunday,1364,15.1
+Charlotte,NC,Vehicle stolen,Monday,811,13.25
+Charlotte,NC,Vehicle stolen,Tuesday,750,12.26
+Charlotte,NC,Vehicle stolen,Wednesday,780,12.75
+Charlotte,NC,Vehicle stolen,Thursday,831,13.58
+Charlotte,NC,Vehicle stolen,Friday,991,16.2
+Charlotte,NC,Vehicle stolen,Saturday,1006,16.44
+Charlotte,NC,Vehicle stolen,Sunday,950,15.53
+Chicago,IL,Car break-in or theft from vehicle,Monday,1392,14.72
+Chicago,IL,Car break-in or theft from vehicle,Tuesday,1374,14.53
+Chicago,IL,Car break-in or theft from vehicle,Wednesday,1421,15.02
+Chicago,IL,Car break-in or theft from vehicle,Thursday,1394,14.74
+Chicago,IL,Car break-in or theft from vehicle,Friday,1444,15.27
+Chicago,IL,Car break-in or theft from vehicle,Saturday,1207,12.76
+Chicago,IL,Car break-in or theft from vehicle,Sunday,1227,12.97
+Chicago,IL,Vehicle stolen,Monday,2236,14.77
+Chicago,IL,Vehicle stolen,Tuesday,2059,13.6
+Chicago,IL,Vehicle stolen,Wednesday,2138,14.12
+Chicago,IL,Vehicle stolen,Thursday,2067,13.66
+Chicago,IL,Vehicle stolen,Friday,2205,14.57
+Chicago,IL,Vehicle stolen,Saturday,2242,14.81
+Chicago,IL,Vehicle stolen,Sunday,2190,14.47
+Dallas,TX,Car break-in or theft from vehicle,Monday,1450,13.55
+Dallas,TX,Car break-in or theft from vehicle,Tuesday,1282,11.98
+Dallas,TX,Car break-in or theft from vehicle,Wednesday,1442,13.47
+Dallas,TX,Car break-in or theft from vehicle,Thursday,1416,13.23
+Dallas,TX,Car break-in or theft from vehicle,Friday,1759,16.43
+Dallas,TX,Car break-in or theft from vehicle,Saturday,1837,17.16
+Dallas,TX,Car break-in or theft from vehicle,Sunday,1518,14.18
+Dallas,TX,Vehicle stolen,Monday,1163,12.61
+Dallas,TX,Vehicle stolen,Tuesday,1259,13.65
+Dallas,TX,Vehicle stolen,Wednesday,1294,14.03
+Dallas,TX,Vehicle stolen,Thursday,1267,13.73
+Dallas,TX,Vehicle stolen,Friday,1438,15.59
+Dallas,TX,Vehicle stolen,Saturday,1508,16.35
+Dallas,TX,Vehicle stolen,Sunday,1297,14.06
+Denver,CO,Car break-in or theft from vehicle,Monday,835,15.18
+Denver,CO,Car break-in or theft from vehicle,Tuesday,748,13.6
+Denver,CO,Car break-in or theft from vehicle,Wednesday,781,14.2
+Denver,CO,Car break-in or theft from vehicle,Thursday,776,14.11
+Denver,CO,Car break-in or theft from vehicle,Friday,857,15.58
+Denver,CO,Car break-in or theft from vehicle,Saturday,760,13.82
+Denver,CO,Car break-in or theft from vehicle,Sunday,743,13.51
+Denver,CO,Vehicle stolen,Monday,784,14.37
+Denver,CO,Vehicle stolen,Tuesday,762,13.97
+Denver,CO,Vehicle stolen,Wednesday,780,14.3
+Denver,CO,Vehicle stolen,Thursday,817,14.97
+Denver,CO,Vehicle stolen,Friday,807,14.79
+Denver,CO,Vehicle stolen,Saturday,811,14.86
+Denver,CO,Vehicle stolen,Sunday,695,12.74
+Detroit,MI,Car break-in or theft from vehicle,Monday,457,12.92
+Detroit,MI,Car break-in or theft from vehicle,Tuesday,397,11.23
+Detroit,MI,Car break-in or theft from vehicle,Wednesday,400,11.31
+Detroit,MI,Car break-in or theft from vehicle,Thursday,416,11.76
+Detroit,MI,Car break-in or theft from vehicle,Friday,549,15.53
+Detroit,MI,Car break-in or theft from vehicle,Saturday,659,18.64
+Detroit,MI,Car break-in or theft from vehicle,Sunday,658,18.61
+Detroit,MI,Vehicle stolen,Monday,946,13.91
+Detroit,MI,Vehicle stolen,Tuesday,913,13.43
+Detroit,MI,Vehicle stolen,Wednesday,981,14.43
+Detroit,MI,Vehicle stolen,Thursday,977,14.37
+Detroit,MI,Vehicle stolen,Friday,1016,14.94
+Detroit,MI,Vehicle stolen,Saturday,963,14.16
+Detroit,MI,Vehicle stolen,Sunday,1003,14.75
+Kansas City,MO,Car break-in or theft from vehicle,Monday,405,12.44
+Kansas City,MO,Car break-in or theft from vehicle,Tuesday,423,13.0
+Kansas City,MO,Car break-in or theft from vehicle,Wednesday,406,12.47
+Kansas City,MO,Car break-in or theft from vehicle,Thursday,387,11.89
+Kansas City,MO,Car break-in or theft from vehicle,Friday,518,15.91
+Kansas City,MO,Car break-in or theft from vehicle,Saturday,593,18.22
+Kansas City,MO,Car break-in or theft from vehicle,Sunday,523,16.07
+Kansas City,MO,Vehicle stolen,Monday,817,14.13
+Kansas City,MO,Vehicle stolen,Tuesday,777,13.43
+Kansas City,MO,Vehicle stolen,Wednesday,784,13.55
+Kansas City,MO,Vehicle stolen,Thursday,780,13.49
+Kansas City,MO,Vehicle stolen,Friday,933,16.13
+Kansas City,MO,Vehicle stolen,Saturday,853,14.75
+Kansas City,MO,Vehicle stolen,Sunday,840,14.52
+Minneapolis,MN,Car break-in or theft from vehicle,Monday,616,14.78
+Minneapolis,MN,Car break-in or theft from vehicle,Tuesday,624,14.97
+Minneapolis,MN,Car break-in or theft from vehicle,Wednesday,605,14.52
+Minneapolis,MN,Car break-in or theft from vehicle,Thursday,627,15.05
+Minneapolis,MN,Car break-in or theft from vehicle,Friday,586,14.06
+Minneapolis,MN,Car break-in or theft from vehicle,Saturday,566,13.58
+Minneapolis,MN,Car break-in or theft from vehicle,Sunday,543,13.03
+Minneapolis,MN,Vehicle stolen,Monday,692,13.91
+Minneapolis,MN,Vehicle stolen,Tuesday,660,13.27
+Minneapolis,MN,Vehicle stolen,Wednesday,659,13.25
+Minneapolis,MN,Vehicle stolen,Thursday,645,12.97
+Minneapolis,MN,Vehicle stolen,Friday,743,14.94
+Minneapolis,MN,Vehicle stolen,Saturday,826,16.61
+Minneapolis,MN,Vehicle stolen,Sunday,749,15.06
+Nashville,TN,Car break-in or theft from vehicle,Monday,907,12.13
+Nashville,TN,Car break-in or theft from vehicle,Tuesday,833,11.14
+Nashville,TN,Car break-in or theft from vehicle,Wednesday,863,11.54
+Nashville,TN,Car break-in or theft from vehicle,Thursday,879,11.76
+Nashville,TN,Car break-in or theft from vehicle,Friday,1427,19.09
+Nashville,TN,Car break-in or theft from vehicle,Saturday,1287,17.22
+Nashville,TN,Car break-in or theft from vehicle,Sunday,1280,17.12
+Nashville,TN,Vehicle stolen,Monday,588,14.35
+Nashville,TN,Vehicle stolen,Tuesday,562,13.72
+Nashville,TN,Vehicle stolen,Wednesday,507,12.37
+Nashville,TN,Vehicle stolen,Thursday,484,11.81
+Nashville,TN,Vehicle stolen,Friday,624,15.23
+Nashville,TN,Vehicle stolen,Saturday,665,16.23
+Nashville,TN,Vehicle stolen,Sunday,667,16.28
+New York,NY,Car break-in or theft from vehicle,Monday,1523,14.22
+New York,NY,Car break-in or theft from vehicle,Tuesday,1559,14.56
+New York,NY,Car break-in or theft from vehicle,Wednesday,1494,13.95
+New York,NY,Car break-in or theft from vehicle,Thursday,1478,13.8
+New York,NY,Car break-in or theft from vehicle,Friday,1576,14.72
+New York,NY,Car break-in or theft from vehicle,Saturday,1535,14.33
+New York,NY,Car break-in or theft from vehicle,Sunday,1545,14.43
+New York,NY,Vehicle stolen,Monday,1879,14.54
+New York,NY,Vehicle stolen,Tuesday,1870,14.47
+New York,NY,Vehicle stolen,Wednesday,2011,15.57
+New York,NY,Vehicle stolen,Thursday,1744,13.5
+New York,NY,Vehicle stolen,Friday,1916,14.83
+New York,NY,Vehicle stolen,Saturday,1684,13.04
+New York,NY,Vehicle stolen,Sunday,1815,14.05
+San Francisco,CA,Car break-in or theft from vehicle,Monday,745,14.04
+San Francisco,CA,Car break-in or theft from vehicle,Tuesday,688,12.96
+San Francisco,CA,Car break-in or theft from vehicle,Wednesday,710,13.38
+San Francisco,CA,Car break-in or theft from vehicle,Thursday,728,13.72
+San Francisco,CA,Car break-in or theft from vehicle,Friday,805,15.17
+San Francisco,CA,Car break-in or theft from vehicle,Saturday,812,15.3
+San Francisco,CA,Car break-in or theft from vehicle,Sunday,819,15.43
+San Francisco,CA,Vehicle stolen,Monday,454,13.82
+San Francisco,CA,Vehicle stolen,Tuesday,477,14.52
+San Francisco,CA,Vehicle stolen,Wednesday,470,14.31
+San Francisco,CA,Vehicle stolen,Thursday,453,13.79
+San Francisco,CA,Vehicle stolen,Friday,521,15.86
+San Francisco,CA,Vehicle stolen,Saturday,435,13.24
+San Francisco,CA,Vehicle stolen,Sunday,475,14.46
+Seattle,WA,Car break-in or theft from vehicle,Monday,1074,12.71
+Seattle,WA,Car break-in or theft from vehicle,Tuesday,1224,14.48
+Seattle,WA,Car break-in or theft from vehicle,Wednesday,1093,12.93
+Seattle,WA,Car break-in or theft from vehicle,Thursday,1222,14.46
+Seattle,WA,Car break-in or theft from vehicle,Friday,1301,15.39
+Seattle,WA,Car break-in or theft from vehicle,Saturday,1263,14.94
+Seattle,WA,Car break-in or theft from vehicle,Sunday,1274,15.08
+Seattle,WA,Vehicle stolen,Monday,796,13.72
+Seattle,WA,Vehicle stolen,Tuesday,846,14.58
+Seattle,WA,Vehicle stolen,Wednesday,823,14.18
+Seattle,WA,Vehicle stolen,Thursday,836,14.41
+Seattle,WA,Vehicle stolen,Friday,840,14.48
+Seattle,WA,Vehicle stolen,Saturday,854,14.72
+Seattle,WA,Vehicle stolen,Sunday,808,13.92
+Washington,DC,Car break-in or theft from vehicle,Monday,819,15.44
+Washington,DC,Car break-in or theft from vehicle,Tuesday,753,14.2
+Washington,DC,Car break-in or theft from vehicle,Wednesday,725,13.67
+Washington,DC,Car break-in or theft from vehicle,Thursday,706,13.31
+Washington,DC,Car break-in or theft from vehicle,Friday,848,15.99
+Washington,DC,Car break-in or theft from vehicle,Saturday,766,14.44
+Washington,DC,Car break-in or theft from vehicle,Sunday,686,12.94
+Washington,DC,Vehicle stolen,Monday,567,14.47
+Washington,DC,Vehicle stolen,Tuesday,545,13.91
+Washington,DC,Vehicle stolen,Wednesday,508,12.97
+Washington,DC,Vehicle stolen,Thursday,528,13.48
+Washington,DC,Vehicle stolen,Friday,626,15.98
+Washington,DC,Vehicle stolen,Saturday,547,13.96
+Washington,DC,Vehicle stolen,Sunday,597,15.24

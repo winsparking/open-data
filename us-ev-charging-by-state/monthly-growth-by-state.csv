@@ -1,0 +1,205 @@
+month,state,state_name,new_stations,new_ports,new_dc_fast_ports,complete_month,note
+2026-09,AL,Alabama,28,78,31,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,AK,Alaska,0,0,0,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,AZ,Arizona,129,361,68,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,AR,Arkansas,40,78,0,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,CA,California,1754,7007,1647,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,CO,Colorado,197,649,130,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,CT,Connecticut,134,348,10,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,DE,Delaware,10,22,10,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,DC,District of Columbia,8,32,6,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,FL,Florida,302,1307,484,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,GA,Georgia,116,500,180,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,HI,Hawaii,21,54,0,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,ID,Idaho,32,107,32,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,IL,Illinois,168,698,318,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,IN,Indiana,63,208,105,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,IA,Iowa,30,83,30,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,KS,Kansas,21,86,8,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,KY,Kentucky,38,112,41,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,LA,Louisiana,10,40,30,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,ME,Maine,25,72,18,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,MD,Maryland,73,319,127,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,MA,Massachusetts,359,1043,153,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,MI,Michigan,124,403,126,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,MN,Minnesota,69,197,102,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,MS,Mississippi,26,84,21,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,MO,Missouri,50,155,59,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,MT,Montana,12,32,10,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,NE,Nebraska,16,74,58,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,NV,Nevada,31,126,22,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,NH,New Hampshire,27,73,30,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,NJ,New Jersey,262,1123,117,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,NM,New Mexico,38,100,42,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,NY,New York,651,3159,311,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,NC,North Carolina,97,348,147,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,ND,North Dakota,4,14,0,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,OH,Ohio,101,283,98,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,OK,Oklahoma,34,138,98,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,OR,Oregon,98,275,94,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,PA,Pennsylvania,148,393,145,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,RI,Rhode Island,30,72,22,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,SC,South Carolina,87,296,80,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,SD,South Dakota,1,2,0,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,TN,Tennessee,54,133,48,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,TX,Texas,280,1168,541,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,UT,Utah,55,272,180,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,VT,Vermont,50,158,28,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,VA,Virginia,131,379,116,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,WA,Washington,298,917,281,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,WV,West Virginia,10,26,5,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,WI,Wisconsin,69,215,78,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-09,WY,Wyoming,8,22,12,yes,"Includes stations AFDC added from June 13 to September 5, 2026, which our sync picked up on September 7, 2026."
+2026-10,AL,Alabama,4,20,6,yes,
+2026-10,AK,Alaska,2,4,0,yes,
+2026-10,AZ,Arizona,46,135,74,yes,
+2026-10,AR,Arkansas,0,0,0,yes,
+2026-10,CA,California,442,1154,395,yes,
+2026-10,CO,Colorado,70,165,40,yes,
+2026-10,CT,Connecticut,51,113,14,yes,
+2026-10,DE,Delaware,2,4,0,yes,
+2026-10,DC,District of Columbia,4,14,8,yes,
+2026-10,FL,Florida,91,283,162,yes,
+2026-10,GA,Georgia,27,70,26,yes,
+2026-10,HI,Hawaii,8,23,5,yes,
+2026-10,ID,Idaho,4,8,0,yes,
+2026-10,IL,Illinois,85,267,156,yes,
+2026-10,IN,Indiana,6,24,12,yes,
+2026-10,IA,Iowa,7,14,4,yes,
+2026-10,KS,Kansas,12,37,14,yes,
+2026-10,KY,Kentucky,11,29,18,yes,
+2026-10,LA,Louisiana,4,12,11,yes,
+2026-10,ME,Maine,11,23,0,yes,
+2026-10,MD,Maryland,15,54,32,yes,
+2026-10,MA,Massachusetts,117,226,22,yes,
+2026-10,MI,Michigan,45,137,69,yes,
+2026-10,MN,Minnesota,19,135,18,yes,
+2026-10,MS,Mississippi,0,0,0,yes,
+2026-10,MO,Missouri,22,44,0,yes,
+2026-10,MT,Montana,0,0,0,yes,
+2026-10,NE,Nebraska,6,8,0,yes,
+2026-10,NV,Nevada,13,44,18,yes,
+2026-10,NH,New Hampshire,2,4,0,yes,
+2026-10,NJ,New Jersey,126,225,45,yes,
+2026-10,NM,New Mexico,7,15,4,yes,
+2026-10,NY,New York,151,684,66,yes,
+2026-10,NC,North Carolina,31,80,23,yes,
+2026-10,ND,North Dakota,0,0,0,yes,
+2026-10,OH,Ohio,18,60,20,yes,
+2026-10,OK,Oklahoma,6,36,28,yes,
+2026-10,OR,Oregon,20,51,24,yes,
+2026-10,PA,Pennsylvania,30,78,35,yes,
+2026-10,RI,Rhode Island,4,6,2,yes,
+2026-10,SC,South Carolina,19,76,28,yes,
+2026-10,SD,South Dakota,3,4,2,yes,
+2026-10,TN,Tennessee,18,56,34,yes,
+2026-10,TX,Texas,118,361,148,yes,
+2026-10,UT,Utah,26,56,10,yes,
+2026-10,VT,Vermont,8,16,10,yes,
+2026-10,VA,Virginia,39,103,41,yes,
+2026-10,WA,Washington,81,206,86,yes,
+2026-10,WV,West Virginia,0,0,0,yes,
+2026-10,WI,Wisconsin,15,44,27,yes,
+2026-10,WY,Wyoming,4,20,16,yes,
+2026-11,AL,Alabama,9,36,24,yes,
+2026-11,AK,Alaska,0,0,0,yes,
+2026-11,AZ,Arizona,23,87,26,yes,
+2026-11,AR,Arkansas,3,28,28,yes,
+2026-11,CA,California,401,830,235,yes,
+2026-11,CO,Colorado,117,256,40,yes,
+2026-11,CT,Connecticut,5,15,0,yes,
+2026-11,DE,Delaware,4,20,8,yes,
+2026-11,DC,District of Columbia,1,2,0,yes,
+2026-11,FL,Florida,36,152,85,yes,
+2026-11,GA,Georgia,21,76,57,yes,
+2026-11,HI,Hawaii,6,11,0,yes,
+2026-11,ID,Idaho,2,8,0,yes,
+2026-11,IL,Illinois,49,220,109,yes,
+2026-11,IN,Indiana,8,32,30,yes,
+2026-11,IA,Iowa,4,12,4,yes,
+2026-11,KS,Kansas,10,47,38,yes,
+2026-11,KY,Kentucky,3,21,2,yes,
+2026-11,LA,Louisiana,0,0,0,yes,
+2026-11,ME,Maine,7,14,0,yes,
+2026-11,MD,Maryland,10,54,46,yes,
+2026-11,MA,Massachusetts,65,168,48,yes,
+2026-11,MI,Michigan,24,103,43,yes,
+2026-11,MN,Minnesota,18,48,22,yes,
+2026-11,MS,Mississippi,1,2,0,yes,
+2026-11,MO,Missouri,4,15,12,yes,
+2026-11,MT,Montana,0,0,0,yes,
+2026-11,NE,Nebraska,1,2,0,yes,
+2026-11,NV,Nevada,4,52,48,yes,
+2026-11,NH,New Hampshire,9,32,24,yes,
+2026-11,NJ,New Jersey,35,152,82,yes,
+2026-11,NM,New Mexico,9,22,0,yes,
+2026-11,NY,New York,85,404,118,yes,
+2026-11,NC,North Carolina,19,67,46,yes,
+2026-11,ND,North Dakota,0,0,0,yes,
+2026-11,OH,Ohio,18,53,21,yes,
+2026-11,OK,Oklahoma,7,42,41,yes,
+2026-11,OR,Oregon,31,65,20,yes,
+2026-11,PA,Pennsylvania,12,48,29,yes,
+2026-11,RI,Rhode Island,6,13,0,yes,
+2026-11,SC,South Carolina,5,12,9,yes,
+2026-11,SD,South Dakota,1,2,2,yes,
+2026-11,TN,Tennessee,51,88,28,yes,
+2026-11,TX,Texas,36,246,222,yes,
+2026-11,UT,Utah,15,55,38,yes,
+2026-11,VT,Vermont,3,9,7,yes,
+2026-11,VA,Virginia,23,82,36,yes,
+2026-11,WA,Washington,51,128,20,yes,
+2026-11,WV,West Virginia,1,8,8,yes,
+2026-11,WI,Wisconsin,3,8,4,yes,
+2026-11,WY,Wyoming,2,4,0,yes,
+2026-12,AL,Alabama,3,12,10,no,Month in progress.
+2026-12,AK,Alaska,0,0,0,no,Month in progress.
+2026-12,AZ,Arizona,29,86,38,no,Month in progress.
+2026-12,AR,Arkansas,1,4,0,no,Month in progress.
+2026-12,CA,California,187,897,283,no,Month in progress.
+2026-12,CO,Colorado,25,90,38,no,Month in progress.
+2026-12,CT,Connecticut,13,24,2,no,Month in progress.
+2026-12,DE,Delaware,8,21,0,no,Month in progress.
+2026-12,DC,District of Columbia,0,0,0,no,Month in progress.
+2026-12,FL,Florida,52,183,124,no,Month in progress.
+2026-12,GA,Georgia,20,71,53,no,Month in progress.
+2026-12,HI,Hawaii,28,58,6,no,Month in progress.
+2026-12,ID,Idaho,2,20,12,no,Month in progress.
+2026-12,IL,Illinois,52,179,163,no,Month in progress.
+2026-12,IN,Indiana,13,27,6,no,Month in progress.
+2026-12,IA,Iowa,53,196,184,no,Month in progress.
+2026-12,KS,Kansas,1,2,0,no,Month in progress.
+2026-12,KY,Kentucky,4,12,10,no,Month in progress.
+2026-12,LA,Louisiana,1,8,8,no,Month in progress.
+2026-12,ME,Maine,15,26,0,no,Month in progress.
+2026-12,MD,Maryland,7,21,11,no,Month in progress.
+2026-12,MA,Massachusetts,61,137,21,no,Month in progress.
+2026-12,MI,Michigan,21,96,48,no,Month in progress.
+2026-12,MN,Minnesota,71,139,5,no,Month in progress.
+2026-12,MS,Mississippi,1,1,0,no,Month in progress.
+2026-12,MO,Missouri,3,16,14,no,Month in progress.
+2026-12,MT,Montana,2,16,16,no,Month in progress.
+2026-12,NE,Nebraska,0,0,0,no,Month in progress.
+2026-12,NV,Nevada,3,11,8,no,Month in progress.
+2026-12,NH,New Hampshire,3,11,8,no,Month in progress.
+2026-12,NJ,New Jersey,56,198,18,no,Month in progress.
+2026-12,NM,New Mexico,15,40,10,no,Month in progress.
+2026-12,NY,New York,55,185,33,no,Month in progress.
+2026-12,NC,North Carolina,40,100,41,no,Month in progress.
+2026-12,ND,North Dakota,1,4,4,no,Month in progress.
+2026-12,OH,Ohio,5,33,10,no,Month in progress.
+2026-12,OK,Oklahoma,2,9,9,no,Month in progress.
+2026-12,OR,Oregon,10,20,6,no,Month in progress.
+2026-12,PA,Pennsylvania,135,253,11,no,Month in progress.
+2026-12,RI,Rhode Island,3,12,0,no,Month in progress.
+2026-12,SC,South Carolina,7,32,32,no,Month in progress.
+2026-12,SD,South Dakota,0,0,0,no,Month in progress.
+2026-12,TN,Tennessee,4,9,5,no,Month in progress.
+2026-12,TX,Texas,60,253,190,no,Month in progress.
+2026-12,UT,Utah,7,26,26,no,Month in progress.
+2026-12,VT,Vermont,11,53,0,no,Month in progress.
+2026-12,VA,Virginia,2,20,16,no,Month in progress.
+2026-12,WA,Washington,38,120,51,no,Month in progress.
+2026-12,WV,West Virginia,0,0,0,no,Month in progress.
+2026-12,WI,Wisconsin,19,40,24,no,Month in progress.
+2026-12,WY,Wyoming,5,10,4,no,Month in progress.

@@ -1,0 +1,55 @@
+event_on,site_id,site_name,city,state,site_kind,change,from,to,description,source_url
+2026-12-07,la-porte-tx,Tesla Megacharger La Porte (Port Houston / Barbours Cut),La Porte,TX,megacharger,status,permit,open,"opened (was Permit filed); correction recorded December 7, 2026: Tesla confirmed the La Porte opening on December 3, 2026",https://x.com/TeslaCharging/status/2128283204406927688
+2026-12-07,riverdale-ut,Tesla Megacharger Riverdale,Riverdale,UT,megacharger,status,open,unconfirmed,"Open → Unconfirmed; correction recorded December 7, 2026: seen on Tesla's map on November 12, 2026 but never in Tesla's public count, so no longer counted as open",https://www.tesla.com/findus
+2026-12-07,ogallala-ne,Tesla Megacharger Ogallala,Ogallala,NE,megacharger,status,open,unconfirmed,"Open → Unconfirmed; correction recorded December 7, 2026: seen on Tesla's map on November 12, 2026 but never in Tesla's public count, so no longer counted as open",https://driveteslacanada.ca/news/tesla-megacharger-network-nearly-doubles/
+2026-12-07,urbandale-ia,Tesla Megacharger Urbandale,Urbandale,IA,megacharger,status,open,unconfirmed,"Open → Unconfirmed; correction recorded December 7, 2026: seen on Tesla's map on November 12, 2026 but never in Tesla's public count, so no longer counted as open",https://www.tesla.com/findus
+2026-12-07,doraville-ga,"Tesla Megacharger Doraville (Amoco, Buford Hwy)",Doraville,GA,megacharger,new,,permit,added to the tracker as Permit filed,https://aca-prod.accela.com/GWINNETT/Cap/CapDetail.aspx?Module=Building&TabName=Building&capID1=26BLD&capID2=00000&capID3=09220&agencyCode=GWINNETT
+2026-12-05,firebaugh-ca,Tesla Megacharger Firebaugh (Panoche Station),Firebaugh,CA,megacharger,new,,permit,added to the tracker as Permit filed,https://www.fresnocountyca.gov/files/sharedassets/county/v/2/public-works-and-planning/development-services/project-routing/cup-3821-routing-package.pdf
+2026-11-30,charlotte-nc,Tesla Megacharger Charlotte,Charlotte,NC,megacharger,new,,open,added to the tracker as Open,https://x.com/TeslaCharging/status/2127561182404137013
+2026-11-23,nrel-347222,WattEV - Oakland (Edgewater),Oakland,CA,hd,status,announced,open,opened (was Announced),https://www.globenewswire.com/news-release/2026/11/23/3408557/0/en/wattev-s-port-of-oakland-charging-depot-and-new-electric-trucks-bring-cost-parity-with-diesel-to-fleets.html
+2026-11-23,nrel-347222,WattEV - Oakland (Edgewater),Oakland,CA,hd,stalls,31,32,stalls 31 → 32,https://www.wattev.com/locations
+2026-11-23,walmart-store-2259-kalispell-mt,Walmart Supercenter #2259,Kalispell,MT,walmart,new,,open,added to the tracker as Open,https://x.com/TheArkeTraveler
+2026-11-17,mesquite-tx,Tesla Megacharger Mesquite,Mesquite,TX,megacharger,new,,open,added to the tracker as Open,https://x.com/TeslaCharging/status/2122858332847534316
+2026-11-12,riverdale-ut,Tesla Megacharger Riverdale,Riverdale,UT,megacharger,new,,open,added to the tracker as Open,https://www.tesla.com/findus
+2026-11-12,ogallala-ne,Tesla Megacharger Ogallala,Ogallala,NE,megacharger,new,,open,added to the tracker as Open,https://www.tesla.com/findus
+2026-11-12,urbandale-ia,Tesla Megacharger Urbandale,Urbandale,IA,megacharger,new,,open,added to the tracker as Open,https://www.tesla.com/findus
+2026-11-10,hodgkins-il,Tesla Megacharger Hodgkins,Hodgkins,IL,megacharger,new,,open,added to the tracker as Open,https://x.com/TeslaCharging/status/2120341189438407066
+2026-11-05,long-beach-ca-fm-harbor,Tesla Megachargers at Forum Mobility FM Harbor,Long Beach,CA,megacharger,new,,open,added to the tracker as Open,https://forummobility.com/news/forum-mobility-announces-first-ultra-fast-mcs-chargers-in-socal-port-gateway-at-fm-harbor/
+2026-10-09,tulare-ca,Tesla Megacharger at Flying J Tulare,Tulare,CA,megacharger,status,construction,open,opened (was Under construction),https://x.com/TeslaCharging/status/2108716128596054097
+2026-10-08,north-las-vegas-nv,Tesla Megacharger at Pilot North Las Vegas,North Las Vegas,NV,megacharger,new,,construction,added to the tracker as Under construction,https://newsroom.pilotcompany.com/pilot-and-tesla-open-first-megacharger-site-announce-three-additional-locations-opening-soon/
+2026-10-08,fort-stockton-tx,Tesla Megacharger at Flying J Fort Stockton,Fort Stockton,TX,megacharger,new,,construction,added to the tracker as Under construction,https://newsroom.pilotcompany.com/pilot-and-tesla-open-first-megacharger-site-announce-three-additional-locations-opening-soon/
+2026-10-08,tulare-ca,Tesla Megacharger at Flying J Tulare,Tulare,CA,megacharger,new,,construction,added to the tracker as Under construction,https://x.com/TeslaCharging/status/2108716128596054097
+2026-10-08,ellabell-ga,Tesla Megacharger at Pilot Ellabell,Ellabell,GA,megacharger,new,,open,added to the tracker as Open,https://newsroom.pilotcompany.com/pilot-and-tesla-open-first-megacharger-site-announce-three-additional-locations-opening-soon/
+2026-10-08,conley-ga,Tesla Megacharger Conley,Conley,GA,megacharger,new,,open,added to the tracker as Open,https://x.com/TeslaCharging/status/2107998299387216160
+2026-10-06,robstown-tx,Tesla Megacharger Robstown,Robstown,TX,megacharger,new,,permit,added to the tracker as Permit filed,
+2026-09-17,oakland-ca-fm-coliseum,Tesla Megacharger at Forum Mobility FM Coliseum,Oakland,CA,megacharger,new,,announced,added to the tracker as Announced,https://www.prnewswire.com/news-releases/forum-mobility-will-bring-additional-30-mw-of-heavy-duty-ev-truck-charging-online-with-four-new-california-depots-cementing-its-position-as-one-of-the-largest-hd-infrastructure-providers-in-the-us-302881287.html
+2026-09-17,oakland-ca-fm-adeline,Tesla Megacharger at Forum Mobility FM Adeline,Oakland,CA,megacharger,new,,announced,added to the tracker as Announced,https://www.prnewswire.com/news-releases/forum-mobility-will-bring-additional-30-mw-of-heavy-duty-ev-truck-charging-online-with-four-new-california-depots-cementing-its-position-as-one-of-the-largest-hd-infrastructure-providers-in-the-us-302881287.html
+2026-09-17,ontario-ca-fm-francis,Tesla Megacharger at Forum Mobility FM Francis,Ontario,CA,megacharger,new,,announced,added to the tracker as Announced,https://www.prnewswire.com/news-releases/forum-mobility-will-bring-additional-30-mw-of-heavy-duty-ev-truck-charging-online-with-four-new-california-depots-cementing-its-position-as-one-of-the-largest-hd-infrastructure-providers-in-the-us-302881287.html
+2026-09-01,nrel-472427,Lake County Visitor Center - NIPSCO/GOEVIN,Hammond,IN,hd,new,,open,added to the tracker as Open,
+2026-08-25,brookshire-tx,Tesla Megacharger Brookshire,Brookshire,TX,megacharger,new,,permit,added to the tracker as Permit filed,
+2026-08-21,vernon-ca,Tesla Megacharger Vernon,Vernon,CA,megacharger,new,,open,added to the tracker as Open,https://x.com/TeslaCharging/status/2090600053253788045
+2026-07-17,bloomington-ca,Tesla Megacharger Bloomington,Bloomington,CA,megacharger,new,,open,added to the tracker as Open,https://x.com/TeslaCharging/status/2078163491354292356
+2026-07-15,cotulla-tx,Tesla Megacharger Cotulla,Cotulla,TX,megacharger,new,,permit,added to the tracker as Permit filed,
+2026-06-18,waco-tx,Tesla Megacharger Waco,Waco,TX,megacharger,new,,permit,added to the tracker as Permit filed,
+2026-06-17,nrel-461553,Texaco Selma,Selma,AL,hd,new,,open,added to the tracker as Open,
+2026-06-17,nrel-461546,Busy Ant,Hope Hull,AL,hd,new,,open,added to the tracker as Open,
+2026-06-17,nrel-461543,City of Doral,Doral,FL,hd,new,,open,added to the tracker as Open,
+2026-06-17,nrel-461541,BP Gas Station Aurora,Aurora,IL,hd,new,,open,added to the tracker as Open,
+2026-05-21,houston-tx,Tesla Megacharger Houston,Houston,TX,megacharger,new,,permit,added to the tracker as Permit filed,
+2026-05-19,laredo-tx,Tesla Megacharger Laredo,Laredo,TX,megacharger,new,,permit,added to the tracker as Permit filed,
+2026-03-13,san-antonio-tx,Tesla Megacharger San Antonio,San Antonio,TX,megacharger,new,,permit,added to the tracker as Permit filed,
+2026-03-01,nrel-461337,PowerStation - Rasor Rd,Baker,CA,hd,new,,open,added to the tracker as Open,
+2025-09-22,nrel-422867,Chevron Prattville,Prattville,AL,hd,new,,open,added to the tracker as Open,
+2025-09-22,nrel-422861,Shell Montgomery Gas Station,Montgomery,AL,hd,new,,open,added to the tracker as Open,
+2025-09-10,la-porte-tx,Tesla Megacharger La Porte (Port Houston / Barbours Cut),La Porte,TX,megacharger,new,,permit,added to the tracker as Permit filed,https://www.tdlr.texas.gov/TABS/Projects/TABS2026000587
+2025-07-01,nrel-428738,Rentschler Chevrolet InCharge DC Fast Charger,Slatington,PA,hd,new,,open,added to the tracker as Open,
+2025-06-24,nrel-450926,EV Edison Charging Hub,Kearny,NJ,hd,new,,open,added to the tracker as Open,
+2025-04-25,nrel-391821,Greenlane Charging Center,Colton,CA,hd,new,,open,added to the tracker as Open,
+2025-01-08,nrel-440889,Tuscan Village,Salem,NH,hd,new,,open,added to the tracker as Open,
+2025-01-06,nrel-440890,Wagon Trail Storage,Eureka,NV,hd,new,,open,added to the tracker as Open,
+2024-06-01,nrel-347229,WattEV - Vernon (Bandini Blvd),Vernon,CA,hd,new,,open,added to the tracker as Open,
+2024-04-01,nrel-347227,WattEV - San Bernardino,San Bernardino,CA,hd,new,,open,added to the tracker as Open,
+2024-04-01,nrel-347220,WattEV - Gardena,Gardena,CA,hd,new,,open,added to the tracker as Open,
+2024-04-01,nrel-347218,WattEV - Bakersfield (HWY65),Bakersfield,CA,hd,new,,open,added to the tracker as Open,
+2023-06-01,nrel-347225,WattEV - Port of Long Beach (Pier A),Long Beach,CA,hd,new,,open,added to the tracker as Open,
+2023-01-04,nrel-440881,Aero Corp,Middletown,PA,hd,new,,open,added to the tracker as Open,

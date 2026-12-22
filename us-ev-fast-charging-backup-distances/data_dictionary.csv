@@ -1,0 +1,67 @@
+file,field,type,unit,definition
+charging_backup_straight_line.csv,site_id,string,none,"Grouped location ID: cnm- plus smallest eligible AFDC ID. A spatial proxy, not a verified property or circuit."
+charging_backup_straight_line.csv,backup_site_id,string,none,Different grouped location selected as the closest eligible analyzed alternative.
+charging_backup_straight_line.csv,origin_record_id,integer,none,AFDC record supplying the selected origin coordinate.
+charging_backup_straight_line.csv,backup_record_id,integer,none,AFDC record supplying the selected alternative coordinate.
+charging_backup_straight_line.csv,origin_latitude,number,degrees,WGS84 source latitude of the selected origin record.
+charging_backup_straight_line.csv,origin_longitude,number,degrees,WGS84 source longitude of the selected origin record.
+charging_backup_straight_line.csv,backup_latitude,number,degrees,WGS84 source latitude of the selected alternative record.
+charging_backup_straight_line.csv,backup_longitude,number,degrees,WGS84 source longitude of the selected alternative record.
+charging_backup_straight_line.csv,straight_line_backup_miles,number,miles,"Minimum spherical great-circle distance across eligible record pairs in different groups, rounded to six decimals. Not road distance."
+charging_backup_straight_line.csv,beyond_10_miles,boolean,none,Unrounded separation is strictly greater than 10 miles.
+charging_backup_straight_line.csv,beyond_25_miles,boolean,none,Unrounded separation is strictly greater than 25 miles.
+charging_backup_straight_line.csv,beyond_50_miles,boolean,none,Unrounded separation is strictly greater than 50 miles.
+charging_backup_straight_line.csv,profile,string,none,Eligibility profile applied to records at both endpoints; see README. Listing does not prove authorization or operation.
+charging_backup_straight_line.csv,source_record_ids,string,none,Semicolon-delimited AFDC record IDs in the origin group.
+charging_backup_straight_line.csv,record_count,integer,records,Number of included AFDC source records in the origin group.
+charging_backup_straight_line.csv,station_names,string,none,"Distinct station names in the origin group, joined by semicolon-space."
+charging_backup_straight_line.csv,addresses,string,none,Distinct source addresses in the origin group.
+charging_backup_straight_line.csv,cities,string,none,Distinct source cities in the origin group.
+charging_backup_straight_line.csv,state,string,none,Source origin-state abbreviation.
+charging_backup_straight_line.csv,latitude,number,degrees,"Median latitude in origin group; used as map display coordinate, not distance endpoint."
+charging_backup_straight_line.csv,longitude,number,degrees,"Median longitude in origin group; used as map display coordinate, not distance endpoint."
+charging_backup_straight_line.csv,networks,string,none,Distinct source network names in the origin group.
+charging_backup_straight_line.csv,dc_fast_ports_reported,number,reported ports,Sum of source DC-fast-port fields in group. Potential overlapping records; not an audited physical-port count.
+charging_backup_straight_line.csv,ccs_ports_reported,number,reported ports,Sum of source CCS-port fields in group; not audited physical ports or vehicle permission.
+charging_backup_straight_line.csv,nacs_ports_reported,number,reported ports,Sum of source NACS-port fields in group; not audited physical ports or vehicle permission.
+charging_backup_straight_line.csv,chademo_ports_reported,number,reported ports,Sum of source CHAdeMO-port fields in group; not audited physical ports.
+charging_backup_straight_line.csv,has_any_listed_24h,boolean,none,At least one group record has source access_24_7=true; not a field observation.
+charging_backup_straight_line.csv,source_sync_min,timestamp,UTC,Earliest last_nrel_sync field in the origin group.
+charging_backup_straight_line.csv,source_sync_max,timestamp,UTC,Latest last_nrel_sync field in the origin group.
+charging_backup_straight_line.csv,max_record_offset_m,number,meters,Farthest group record from the group median coordinate. Initial groups above 1000 m were excluded.
+charging_backup_straight_line.csv,source_url,URL,none,Publisher data and method URL.
+charging_backup_straight_line.csv,snapshot_date,date,YYYY-MM-DD,Frozen source edition date; not a real-time status observation.
+i70_modelled_road_alternatives.csv,site_id,string,none,"Grouped location ID: cnm- plus smallest eligible AFDC ID. A spatial proxy, not a verified property or circuit."
+i70_modelled_road_alternatives.csv,origin_record_id,integer,none,AFDC record supplying the selected origin coordinate.
+i70_modelled_road_alternatives.csv,origin_name,string,none,Corridor source label for sampled origin.
+i70_modelled_road_alternatives.csv,origin_city,string,none,Source city of sampled origin.
+i70_modelled_road_alternatives.csv,origin_station_url,URL,none,ChargingNear.me station page from corridor source.
+i70_modelled_road_alternatives.csv,origin_latitude,number,degrees,WGS84 source latitude of the selected origin record.
+i70_modelled_road_alternatives.csv,origin_longitude,number,degrees,WGS84 source longitude of the selected origin record.
+i70_modelled_road_alternatives.csv,corridor_mile_west_of_i25,number,source miles,Corridor source position west of I-25; not computed alternative distance.
+i70_modelled_road_alternatives.csv,road_distance_m,number,meters,OSRM distance along its preferred driving route to selected alternative.
+i70_modelled_road_alternatives.csv,road_duration_seconds,number,seconds,Modelled OSRM route duration; not observed travel time or live traffic.
+i70_modelled_road_alternatives.csv,backup_site_id,string,none,Different grouped location selected as the closest eligible analyzed alternative.
+i70_modelled_road_alternatives.csv,backup_record_id,integer,none,AFDC record supplying the selected alternative coordinate.
+i70_modelled_road_alternatives.csv,backup_station_name,string,none,Selected alternative station source name.
+i70_modelled_road_alternatives.csv,backup_city,string,none,Selected alternative source city.
+i70_modelled_road_alternatives.csv,backup_state,string,none,Selected alternative source state.
+i70_modelled_road_alternatives.csv,backup_network,string,none,Selected alternative source network.
+i70_modelled_road_alternatives.csv,backup_latitude,number,degrees,WGS84 source latitude of the selected alternative record.
+i70_modelled_road_alternatives.csv,backup_longitude,number,degrees,WGS84 source longitude of the selected alternative record.
+i70_modelled_road_alternatives.csv,backup_ccs_ports,number,reported ports,Source CCS count at selected alternative record; not vehicle permission.
+i70_modelled_road_alternatives.csv,backup_nacs_ports,number,reported ports,Source NACS count at selected alternative record; not vehicle permission.
+i70_modelled_road_alternatives.csv,origin_snap_m,number,meters,OSRM geometric snap distance from requested origin to its road network.
+i70_modelled_road_alternatives.csv,backup_snap_m,number,meters,OSRM geometric snap distance from requested alternative to its road network.
+i70_modelled_road_alternatives.csv,response_file,filename,none,Raw cache JSON supplying selected route; stored in raw/osrm/.
+i70_modelled_road_alternatives.csv,modelled_drive_miles,number,miles,"road_distance_m / 1609.344, rounded to four decimals."
+i70_modelled_road_alternatives.csv,modelled_drive_minutes,number,minutes,"road_duration_seconds / 60, rounded to three decimals."
+i70_modelled_road_alternatives.csv,candidate_records_routed,integer,records,Number of other-group record coordinates submitted for this origin.
+i70_modelled_road_alternatives.csv,nearest_modelled_distance_bound_passed,boolean,none,Untested geometric distance less 500 m of allowed endpoint snapping exceeds best routed distance.
+i70_modelled_road_alternatives.csv,untested_candidate_lower_bound_m,number,meters,Nearest untested source coordinate great-circle distance minus 500 m.
+i70_modelled_road_alternatives.csv,rejected_route_candidates,JSON array,none,Candidates rejected for no route or snap above 250 m; empty for this edition.
+i70_modelled_road_alternatives.csv,response_keys,string,none,Semicolon-delimited raw cache basenames without .json for the origin.
+i70_modelled_road_alternatives.csv,routing_provider,string,none,OSRM provider and routing-profile description.
+i70_modelled_road_alternatives.csv,distance_is_modelled,boolean,none,Always true for road rows.
+i70_modelled_road_alternatives.csv,plug_profile,string,none,Road sample uses any listed DC-fast connector; vehicle compatibility not checked.
+i70_modelled_road_alternatives.csv,source_snapshot,date,YYYY-MM-DD,Frozen station-source edition for road companion.

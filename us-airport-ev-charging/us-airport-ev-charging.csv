@@ -1,0 +1,51 @@
+faa_rank,airport_code,airport_name,city,state,cy2025_boardings,method,public_charging_locations,stations,stations_tagged_airport,stations_within_2_miles,level2_ports,dc_fast_ports,networks,ports_per_million_boardings
+1,ATL,Hartsfield/Jackson Atlanta International,Atlanta,GA,51459786,AFDC facility_type AIRPORT + 2-mile radius,40,134,1,134,313,10,ChargePoint Network; Tesla Destination; Non-Networked; ENVIROSPARK; eVgo Network; FLASH; NOODOE; RIVIAN_WAYPOINTS,6.3
+2,DFW,Dallas-Fort Worth International,Fort Worth,TX,41297009,AFDC facility_type AIRPORT + 2-mile radius,16,21,2,21,70,6,ChargePoint Network; Blink Network; AMPUP; AUTEL; Non-Networked,1.8
+3,ORD,Chicago O'Hare International,Chicago,IL,40680735,AFDC facility_type AIRPORT + 2-mile radius,19,28,3,28,140,142,ChargePoint Network; Non-Networked; Tesla; Blink Network; BP_PULSE; EVMATCH; Tesla Destination; Electrify America; NAYAX_ENERGY; VIALYNK,6.9
+4,DEN,Denver International,Denver,CO,39976695,AFDC facility_type AIRPORT + 2-mile radius,7,47,3,47,91,8,ChargePoint Network; Non-Networked; Electrify America,2.5
+5,LAX,Los Angeles International,Los Angeles,CA,36497303,AFDC facility_type AIRPORT + 2-mile radius,57,106,5,106,556,59,ChargePoint Network; FLO; LOOP; Non-Networked; Tesla Destination; AMPUP; Blink Network; EV Connect; SYNERGEV; AUTEL; BP_PULSE; POWERFLEX; RED_E,16.9
+6,JFK,John F Kennedy International,New York,NY,30792806,2-mile radius,6,9,0,9,16,34,ChargePoint Network; CHARGESMART_EV; Electrify America; REVEL; Tesla,1.6
+7,MCO,Orlando International,Orlando,FL,27999709,2-mile radius,7,7,0,7,46,28,CHARGEUP; ChargePoint Network; Non-Networked; SHELL_RECHARGE; Tesla,2.6
+8,LAS,Harry Reid International,Las Vegas,NV,26531765,2-mile radius,42,55,0,55,211,38,ChargePoint Network; Tesla Destination; EVGATEWAY; Blink Network; Non-Networked; Tesla; FLO; LOOP; RED_E; RIVIAN_ADVENTURE; RIVIAN_WAYPOINTS,9.4
+9,MIA,Miami International,Miami,FL,26450972,2-mile radius,22,45,0,45,94,10,ChargePoint Network; Blink Network; OBE_POWER; ENVIROSPARK; FPLEV; Non-Networked; SWTCH; Tesla,3.9
+10,SFO,San Francisco International,San Francisco International Airport,CA,26251850,AFDC facility_type AIRPORT + 2-mile radius,44,208,2,208,424,75,ChargePoint Network; eVgo Network; Tesla Destination; EVOLV_CHARGING; Non-Networked; Tesla; Blink Network; EPIC_CHARGING; EVGATEWAY; EVRANGE; NOODOE,19
+11,CLT,Charlotte/Douglas International,Charlotte,NC,25873555,2-mile radius,4,15,0,15,31,0,ChargePoint Network; Tesla Destination,1.2
+12,SEA,Seattle-Tacoma International,Seattle,WA,25417071,AFDC facility_type AIRPORT + 2-mile radius,19,31,2,31,185,22,ChargePoint Network; Blink Network; Non-Networked; EV Connect; RED_E; Tesla; Tesla Destination,8.1
+13,PHX,Phoenix Sky Harbor International,Phoenix,AZ,25094817,2-mile radius,9,29,0,29,41,0,ChargePoint Network; Blink Network; Tesla Destination,1.6
+14,EWR,Newark Liberty International,Newark,NJ,23464492,AFDC facility_type AIRPORT + 2-mile radius,18,52,1,52,81,64,ChargePoint Network; Tesla; Blink Network; Tesla Destination; Electrify America; eVgo Network; EVOKE; Non-Networked; TURNONGREEN,6.2
+15,IAH,George Bush Intcntl/Houston,Houston,TX,23265028,2-mile radius,3,3,0,3,4,0,Tesla Destination; UNIVERSAL,0.2
+16,BOS,General Edward Lawrence Logan International,Boston,MA,21021153,AFDC facility_type AIRPORT + 2-mile radius,97,302,3,302,789,40,ChargePoint Network; AMPUP; Non-Networked; Blink Network; Tesla Destination; FLO; LOOP; NOODOE; BP_PULSE; RED_E; SWTCH; XEAL,39.4
+17,MSP,Minneapolis-St Paul International/Wold-Chamberlain,Minneapolis,MN,17488261,AFDC facility_type AIRPORT + 2-mile radius,17,65,2,65,221,0,ChargePoint Network; Tesla Destination; Non-Networked; Blink Network; ZEFNET,12.6
+18,DTW,Detroit Metro Wayne County,Detroit,MI,16294768,2-mile radius,7,13,0,13,22,2,ChargePoint Network; Non-Networked,1.5
+19,LGA,Laguardia,New York,NY,16278532,2-mile radius,32,44,0,44,114,34,ChargePoint Network; Tesla Destination; Electrify America; FLO; EV Connect; Blink Network; EVOKE; LOOP; Non-Networked; Tesla; VIALYNK; WEVO,9.1
+20,FLL,Fort Lauderdale/Hollywood International,Fort Lauderdale,FL,15646752,2-mile radius,18,27,0,27,73,70,ChargePoint Network; Blink Network; BP_PULSE; eVgo Network; LOOP; Tesla; Tesla Destination,9.1
+21,PHL,Philadelphia International,Philadelphia,PA,14779849,2-mile radius,3,6,0,6,14,0,ChargePoint Network; Tesla Destination,0.9
+22,IAD,Washington Dulles International,Dulles,VA,13859569,2-mile radius,12,32,0,32,91,4,ChargePoint Network; EVGATEWAY; Blink Network; eVgo Network; OpConnect,6.9
+23,SLC,Salt Lake City International,Salt Lake City,UT,13429128,2-mile radius,9,11,0,11,30,24,ChargePoint Network; Blink Network; BP_PULSE; Non-Networked; Tesla Destination,4
+24,SAN,San Diego International,San Diego,CA,12675684,AFDC facility_type AIRPORT + 2-mile radius,69,218,1,218,503,115,ChargePoint Network; Blink Network; Tesla Destination; Non-Networked; eVgo Network; ABM; OpConnect; Tesla; DIRT_ROAD; Electrify America; EPIC_CHARGING; EVOLV_CHARGING; LOOP,48.8
+25,BNA,Nashville International,Nashville,TN,12549304,AFDC facility_type AIRPORT + 2-mile radius,8,22,1,22,54,0,ChargePoint Network; Blink Network; ENVIROSPARK; Tesla Destination,4.3
+26,BWI,Baltimore/Washington International Thurgood Marshall,Glen Burnie,MD,12274134,AFDC facility_type AIRPORT + 2-mile radius,18,20,3,20,58,32,ChargePoint Network; SWTCH; Blink Network; LOOP; Tesla Destination; SHELL_RECHARGE,7.3
+27,TPA,Tampa International,Tampa,FL,12110427,AFDC facility_type AIRPORT + 2-mile radius,26,30,3,30,108,29,ChargePoint Network; CHARGEUP; Tesla Destination; Blink Network; Non-Networked; BP_PULSE; CHARGELAB; Electrify America; STAY_N_CHARGE; Tesla,11.3
+28,DCA,Ronald Reagan Washington Ntl,Arlington,VA,12003594,AFDC facility_type AIRPORT + 2-mile radius,44,167,1,167,446,14,ChargePoint Network; Blink Network; Non-Networked; Tesla Destination; eVgo Network; Tesla,38.3
+29,AUS,Austin-Bergstrom International,Austin,TX,10651727,2-mile radius,11,25,0,25,44,22,ChargePoint Network; Tesla; UNIVERSAL,6.2
+30,HNL,Daniel K Inouye International,Honolulu,HI,10430353,AFDC facility_type AIRPORT + 2-mile radius,11,17,1,17,48,8,ChargePoint Network; Non-Networked; OpConnect; Blink Network; EV Connect; Tesla Destination,5.4
+31,MDW,Chicago Midway International,Chicago,IL,9367712,AFDC facility_type AIRPORT + 2-mile radius,6,6,2,6,10,32,NOODOE; FLO; Non-Networked; Tesla; Tesla Destination,4.5
+32,PDX,Portland International,Portland,OR,9054394,2-mile radius,5,6,0,6,14,2,ChargePoint Network; OpConnect; Blink Network; ELECTRIC_ERA,1.8
+33,DAL,Dallas Love Field,Dallas,TX,8151354,2-mile radius,16,25,0,25,65,11,ChargePoint Network; Blink Network; LOOP; ABM; AMPUP; eVgo Network; FORD_CHARGE; Tesla Destination,9.3
+34,RDU,Raleigh-Durham International,Raleigh,NC,7670956,2-mile radius,4,4,0,4,6,22,ChargePoint Network; CIRCLE_K; Electrify America; Tesla,3.7
+35,STL,St Louis Lambert International,St. Louis,MO,7483526,AFDC facility_type AIRPORT + 2-mile radius,7,8,1,8,25,4,ChargePoint Network; Blink Network; Non-Networked; STAY_N_CHARGE; Tesla Destination,3.9
+36,SMF,Sacramento International,Sacramento,CA,6805910,AFDC facility_type AIRPORT + 2-mile radius,3,3,2,3,4,8,Non-Networked; Electrify America,1.8
+37,HOU,William P Hobby,Houston,TX,6790274,AFDC facility_type AIRPORT + 2-mile radius,8,9,1,9,10,59,ChargePoint Network; Tesla Destination; BP_PULSE; GRAVITI_ENERGY; Non-Networked; Tesla; UNIVERSAL,10.2
+38,SJU,Luis Munoz Marin International,San Juan,PR,6658037,not covered: our station data is the 50 states and DC,,,,,,,,
+39,MSY,Louis Armstrong New Orleans International,Kenner,LA,6221146,none found,0,0,0,0,0,0,,0
+40,MCI,Kansas City International,Kansas City,MO,5613974,2-mile radius,6,60,0,60,111,2,ChargePoint Network; AMPUP,20.1
+41,SNA,John Wayne/Orange County,Santa Ana,CA,5521729,2-mile radius,103,296,0,296,624,88,ChargePoint Network; LOOP; Tesla Destination; Blink Network; Tesla; AMPUP; Non-Networked; ABM; eVgo Network; EVOLV_CHARGING; FLO; GO_TO_U; SWTCH; VIALYNK,128.9
+42,RSW,Southwest Florida International,Fort Myers,FL,5504420,2-mile radius,3,6,0,6,8,0,ChargePoint Network; CHARGEUP,1.5
+43,SJC,Mineta San Jose International,San Jose,CA,5257421,AFDC facility_type AIRPORT + 2-mile radius,78,173,2,173,406,68,ChargePoint Network; Tesla Destination; Non-Networked; Blink Network; Electrify America; Tesla; ABM; CHAEVI; eVgo Network; EVOLV_CHARGING; TURNONGREEN,90.2
+44,SAT,San Antonio International,San Antonio,TX,5237816,2-mile radius,12,26,0,26,46,8,ChargePoint Network; Non-Networked; EV Connect; FORD_CHARGE; LOOP,10.3
+45,IND,Indianapolis International,Indianapolis,IN,5221447,AFDC facility_type AIRPORT + 2-mile radius,3,3,1,3,12,16,Non-Networked; Tesla,5.4
+46,CLE,Cleveland-Hopkins International,Cleveland,OH,4855943,2-mile radius,2,2,0,2,2,1,ChargePoint Network; FLO,0.6
+47,PIT,Pittsburgh International,Pittsburgh,PA,4792035,AFDC facility_type AIRPORT + 2-mile radius,6,6,1,6,8,7,Non-Networked; ChargePoint Network; eVgo Network; FLO; Tesla Destination,3.1
+48,OAK,Oakland San Francisco Bay,Oakland,CA,4532494,AFDC facility_type AIRPORT + 2-mile radius,16,34,4,34,78,3,ChargePoint Network; Non-Networked; Blink Network; Electrify America; Tesla Destination,17.9
+49,CMH,John Glenn Columbus International,Columbus,OH,4396625,2-mile radius,6,26,0,26,48,3,ChargePoint Network; Blink Network,11.6
+50,CVG,Cincinnati/Northern Kentucky International,Hebron,KY,4366865,AFDC facility_type AIRPORT + 2-mile radius,6,6,1,6,20,2,NOODOE; CHARGELAB; LOOP; Non-Networked; Tesla Destination,5

@@ -1,0 +1,361 @@
+city,state,offense,month,reports
+Atlanta,GA,Car break-in or theft from vehicle,1,450
+Atlanta,GA,Car break-in or theft from vehicle,2,436
+Atlanta,GA,Car break-in or theft from vehicle,3,555
+Atlanta,GA,Car break-in or theft from vehicle,4,529
+Atlanta,GA,Car break-in or theft from vehicle,5,625
+Atlanta,GA,Car break-in or theft from vehicle,6,544
+Atlanta,GA,Car break-in or theft from vehicle,7,549
+Atlanta,GA,Car break-in or theft from vehicle,8,451
+Atlanta,GA,Car break-in or theft from vehicle,9,456
+Atlanta,GA,Car break-in or theft from vehicle,10,523
+Atlanta,GA,Car break-in or theft from vehicle,11,452
+Atlanta,GA,Car break-in or theft from vehicle,12,488
+Atlanta,GA,Vehicle stolen,1,250
+Atlanta,GA,Vehicle stolen,2,204
+Atlanta,GA,Vehicle stolen,3,227
+Atlanta,GA,Vehicle stolen,4,246
+Atlanta,GA,Vehicle stolen,5,283
+Atlanta,GA,Vehicle stolen,6,279
+Atlanta,GA,Vehicle stolen,7,251
+Atlanta,GA,Vehicle stolen,8,183
+Atlanta,GA,Vehicle stolen,9,239
+Atlanta,GA,Vehicle stolen,10,239
+Atlanta,GA,Vehicle stolen,11,168
+Atlanta,GA,Vehicle stolen,12,168
+Austin,TX,Car break-in or theft from vehicle,1,820
+Austin,TX,Car break-in or theft from vehicle,2,571
+Austin,TX,Car break-in or theft from vehicle,3,544
+Austin,TX,Car break-in or theft from vehicle,4,494
+Austin,TX,Car break-in or theft from vehicle,5,574
+Austin,TX,Car break-in or theft from vehicle,6,564
+Austin,TX,Car break-in or theft from vehicle,7,586
+Austin,TX,Car break-in or theft from vehicle,8,580
+Austin,TX,Car break-in or theft from vehicle,9,563
+Austin,TX,Car break-in or theft from vehicle,10,583
+Austin,TX,Car break-in or theft from vehicle,11,497
+Austin,TX,Car break-in or theft from vehicle,12,530
+Austin,TX,Vehicle stolen,1,436
+Austin,TX,Vehicle stolen,2,310
+Austin,TX,Vehicle stolen,3,389
+Austin,TX,Vehicle stolen,4,369
+Austin,TX,Vehicle stolen,5,305
+Austin,TX,Vehicle stolen,6,368
+Austin,TX,Vehicle stolen,7,402
+Austin,TX,Vehicle stolen,8,387
+Austin,TX,Vehicle stolen,9,322
+Austin,TX,Vehicle stolen,10,346
+Austin,TX,Vehicle stolen,11,320
+Austin,TX,Vehicle stolen,12,314
+Baltimore,MD,Car break-in or theft from vehicle,1,281
+Baltimore,MD,Car break-in or theft from vehicle,2,227
+Baltimore,MD,Car break-in or theft from vehicle,3,296
+Baltimore,MD,Car break-in or theft from vehicle,4,281
+Baltimore,MD,Car break-in or theft from vehicle,5,324
+Baltimore,MD,Car break-in or theft from vehicle,6,355
+Baltimore,MD,Car break-in or theft from vehicle,7,378
+Baltimore,MD,Car break-in or theft from vehicle,8,385
+Baltimore,MD,Car break-in or theft from vehicle,9,409
+Baltimore,MD,Car break-in or theft from vehicle,10,424
+Baltimore,MD,Car break-in or theft from vehicle,11,358
+Baltimore,MD,Car break-in or theft from vehicle,12,295
+Baltimore,MD,Vehicle stolen,1,337
+Baltimore,MD,Vehicle stolen,2,338
+Baltimore,MD,Vehicle stolen,3,409
+Baltimore,MD,Vehicle stolen,4,432
+Baltimore,MD,Vehicle stolen,5,394
+Baltimore,MD,Vehicle stolen,6,342
+Baltimore,MD,Vehicle stolen,7,320
+Baltimore,MD,Vehicle stolen,8,409
+Baltimore,MD,Vehicle stolen,9,378
+Baltimore,MD,Vehicle stolen,10,364
+Baltimore,MD,Vehicle stolen,11,366
+Baltimore,MD,Vehicle stolen,12,359
+Charlotte,NC,Car break-in or theft from vehicle,1,820
+Charlotte,NC,Car break-in or theft from vehicle,2,615
+Charlotte,NC,Car break-in or theft from vehicle,3,818
+Charlotte,NC,Car break-in or theft from vehicle,4,675
+Charlotte,NC,Car break-in or theft from vehicle,5,731
+Charlotte,NC,Car break-in or theft from vehicle,6,848
+Charlotte,NC,Car break-in or theft from vehicle,7,782
+Charlotte,NC,Car break-in or theft from vehicle,8,727
+Charlotte,NC,Car break-in or theft from vehicle,9,797
+Charlotte,NC,Car break-in or theft from vehicle,10,801
+Charlotte,NC,Car break-in or theft from vehicle,11,730
+Charlotte,NC,Car break-in or theft from vehicle,12,690
+Charlotte,NC,Vehicle stolen,1,533
+Charlotte,NC,Vehicle stolen,2,474
+Charlotte,NC,Vehicle stolen,3,549
+Charlotte,NC,Vehicle stolen,4,476
+Charlotte,NC,Vehicle stolen,5,565
+Charlotte,NC,Vehicle stolen,6,592
+Charlotte,NC,Vehicle stolen,7,564
+Charlotte,NC,Vehicle stolen,8,545
+Charlotte,NC,Vehicle stolen,9,451
+Charlotte,NC,Vehicle stolen,10,472
+Charlotte,NC,Vehicle stolen,11,497
+Charlotte,NC,Vehicle stolen,12,401
+Chicago,IL,Car break-in or theft from vehicle,1,512
+Chicago,IL,Car break-in or theft from vehicle,2,456
+Chicago,IL,Car break-in or theft from vehicle,3,640
+Chicago,IL,Car break-in or theft from vehicle,4,733
+Chicago,IL,Car break-in or theft from vehicle,5,749
+Chicago,IL,Car break-in or theft from vehicle,6,809
+Chicago,IL,Car break-in or theft from vehicle,7,967
+Chicago,IL,Car break-in or theft from vehicle,8,964
+Chicago,IL,Car break-in or theft from vehicle,9,1021
+Chicago,IL,Car break-in or theft from vehicle,10,993
+Chicago,IL,Car break-in or theft from vehicle,11,816
+Chicago,IL,Car break-in or theft from vehicle,12,799
+Chicago,IL,Vehicle stolen,1,1200
+Chicago,IL,Vehicle stolen,2,1034
+Chicago,IL,Vehicle stolen,3,1127
+Chicago,IL,Vehicle stolen,4,1146
+Chicago,IL,Vehicle stolen,5,1196
+Chicago,IL,Vehicle stolen,6,1272
+Chicago,IL,Vehicle stolen,7,1443
+Chicago,IL,Vehicle stolen,8,1378
+Chicago,IL,Vehicle stolen,9,1270
+Chicago,IL,Vehicle stolen,10,1490
+Chicago,IL,Vehicle stolen,11,1269
+Chicago,IL,Vehicle stolen,12,1312
+Dallas,TX,Car break-in or theft from vehicle,1,823
+Dallas,TX,Car break-in or theft from vehicle,2,789
+Dallas,TX,Car break-in or theft from vehicle,3,770
+Dallas,TX,Car break-in or theft from vehicle,4,749
+Dallas,TX,Car break-in or theft from vehicle,5,826
+Dallas,TX,Car break-in or theft from vehicle,6,914
+Dallas,TX,Car break-in or theft from vehicle,7,888
+Dallas,TX,Car break-in or theft from vehicle,8,1138
+Dallas,TX,Car break-in or theft from vehicle,9,948
+Dallas,TX,Car break-in or theft from vehicle,10,979
+Dallas,TX,Car break-in or theft from vehicle,11,839
+Dallas,TX,Car break-in or theft from vehicle,12,1041
+Dallas,TX,Vehicle stolen,1,890
+Dallas,TX,Vehicle stolen,2,851
+Dallas,TX,Vehicle stolen,3,830
+Dallas,TX,Vehicle stolen,4,831
+Dallas,TX,Vehicle stolen,5,795
+Dallas,TX,Vehicle stolen,6,782
+Dallas,TX,Vehicle stolen,7,699
+Dallas,TX,Vehicle stolen,8,606
+Dallas,TX,Vehicle stolen,9,695
+Dallas,TX,Vehicle stolen,10,791
+Dallas,TX,Vehicle stolen,11,710
+Dallas,TX,Vehicle stolen,12,746
+Denver,CO,Car break-in or theft from vehicle,1,448
+Denver,CO,Car break-in or theft from vehicle,2,436
+Denver,CO,Car break-in or theft from vehicle,3,378
+Denver,CO,Car break-in or theft from vehicle,4,429
+Denver,CO,Car break-in or theft from vehicle,5,440
+Denver,CO,Car break-in or theft from vehicle,6,410
+Denver,CO,Car break-in or theft from vehicle,7,464
+Denver,CO,Car break-in or theft from vehicle,8,469
+Denver,CO,Car break-in or theft from vehicle,9,477
+Denver,CO,Car break-in or theft from vehicle,10,536
+Denver,CO,Car break-in or theft from vehicle,11,508
+Denver,CO,Car break-in or theft from vehicle,12,505
+Denver,CO,Vehicle stolen,1,622
+Denver,CO,Vehicle stolen,2,443
+Denver,CO,Vehicle stolen,3,469
+Denver,CO,Vehicle stolen,4,424
+Denver,CO,Vehicle stolen,5,516
+Denver,CO,Vehicle stolen,6,394
+Denver,CO,Vehicle stolen,7,489
+Denver,CO,Vehicle stolen,8,434
+Denver,CO,Vehicle stolen,9,417
+Denver,CO,Vehicle stolen,10,414
+Denver,CO,Vehicle stolen,11,425
+Denver,CO,Vehicle stolen,12,409
+Detroit,MI,Car break-in or theft from vehicle,1,251
+Detroit,MI,Car break-in or theft from vehicle,2,212
+Detroit,MI,Car break-in or theft from vehicle,3,214
+Detroit,MI,Car break-in or theft from vehicle,4,238
+Detroit,MI,Car break-in or theft from vehicle,5,323
+Detroit,MI,Car break-in or theft from vehicle,6,370
+Detroit,MI,Car break-in or theft from vehicle,7,375
+Detroit,MI,Car break-in or theft from vehicle,8,379
+Detroit,MI,Car break-in or theft from vehicle,9,316
+Detroit,MI,Car break-in or theft from vehicle,10,342
+Detroit,MI,Car break-in or theft from vehicle,11,296
+Detroit,MI,Car break-in or theft from vehicle,12,220
+Detroit,MI,Vehicle stolen,1,552
+Detroit,MI,Vehicle stolen,2,447
+Detroit,MI,Vehicle stolen,3,519
+Detroit,MI,Vehicle stolen,4,538
+Detroit,MI,Vehicle stolen,5,661
+Detroit,MI,Vehicle stolen,6,670
+Detroit,MI,Vehicle stolen,7,796
+Detroit,MI,Vehicle stolen,8,638
+Detroit,MI,Vehicle stolen,9,505
+Detroit,MI,Vehicle stolen,10,533
+Detroit,MI,Vehicle stolen,11,507
+Detroit,MI,Vehicle stolen,12,433
+Kansas City,MO,Car break-in or theft from vehicle,1,220
+Kansas City,MO,Car break-in or theft from vehicle,2,169
+Kansas City,MO,Car break-in or theft from vehicle,3,310
+Kansas City,MO,Car break-in or theft from vehicle,4,338
+Kansas City,MO,Car break-in or theft from vehicle,5,255
+Kansas City,MO,Car break-in or theft from vehicle,6,246
+Kansas City,MO,Car break-in or theft from vehicle,7,271
+Kansas City,MO,Car break-in or theft from vehicle,8,352
+Kansas City,MO,Car break-in or theft from vehicle,9,304
+Kansas City,MO,Car break-in or theft from vehicle,10,291
+Kansas City,MO,Car break-in or theft from vehicle,11,276
+Kansas City,MO,Car break-in or theft from vehicle,12,223
+Kansas City,MO,Vehicle stolen,1,508
+Kansas City,MO,Vehicle stolen,2,518
+Kansas City,MO,Vehicle stolen,3,611
+Kansas City,MO,Vehicle stolen,4,520
+Kansas City,MO,Vehicle stolen,5,508
+Kansas City,MO,Vehicle stolen,6,460
+Kansas City,MO,Vehicle stolen,7,566
+Kansas City,MO,Vehicle stolen,8,510
+Kansas City,MO,Vehicle stolen,9,418
+Kansas City,MO,Vehicle stolen,10,427
+Kansas City,MO,Vehicle stolen,11,360
+Kansas City,MO,Vehicle stolen,12,378
+Minneapolis,MN,Car break-in or theft from vehicle,1,357
+Minneapolis,MN,Car break-in or theft from vehicle,2,242
+Minneapolis,MN,Car break-in or theft from vehicle,3,270
+Minneapolis,MN,Car break-in or theft from vehicle,4,279
+Minneapolis,MN,Car break-in or theft from vehicle,5,384
+Minneapolis,MN,Car break-in or theft from vehicle,6,449
+Minneapolis,MN,Car break-in or theft from vehicle,7,405
+Minneapolis,MN,Car break-in or theft from vehicle,8,412
+Minneapolis,MN,Car break-in or theft from vehicle,9,362
+Minneapolis,MN,Car break-in or theft from vehicle,10,427
+Minneapolis,MN,Car break-in or theft from vehicle,11,318
+Minneapolis,MN,Car break-in or theft from vehicle,12,262
+Minneapolis,MN,Vehicle stolen,1,407
+Minneapolis,MN,Vehicle stolen,2,385
+Minneapolis,MN,Vehicle stolen,3,408
+Minneapolis,MN,Vehicle stolen,4,390
+Minneapolis,MN,Vehicle stolen,5,431
+Minneapolis,MN,Vehicle stolen,6,366
+Minneapolis,MN,Vehicle stolen,7,467
+Minneapolis,MN,Vehicle stolen,8,501
+Minneapolis,MN,Vehicle stolen,9,397
+Minneapolis,MN,Vehicle stolen,10,559
+Minneapolis,MN,Vehicle stolen,11,324
+Minneapolis,MN,Vehicle stolen,12,339
+Nashville,TN,Car break-in or theft from vehicle,1,1039
+Nashville,TN,Car break-in or theft from vehicle,2,574
+Nashville,TN,Car break-in or theft from vehicle,3,534
+Nashville,TN,Car break-in or theft from vehicle,4,438
+Nashville,TN,Car break-in or theft from vehicle,5,583
+Nashville,TN,Car break-in or theft from vehicle,6,733
+Nashville,TN,Car break-in or theft from vehicle,7,657
+Nashville,TN,Car break-in or theft from vehicle,8,515
+Nashville,TN,Car break-in or theft from vehicle,9,647
+Nashville,TN,Car break-in or theft from vehicle,10,662
+Nashville,TN,Car break-in or theft from vehicle,11,497
+Nashville,TN,Car break-in or theft from vehicle,12,597
+Nashville,TN,Vehicle stolen,1,446
+Nashville,TN,Vehicle stolen,2,318
+Nashville,TN,Vehicle stolen,3,379
+Nashville,TN,Vehicle stolen,4,413
+Nashville,TN,Vehicle stolen,5,476
+Nashville,TN,Vehicle stolen,6,391
+Nashville,TN,Vehicle stolen,7,375
+Nashville,TN,Vehicle stolen,8,251
+Nashville,TN,Vehicle stolen,9,288
+Nashville,TN,Vehicle stolen,10,277
+Nashville,TN,Vehicle stolen,11,227
+Nashville,TN,Vehicle stolen,12,256
+New York,NY,Car break-in or theft from vehicle,1,847
+New York,NY,Car break-in or theft from vehicle,2,758
+New York,NY,Car break-in or theft from vehicle,3,797
+New York,NY,Car break-in or theft from vehicle,4,859
+New York,NY,Car break-in or theft from vehicle,5,862
+New York,NY,Car break-in or theft from vehicle,6,873
+New York,NY,Car break-in or theft from vehicle,7,1037
+New York,NY,Car break-in or theft from vehicle,8,1016
+New York,NY,Car break-in or theft from vehicle,9,1031
+New York,NY,Car break-in or theft from vehicle,10,999
+New York,NY,Car break-in or theft from vehicle,11,902
+New York,NY,Car break-in or theft from vehicle,12,729
+New York,NY,Vehicle stolen,1,861
+New York,NY,Vehicle stolen,2,818
+New York,NY,Vehicle stolen,3,986
+New York,NY,Vehicle stolen,4,1174
+New York,NY,Vehicle stolen,5,1200
+New York,NY,Vehicle stolen,6,1228
+New York,NY,Vehicle stolen,7,1343
+New York,NY,Vehicle stolen,8,1288
+New York,NY,Vehicle stolen,9,1099
+New York,NY,Vehicle stolen,10,1090
+New York,NY,Vehicle stolen,11,966
+New York,NY,Vehicle stolen,12,866
+San Francisco,CA,Car break-in or theft from vehicle,1,524
+San Francisco,CA,Car break-in or theft from vehicle,2,479
+San Francisco,CA,Car break-in or theft from vehicle,3,483
+San Francisco,CA,Car break-in or theft from vehicle,4,439
+San Francisco,CA,Car break-in or theft from vehicle,5,458
+San Francisco,CA,Car break-in or theft from vehicle,6,473
+San Francisco,CA,Car break-in or theft from vehicle,7,447
+San Francisco,CA,Car break-in or theft from vehicle,8,443
+San Francisco,CA,Car break-in or theft from vehicle,9,387
+San Francisco,CA,Car break-in or theft from vehicle,10,353
+San Francisco,CA,Car break-in or theft from vehicle,11,432
+San Francisco,CA,Car break-in or theft from vehicle,12,389
+San Francisco,CA,Vehicle stolen,1,358
+San Francisco,CA,Vehicle stolen,2,303
+San Francisco,CA,Vehicle stolen,3,292
+San Francisco,CA,Vehicle stolen,4,245
+San Francisco,CA,Vehicle stolen,5,282
+San Francisco,CA,Vehicle stolen,6,269
+San Francisco,CA,Vehicle stolen,7,263
+San Francisco,CA,Vehicle stolen,8,276
+San Francisco,CA,Vehicle stolen,9,273
+San Francisco,CA,Vehicle stolen,10,252
+San Francisco,CA,Vehicle stolen,11,235
+San Francisco,CA,Vehicle stolen,12,237
+Seattle,WA,Car break-in or theft from vehicle,1,725
+Seattle,WA,Car break-in or theft from vehicle,2,491
+Seattle,WA,Car break-in or theft from vehicle,3,619
+Seattle,WA,Car break-in or theft from vehicle,4,660
+Seattle,WA,Car break-in or theft from vehicle,5,770
+Seattle,WA,Car break-in or theft from vehicle,6,631
+Seattle,WA,Car break-in or theft from vehicle,7,672
+Seattle,WA,Car break-in or theft from vehicle,8,822
+Seattle,WA,Car break-in or theft from vehicle,9,748
+Seattle,WA,Car break-in or theft from vehicle,10,886
+Seattle,WA,Car break-in or theft from vehicle,11,684
+Seattle,WA,Car break-in or theft from vehicle,12,743
+Seattle,WA,Vehicle stolen,1,489
+Seattle,WA,Vehicle stolen,2,382
+Seattle,WA,Vehicle stolen,3,442
+Seattle,WA,Vehicle stolen,4,417
+Seattle,WA,Vehicle stolen,5,518
+Seattle,WA,Vehicle stolen,6,501
+Seattle,WA,Vehicle stolen,7,535
+Seattle,WA,Vehicle stolen,8,613
+Seattle,WA,Vehicle stolen,9,458
+Seattle,WA,Vehicle stolen,10,569
+Seattle,WA,Vehicle stolen,11,432
+Seattle,WA,Vehicle stolen,12,447
+Washington,DC,Car break-in or theft from vehicle,1,456
+Washington,DC,Car break-in or theft from vehicle,2,436
+Washington,DC,Car break-in or theft from vehicle,3,486
+Washington,DC,Car break-in or theft from vehicle,4,520
+Washington,DC,Car break-in or theft from vehicle,5,511
+Washington,DC,Car break-in or theft from vehicle,6,548
+Washington,DC,Car break-in or theft from vehicle,7,566
+Washington,DC,Car break-in or theft from vehicle,8,475
+Washington,DC,Car break-in or theft from vehicle,9,378
+Washington,DC,Car break-in or theft from vehicle,10,278
+Washington,DC,Car break-in or theft from vehicle,11,331
+Washington,DC,Car break-in or theft from vehicle,12,318
+Washington,DC,Vehicle stolen,1,406
+Washington,DC,Vehicle stolen,2,405
+Washington,DC,Vehicle stolen,3,395
+Washington,DC,Vehicle stolen,4,440
+Washington,DC,Vehicle stolen,5,418
+Washington,DC,Vehicle stolen,6,361
+Washington,DC,Vehicle stolen,7,358
+Washington,DC,Vehicle stolen,8,312
+Washington,DC,Vehicle stolen,9,188
+Washington,DC,Vehicle stolen,10,192
+Washington,DC,Vehicle stolen,11,216
+Washington,DC,Vehicle stolen,12,227

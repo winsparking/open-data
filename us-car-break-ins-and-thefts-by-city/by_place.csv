@@ -1,0 +1,63 @@
+city,state,offense,place,reports,share_pct
+Atlanta,GA,Car break-in or theft from vehicle,Parking lot or garage,2547,42.04
+Atlanta,GA,Car break-in or theft from vehicle,Street or alley,1487,24.55
+Atlanta,GA,Car break-in or theft from vehicle,"Home, driveway or apartment property",1306,21.56
+Atlanta,GA,Car break-in or theft from vehicle,Other or not specific,718,11.85
+Atlanta,GA,Vehicle stolen,"Home, driveway or apartment property",1191,43.51
+Atlanta,GA,Vehicle stolen,Parking lot or garage,700,25.58
+Atlanta,GA,Vehicle stolen,Street or alley,497,18.16
+Atlanta,GA,Vehicle stolen,Other or not specific,349,12.75
+Austin,TX,Car break-in or theft from vehicle,Parking lot or garage,2872,41.59
+Austin,TX,Car break-in or theft from vehicle,"Home, driveway or apartment property",1914,27.72
+Austin,TX,Car break-in or theft from vehicle,Other or not specific,1569,22.72
+Austin,TX,Car break-in or theft from vehicle,Street or alley,551,7.98
+Austin,TX,Vehicle stolen,Parking lot or garage,1714,40.16
+Austin,TX,Vehicle stolen,"Home, driveway or apartment property",1333,31.23
+Austin,TX,Vehicle stolen,Street or alley,843,19.75
+Austin,TX,Vehicle stolen,Other or not specific,378,8.86
+Baltimore,MD,Car break-in or theft from vehicle,Street or alley,2870,71.52
+Baltimore,MD,Car break-in or theft from vehicle,"Home, driveway or apartment property",975,24.3
+Baltimore,MD,Car break-in or theft from vehicle,Other or not specific,168,4.19
+Baltimore,MD,Vehicle stolen,Street or alley,2761,62.07
+Baltimore,MD,Vehicle stolen,"Home, driveway or apartment property",1449,32.58
+Baltimore,MD,Vehicle stolen,Other or not specific,238,5.35
+Charlotte,NC,Car break-in or theft from vehicle,"Home, driveway or apartment property",5085,56.29
+Charlotte,NC,Car break-in or theft from vehicle,Other or not specific,3465,38.36
+Charlotte,NC,Car break-in or theft from vehicle,Street or alley,456,5.05
+Charlotte,NC,Car break-in or theft from vehicle,Parking lot or garage,28,0.31
+Charlotte,NC,Vehicle stolen,"Home, driveway or apartment property",4166,68.08
+Charlotte,NC,Vehicle stolen,Other or not specific,1438,23.5
+Charlotte,NC,Vehicle stolen,Street or alley,509,8.32
+Charlotte,NC,Vehicle stolen,Parking lot or garage,6,0.1
+Chicago,IL,Car break-in or theft from vehicle,Street or alley,6387,67.52
+Chicago,IL,Car break-in or theft from vehicle,Parking lot or garage,1419,15.0
+Chicago,IL,Car break-in or theft from vehicle,Other or not specific,1081,11.43
+Chicago,IL,Car break-in or theft from vehicle,"Home, driveway or apartment property",572,6.05
+Chicago,IL,Vehicle stolen,Street or alley,11452,75.66
+Chicago,IL,Vehicle stolen,Parking lot or garage,1344,8.88
+Chicago,IL,Vehicle stolen,Other or not specific,1204,7.95
+Chicago,IL,Vehicle stolen,"Home, driveway or apartment property",1137,7.51
+Dallas,TX,Car break-in or theft from vehicle,Parking lot or garage,6198,57.9
+Dallas,TX,Car break-in or theft from vehicle,Other or not specific,2139,19.98
+Dallas,TX,Car break-in or theft from vehicle,"Home, driveway or apartment property",1315,12.29
+Dallas,TX,Car break-in or theft from vehicle,Street or alley,1052,9.83
+Dallas,TX,Vehicle stolen,Parking lot or garage,4376,47.43
+Dallas,TX,Vehicle stolen,Other or not specific,1769,19.17
+Dallas,TX,Vehicle stolen,"Home, driveway or apartment property",1687,18.29
+Dallas,TX,Vehicle stolen,Street or alley,1394,15.11
+Nashville,TN,Car break-in or theft from vehicle,Parking lot or garage,4641,62.08
+Nashville,TN,Car break-in or theft from vehicle,"Home, driveway or apartment property",1559,20.85
+Nashville,TN,Car break-in or theft from vehicle,Street or alley,879,11.76
+Nashville,TN,Car break-in or theft from vehicle,Other or not specific,397,5.31
+Nashville,TN,Vehicle stolen,Parking lot or garage,2278,55.6
+Nashville,TN,Vehicle stolen,"Home, driveway or apartment property",1071,26.14
+Nashville,TN,Vehicle stolen,Street or alley,478,11.67
+Nashville,TN,Vehicle stolen,Other or not specific,270,6.59
+New York,NY,Car break-in or theft from vehicle,Street or alley,8629,80.57
+New York,NY,Car break-in or theft from vehicle,"Home, driveway or apartment property",1076,10.05
+New York,NY,Car break-in or theft from vehicle,Other or not specific,587,5.48
+New York,NY,Car break-in or theft from vehicle,Parking lot or garage,418,3.9
+New York,NY,Vehicle stolen,Street or alley,10993,85.09
+New York,NY,Vehicle stolen,"Home, driveway or apartment property",1112,8.61
+New York,NY,Vehicle stolen,Parking lot or garage,434,3.36
+New York,NY,Vehicle stolen,Other or not specific,380,2.94

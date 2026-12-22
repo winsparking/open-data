@@ -1,0 +1,673 @@
+city,state,offense,hour_24,hour,reports,share_pct
+Atlanta,GA,Car break-in or theft from vehicle,0,12 AM,386,6.37
+Atlanta,GA,Car break-in or theft from vehicle,1,1 AM,209,3.45
+Atlanta,GA,Car break-in or theft from vehicle,2,2 AM,188,3.1
+Atlanta,GA,Car break-in or theft from vehicle,3,3 AM,162,2.67
+Atlanta,GA,Car break-in or theft from vehicle,4,4 AM,141,2.33
+Atlanta,GA,Car break-in or theft from vehicle,5,5 AM,140,2.31
+Atlanta,GA,Car break-in or theft from vehicle,6,6 AM,109,1.8
+Atlanta,GA,Car break-in or theft from vehicle,7,7 AM,106,1.75
+Atlanta,GA,Car break-in or theft from vehicle,8,8 AM,145,2.39
+Atlanta,GA,Car break-in or theft from vehicle,9,9 AM,163,2.69
+Atlanta,GA,Car break-in or theft from vehicle,10,10 AM,195,3.22
+Atlanta,GA,Car break-in or theft from vehicle,11,11 AM,238,3.93
+Atlanta,GA,Car break-in or theft from vehicle,12,12 PM,241,3.98
+Atlanta,GA,Car break-in or theft from vehicle,13,1 PM,207,3.42
+Atlanta,GA,Car break-in or theft from vehicle,14,2 PM,221,3.65
+Atlanta,GA,Car break-in or theft from vehicle,15,3 PM,290,4.79
+Atlanta,GA,Car break-in or theft from vehicle,16,4 PM,310,5.12
+Atlanta,GA,Car break-in or theft from vehicle,17,5 PM,327,5.4
+Atlanta,GA,Car break-in or theft from vehicle,18,6 PM,380,6.27
+Atlanta,GA,Car break-in or theft from vehicle,19,7 PM,377,6.22
+Atlanta,GA,Car break-in or theft from vehicle,20,8 PM,389,6.42
+Atlanta,GA,Car break-in or theft from vehicle,21,9 PM,379,6.26
+Atlanta,GA,Car break-in or theft from vehicle,22,10 PM,429,7.08
+Atlanta,GA,Car break-in or theft from vehicle,23,11 PM,326,5.38
+Atlanta,GA,Vehicle stolen,0,12 AM,160,5.85
+Atlanta,GA,Vehicle stolen,1,1 AM,113,4.13
+Atlanta,GA,Vehicle stolen,2,2 AM,98,3.58
+Atlanta,GA,Vehicle stolen,3,3 AM,97,3.54
+Atlanta,GA,Vehicle stolen,4,4 AM,85,3.11
+Atlanta,GA,Vehicle stolen,5,5 AM,68,2.48
+Atlanta,GA,Vehicle stolen,6,6 AM,60,2.19
+Atlanta,GA,Vehicle stolen,7,7 AM,60,2.19
+Atlanta,GA,Vehicle stolen,8,8 AM,82,3.0
+Atlanta,GA,Vehicle stolen,9,9 AM,79,2.89
+Atlanta,GA,Vehicle stolen,10,10 AM,82,3.0
+Atlanta,GA,Vehicle stolen,11,11 AM,95,3.47
+Atlanta,GA,Vehicle stolen,12,12 PM,88,3.22
+Atlanta,GA,Vehicle stolen,13,1 PM,82,3.0
+Atlanta,GA,Vehicle stolen,14,2 PM,90,3.29
+Atlanta,GA,Vehicle stolen,15,3 PM,109,3.98
+Atlanta,GA,Vehicle stolen,16,4 PM,134,4.9
+Atlanta,GA,Vehicle stolen,17,5 PM,150,5.48
+Atlanta,GA,Vehicle stolen,18,6 PM,143,5.22
+Atlanta,GA,Vehicle stolen,19,7 PM,160,5.85
+Atlanta,GA,Vehicle stolen,20,8 PM,193,7.05
+Atlanta,GA,Vehicle stolen,21,9 PM,189,6.91
+Atlanta,GA,Vehicle stolen,22,10 PM,168,6.14
+Atlanta,GA,Vehicle stolen,23,11 PM,152,5.55
+Austin,TX,Car break-in or theft from vehicle,0,12 AM,671,9.72
+Austin,TX,Car break-in or theft from vehicle,1,1 AM,293,4.24
+Austin,TX,Car break-in or theft from vehicle,2,2 AM,287,4.16
+Austin,TX,Car break-in or theft from vehicle,3,3 AM,273,3.95
+Austin,TX,Car break-in or theft from vehicle,4,4 AM,190,2.75
+Austin,TX,Car break-in or theft from vehicle,5,5 AM,120,1.74
+Austin,TX,Car break-in or theft from vehicle,6,6 AM,108,1.56
+Austin,TX,Car break-in or theft from vehicle,7,7 AM,126,1.82
+Austin,TX,Car break-in or theft from vehicle,8,8 AM,157,2.27
+Austin,TX,Car break-in or theft from vehicle,9,9 AM,182,2.64
+Austin,TX,Car break-in or theft from vehicle,10,10 AM,183,2.65
+Austin,TX,Car break-in or theft from vehicle,11,11 AM,213,3.08
+Austin,TX,Car break-in or theft from vehicle,12,12 PM,436,6.31
+Austin,TX,Car break-in or theft from vehicle,13,1 PM,256,3.71
+Austin,TX,Car break-in or theft from vehicle,14,2 PM,259,3.75
+Austin,TX,Car break-in or theft from vehicle,15,3 PM,271,3.92
+Austin,TX,Car break-in or theft from vehicle,16,4 PM,304,4.4
+Austin,TX,Car break-in or theft from vehicle,17,5 PM,320,4.63
+Austin,TX,Car break-in or theft from vehicle,18,6 PM,361,5.23
+Austin,TX,Car break-in or theft from vehicle,19,7 PM,340,4.92
+Austin,TX,Car break-in or theft from vehicle,20,8 PM,383,5.55
+Austin,TX,Car break-in or theft from vehicle,21,9 PM,359,5.2
+Austin,TX,Car break-in or theft from vehicle,22,10 PM,463,6.7
+Austin,TX,Car break-in or theft from vehicle,23,11 PM,351,5.08
+Austin,TX,Vehicle stolen,0,12 AM,214,5.01
+Austin,TX,Vehicle stolen,1,1 AM,145,3.4
+Austin,TX,Vehicle stolen,2,2 AM,123,2.88
+Austin,TX,Vehicle stolen,3,3 AM,112,2.62
+Austin,TX,Vehicle stolen,4,4 AM,102,2.39
+Austin,TX,Vehicle stolen,5,5 AM,72,1.69
+Austin,TX,Vehicle stolen,6,6 AM,107,2.51
+Austin,TX,Vehicle stolen,7,7 AM,183,4.29
+Austin,TX,Vehicle stolen,8,8 AM,224,5.25
+Austin,TX,Vehicle stolen,9,9 AM,224,5.25
+Austin,TX,Vehicle stolen,10,10 AM,196,4.59
+Austin,TX,Vehicle stolen,11,11 AM,185,4.33
+Austin,TX,Vehicle stolen,12,12 PM,221,5.18
+Austin,TX,Vehicle stolen,13,1 PM,155,3.63
+Austin,TX,Vehicle stolen,14,2 PM,128,3.0
+Austin,TX,Vehicle stolen,15,3 PM,197,4.62
+Austin,TX,Vehicle stolen,16,4 PM,194,4.55
+Austin,TX,Vehicle stolen,17,5 PM,214,5.01
+Austin,TX,Vehicle stolen,18,6 PM,207,4.85
+Austin,TX,Vehicle stolen,19,7 PM,193,4.52
+Austin,TX,Vehicle stolen,20,8 PM,214,5.01
+Austin,TX,Vehicle stolen,21,9 PM,236,5.53
+Austin,TX,Vehicle stolen,22,10 PM,237,5.55
+Austin,TX,Vehicle stolen,23,11 PM,185,4.33
+Baltimore,MD,Car break-in or theft from vehicle,0,12 AM,231,5.76
+Baltimore,MD,Car break-in or theft from vehicle,1,1 AM,116,2.89
+Baltimore,MD,Car break-in or theft from vehicle,2,2 AM,123,3.07
+Baltimore,MD,Car break-in or theft from vehicle,3,3 AM,100,2.49
+Baltimore,MD,Car break-in or theft from vehicle,4,4 AM,93,2.32
+Baltimore,MD,Car break-in or theft from vehicle,5,5 AM,85,2.12
+Baltimore,MD,Car break-in or theft from vehicle,6,6 AM,62,1.54
+Baltimore,MD,Car break-in or theft from vehicle,7,7 AM,96,2.39
+Baltimore,MD,Car break-in or theft from vehicle,8,8 AM,103,2.57
+Baltimore,MD,Car break-in or theft from vehicle,9,9 AM,87,2.17
+Baltimore,MD,Car break-in or theft from vehicle,10,10 AM,94,2.34
+Baltimore,MD,Car break-in or theft from vehicle,11,11 AM,109,2.72
+Baltimore,MD,Car break-in or theft from vehicle,12,12 PM,130,3.24
+Baltimore,MD,Car break-in or theft from vehicle,13,1 PM,96,2.39
+Baltimore,MD,Car break-in or theft from vehicle,14,2 PM,140,3.49
+Baltimore,MD,Car break-in or theft from vehicle,15,3 PM,181,4.51
+Baltimore,MD,Car break-in or theft from vehicle,16,4 PM,209,5.21
+Baltimore,MD,Car break-in or theft from vehicle,17,5 PM,274,6.83
+Baltimore,MD,Car break-in or theft from vehicle,18,6 PM,317,7.9
+Baltimore,MD,Car break-in or theft from vehicle,19,7 PM,267,6.65
+Baltimore,MD,Car break-in or theft from vehicle,20,8 PM,315,7.85
+Baltimore,MD,Car break-in or theft from vehicle,21,9 PM,300,7.48
+Baltimore,MD,Car break-in or theft from vehicle,22,10 PM,283,7.05
+Baltimore,MD,Car break-in or theft from vehicle,23,11 PM,202,5.03
+Baltimore,MD,Vehicle stolen,0,12 AM,242,5.44
+Baltimore,MD,Vehicle stolen,1,1 AM,177,3.98
+Baltimore,MD,Vehicle stolen,2,2 AM,125,2.81
+Baltimore,MD,Vehicle stolen,3,3 AM,108,2.43
+Baltimore,MD,Vehicle stolen,4,4 AM,94,2.11
+Baltimore,MD,Vehicle stolen,5,5 AM,88,1.98
+Baltimore,MD,Vehicle stolen,6,6 AM,74,1.66
+Baltimore,MD,Vehicle stolen,7,7 AM,94,2.11
+Baltimore,MD,Vehicle stolen,8,8 AM,120,2.7
+Baltimore,MD,Vehicle stolen,9,9 AM,125,2.81
+Baltimore,MD,Vehicle stolen,10,10 AM,102,2.29
+Baltimore,MD,Vehicle stolen,11,11 AM,118,2.65
+Baltimore,MD,Vehicle stolen,12,12 PM,178,4.0
+Baltimore,MD,Vehicle stolen,13,1 PM,115,2.59
+Baltimore,MD,Vehicle stolen,14,2 PM,134,3.01
+Baltimore,MD,Vehicle stolen,15,3 PM,204,4.59
+Baltimore,MD,Vehicle stolen,16,4 PM,203,4.56
+Baltimore,MD,Vehicle stolen,17,5 PM,272,6.12
+Baltimore,MD,Vehicle stolen,18,6 PM,292,6.56
+Baltimore,MD,Vehicle stolen,19,7 PM,314,7.06
+Baltimore,MD,Vehicle stolen,20,8 PM,341,7.67
+Baltimore,MD,Vehicle stolen,21,9 PM,341,7.67
+Baltimore,MD,Vehicle stolen,22,10 PM,324,7.28
+Baltimore,MD,Vehicle stolen,23,11 PM,263,5.91
+Chicago,IL,Car break-in or theft from vehicle,0,12 AM,650,6.87
+Chicago,IL,Car break-in or theft from vehicle,1,1 AM,309,3.27
+Chicago,IL,Car break-in or theft from vehicle,2,2 AM,306,3.24
+Chicago,IL,Car break-in or theft from vehicle,3,3 AM,334,3.53
+Chicago,IL,Car break-in or theft from vehicle,4,4 AM,254,2.69
+Chicago,IL,Car break-in or theft from vehicle,5,5 AM,262,2.77
+Chicago,IL,Car break-in or theft from vehicle,6,6 AM,339,3.58
+Chicago,IL,Car break-in or theft from vehicle,7,7 AM,314,3.32
+Chicago,IL,Car break-in or theft from vehicle,8,8 AM,341,3.61
+Chicago,IL,Car break-in or theft from vehicle,9,9 AM,347,3.67
+Chicago,IL,Car break-in or theft from vehicle,10,10 AM,362,3.83
+Chicago,IL,Car break-in or theft from vehicle,11,11 AM,317,3.35
+Chicago,IL,Car break-in or theft from vehicle,12,12 PM,400,4.23
+Chicago,IL,Car break-in or theft from vehicle,13,1 PM,318,3.36
+Chicago,IL,Car break-in or theft from vehicle,14,2 PM,338,3.57
+Chicago,IL,Car break-in or theft from vehicle,15,3 PM,393,4.15
+Chicago,IL,Car break-in or theft from vehicle,16,4 PM,392,4.14
+Chicago,IL,Car break-in or theft from vehicle,17,5 PM,500,5.29
+Chicago,IL,Car break-in or theft from vehicle,18,6 PM,503,5.32
+Chicago,IL,Car break-in or theft from vehicle,19,7 PM,573,6.06
+Chicago,IL,Car break-in or theft from vehicle,20,8 PM,504,5.33
+Chicago,IL,Car break-in or theft from vehicle,21,9 PM,478,5.05
+Chicago,IL,Car break-in or theft from vehicle,22,10 PM,522,5.52
+Chicago,IL,Car break-in or theft from vehicle,23,11 PM,403,4.26
+Chicago,IL,Vehicle stolen,0,12 AM,1083,7.15
+Chicago,IL,Vehicle stolen,1,1 AM,599,3.96
+Chicago,IL,Vehicle stolen,2,2 AM,536,3.54
+Chicago,IL,Vehicle stolen,3,3 AM,513,3.39
+Chicago,IL,Vehicle stolen,4,4 AM,418,2.76
+Chicago,IL,Vehicle stolen,5,5 AM,385,2.54
+Chicago,IL,Vehicle stolen,6,6 AM,408,2.7
+Chicago,IL,Vehicle stolen,7,7 AM,411,2.72
+Chicago,IL,Vehicle stolen,8,8 AM,478,3.16
+Chicago,IL,Vehicle stolen,9,9 AM,502,3.32
+Chicago,IL,Vehicle stolen,10,10 AM,500,3.3
+Chicago,IL,Vehicle stolen,11,11 AM,402,2.66
+Chicago,IL,Vehicle stolen,12,12 PM,595,3.93
+Chicago,IL,Vehicle stolen,13,1 PM,440,2.91
+Chicago,IL,Vehicle stolen,14,2 PM,495,3.27
+Chicago,IL,Vehicle stolen,15,3 PM,573,3.79
+Chicago,IL,Vehicle stolen,16,4 PM,637,4.21
+Chicago,IL,Vehicle stolen,17,5 PM,756,4.99
+Chicago,IL,Vehicle stolen,18,6 PM,856,5.66
+Chicago,IL,Vehicle stolen,19,7 PM,931,6.15
+Chicago,IL,Vehicle stolen,20,8 PM,869,5.74
+Chicago,IL,Vehicle stolen,21,9 PM,940,6.21
+Chicago,IL,Vehicle stolen,22,10 PM,992,6.55
+Chicago,IL,Vehicle stolen,23,11 PM,818,5.4
+Dallas,TX,Car break-in or theft from vehicle,0,12 AM,689,6.44
+Dallas,TX,Car break-in or theft from vehicle,1,1 AM,370,3.46
+Dallas,TX,Car break-in or theft from vehicle,2,2 AM,323,3.02
+Dallas,TX,Car break-in or theft from vehicle,3,3 AM,274,2.56
+Dallas,TX,Car break-in or theft from vehicle,4,4 AM,207,1.93
+Dallas,TX,Car break-in or theft from vehicle,5,5 AM,174,1.63
+Dallas,TX,Car break-in or theft from vehicle,6,6 AM,194,1.81
+Dallas,TX,Car break-in or theft from vehicle,7,7 AM,198,1.85
+Dallas,TX,Car break-in or theft from vehicle,8,8 AM,250,2.34
+Dallas,TX,Car break-in or theft from vehicle,9,9 AM,239,2.23
+Dallas,TX,Car break-in or theft from vehicle,10,10 AM,272,2.54
+Dallas,TX,Car break-in or theft from vehicle,11,11 AM,319,2.98
+Dallas,TX,Car break-in or theft from vehicle,12,12 PM,488,4.56
+Dallas,TX,Car break-in or theft from vehicle,13,1 PM,419,3.91
+Dallas,TX,Car break-in or theft from vehicle,14,2 PM,553,5.17
+Dallas,TX,Car break-in or theft from vehicle,15,3 PM,527,4.92
+Dallas,TX,Car break-in or theft from vehicle,16,4 PM,543,5.07
+Dallas,TX,Car break-in or theft from vehicle,17,5 PM,628,5.87
+Dallas,TX,Car break-in or theft from vehicle,18,6 PM,685,6.4
+Dallas,TX,Car break-in or theft from vehicle,19,7 PM,698,6.52
+Dallas,TX,Car break-in or theft from vehicle,20,8 PM,609,5.69
+Dallas,TX,Car break-in or theft from vehicle,21,9 PM,650,6.07
+Dallas,TX,Car break-in or theft from vehicle,22,10 PM,749,7.0
+Dallas,TX,Car break-in or theft from vehicle,23,11 PM,646,6.04
+Dallas,TX,Vehicle stolen,0,12 AM,539,5.84
+Dallas,TX,Vehicle stolen,1,1 AM,285,3.09
+Dallas,TX,Vehicle stolen,2,2 AM,237,2.57
+Dallas,TX,Vehicle stolen,3,3 AM,199,2.16
+Dallas,TX,Vehicle stolen,4,4 AM,152,1.65
+Dallas,TX,Vehicle stolen,5,5 AM,148,1.6
+Dallas,TX,Vehicle stolen,6,6 AM,167,1.81
+Dallas,TX,Vehicle stolen,7,7 AM,185,2.01
+Dallas,TX,Vehicle stolen,8,8 AM,278,3.01
+Dallas,TX,Vehicle stolen,9,9 AM,219,2.37
+Dallas,TX,Vehicle stolen,10,10 AM,234,2.54
+Dallas,TX,Vehicle stolen,11,11 AM,270,2.93
+Dallas,TX,Vehicle stolen,12,12 PM,440,4.77
+Dallas,TX,Vehicle stolen,13,1 PM,336,3.64
+Dallas,TX,Vehicle stolen,14,2 PM,369,4.0
+Dallas,TX,Vehicle stolen,15,3 PM,407,4.41
+Dallas,TX,Vehicle stolen,16,4 PM,414,4.49
+Dallas,TX,Vehicle stolen,17,5 PM,511,5.54
+Dallas,TX,Vehicle stolen,18,6 PM,593,6.43
+Dallas,TX,Vehicle stolen,19,7 PM,609,6.6
+Dallas,TX,Vehicle stolen,20,8 PM,653,7.08
+Dallas,TX,Vehicle stolen,21,9 PM,665,7.21
+Dallas,TX,Vehicle stolen,22,10 PM,770,8.35
+Dallas,TX,Vehicle stolen,23,11 PM,546,5.92
+Denver,CO,Car break-in or theft from vehicle,0,12 AM,401,7.29
+Denver,CO,Car break-in or theft from vehicle,1,1 AM,215,3.91
+Denver,CO,Car break-in or theft from vehicle,2,2 AM,190,3.45
+Denver,CO,Car break-in or theft from vehicle,3,3 AM,172,3.13
+Denver,CO,Car break-in or theft from vehicle,4,4 AM,124,2.25
+Denver,CO,Car break-in or theft from vehicle,5,5 AM,116,2.11
+Denver,CO,Car break-in or theft from vehicle,6,6 AM,111,2.02
+Denver,CO,Car break-in or theft from vehicle,7,7 AM,134,2.44
+Denver,CO,Car break-in or theft from vehicle,8,8 AM,205,3.73
+Denver,CO,Car break-in or theft from vehicle,9,9 AM,149,2.71
+Denver,CO,Car break-in or theft from vehicle,10,10 AM,170,3.09
+Denver,CO,Car break-in or theft from vehicle,11,11 AM,140,2.55
+Denver,CO,Car break-in or theft from vehicle,12,12 PM,206,3.75
+Denver,CO,Car break-in or theft from vehicle,13,1 PM,163,2.96
+Denver,CO,Car break-in or theft from vehicle,14,2 PM,163,2.96
+Denver,CO,Car break-in or theft from vehicle,15,3 PM,180,3.27
+Denver,CO,Car break-in or theft from vehicle,16,4 PM,221,4.02
+Denver,CO,Car break-in or theft from vehicle,17,5 PM,329,5.98
+Denver,CO,Car break-in or theft from vehicle,18,6 PM,380,6.91
+Denver,CO,Car break-in or theft from vehicle,19,7 PM,341,6.2
+Denver,CO,Car break-in or theft from vehicle,20,8 PM,359,6.53
+Denver,CO,Car break-in or theft from vehicle,21,9 PM,347,6.31
+Denver,CO,Car break-in or theft from vehicle,22,10 PM,373,6.78
+Denver,CO,Car break-in or theft from vehicle,23,11 PM,311,5.65
+Denver,CO,Vehicle stolen,0,12 AM,271,4.97
+Denver,CO,Vehicle stolen,1,1 AM,151,2.77
+Denver,CO,Vehicle stolen,2,2 AM,150,2.75
+Denver,CO,Vehicle stolen,3,3 AM,135,2.47
+Denver,CO,Vehicle stolen,4,4 AM,117,2.14
+Denver,CO,Vehicle stolen,5,5 AM,132,2.42
+Denver,CO,Vehicle stolen,6,6 AM,166,3.04
+Denver,CO,Vehicle stolen,7,7 AM,196,3.59
+Denver,CO,Vehicle stolen,8,8 AM,220,4.03
+Denver,CO,Vehicle stolen,9,9 AM,140,2.57
+Denver,CO,Vehicle stolen,10,10 AM,160,2.93
+Denver,CO,Vehicle stolen,11,11 AM,136,2.49
+Denver,CO,Vehicle stolen,12,12 PM,266,4.88
+Denver,CO,Vehicle stolen,13,1 PM,142,2.6
+Denver,CO,Vehicle stolen,14,2 PM,199,3.65
+Denver,CO,Vehicle stolen,15,3 PM,218,4.0
+Denver,CO,Vehicle stolen,16,4 PM,235,4.31
+Denver,CO,Vehicle stolen,17,5 PM,310,5.68
+Denver,CO,Vehicle stolen,18,6 PM,371,6.8
+Denver,CO,Vehicle stolen,19,7 PM,347,6.36
+Denver,CO,Vehicle stolen,20,8 PM,412,7.55
+Denver,CO,Vehicle stolen,21,9 PM,371,6.8
+Denver,CO,Vehicle stolen,22,10 PM,373,6.84
+Denver,CO,Vehicle stolen,23,11 PM,238,4.36
+Detroit,MI,Car break-in or theft from vehicle,0,12 AM,265,7.49
+Detroit,MI,Car break-in or theft from vehicle,1,1 AM,189,5.35
+Detroit,MI,Car break-in or theft from vehicle,2,2 AM,161,4.55
+Detroit,MI,Car break-in or theft from vehicle,3,3 AM,98,2.77
+Detroit,MI,Car break-in or theft from vehicle,4,4 AM,72,2.04
+Detroit,MI,Car break-in or theft from vehicle,5,5 AM,58,1.64
+Detroit,MI,Car break-in or theft from vehicle,6,6 AM,68,1.92
+Detroit,MI,Car break-in or theft from vehicle,7,7 AM,61,1.73
+Detroit,MI,Car break-in or theft from vehicle,8,8 AM,93,2.63
+Detroit,MI,Car break-in or theft from vehicle,9,9 AM,107,3.03
+Detroit,MI,Car break-in or theft from vehicle,10,10 AM,114,3.22
+Detroit,MI,Car break-in or theft from vehicle,11,11 AM,147,4.16
+Detroit,MI,Car break-in or theft from vehicle,12,12 PM,162,4.58
+Detroit,MI,Car break-in or theft from vehicle,13,1 PM,141,3.99
+Detroit,MI,Car break-in or theft from vehicle,14,2 PM,122,3.45
+Detroit,MI,Car break-in or theft from vehicle,15,3 PM,156,4.41
+Detroit,MI,Car break-in or theft from vehicle,16,4 PM,119,3.37
+Detroit,MI,Car break-in or theft from vehicle,17,5 PM,146,4.13
+Detroit,MI,Car break-in or theft from vehicle,18,6 PM,179,5.06
+Detroit,MI,Car break-in or theft from vehicle,19,7 PM,157,4.44
+Detroit,MI,Car break-in or theft from vehicle,20,8 PM,198,5.6
+Detroit,MI,Car break-in or theft from vehicle,21,9 PM,190,5.37
+Detroit,MI,Car break-in or theft from vehicle,22,10 PM,273,7.72
+Detroit,MI,Car break-in or theft from vehicle,23,11 PM,260,7.35
+Detroit,MI,Vehicle stolen,0,12 AM,414,6.09
+Detroit,MI,Vehicle stolen,1,1 AM,335,4.93
+Detroit,MI,Vehicle stolen,2,2 AM,298,4.38
+Detroit,MI,Vehicle stolen,3,3 AM,236,3.47
+Detroit,MI,Vehicle stolen,4,4 AM,215,3.16
+Detroit,MI,Vehicle stolen,5,5 AM,150,2.21
+Detroit,MI,Vehicle stolen,6,6 AM,131,1.93
+Detroit,MI,Vehicle stolen,7,7 AM,127,1.87
+Detroit,MI,Vehicle stolen,8,8 AM,163,2.4
+Detroit,MI,Vehicle stolen,9,9 AM,128,1.88
+Detroit,MI,Vehicle stolen,10,10 AM,150,2.21
+Detroit,MI,Vehicle stolen,11,11 AM,165,2.43
+Detroit,MI,Vehicle stolen,12,12 PM,234,3.44
+Detroit,MI,Vehicle stolen,13,1 PM,164,2.41
+Detroit,MI,Vehicle stolen,14,2 PM,198,2.91
+Detroit,MI,Vehicle stolen,15,3 PM,224,3.29
+Detroit,MI,Vehicle stolen,16,4 PM,227,3.34
+Detroit,MI,Vehicle stolen,17,5 PM,309,4.54
+Detroit,MI,Vehicle stolen,18,6 PM,360,5.29
+Detroit,MI,Vehicle stolen,19,7 PM,339,4.99
+Detroit,MI,Vehicle stolen,20,8 PM,477,7.02
+Detroit,MI,Vehicle stolen,21,9 PM,477,7.02
+Detroit,MI,Vehicle stolen,22,10 PM,651,9.57
+Detroit,MI,Vehicle stolen,23,11 PM,627,9.22
+Kansas City,MO,Car break-in or theft from vehicle,0,12 AM,265,8.14
+Kansas City,MO,Car break-in or theft from vehicle,1,1 AM,144,4.42
+Kansas City,MO,Car break-in or theft from vehicle,2,2 AM,123,3.78
+Kansas City,MO,Car break-in or theft from vehicle,3,3 AM,100,3.07
+Kansas City,MO,Car break-in or theft from vehicle,4,4 AM,81,2.49
+Kansas City,MO,Car break-in or theft from vehicle,5,5 AM,65,2.0
+Kansas City,MO,Car break-in or theft from vehicle,6,6 AM,61,1.87
+Kansas City,MO,Car break-in or theft from vehicle,7,7 AM,102,3.13
+Kansas City,MO,Car break-in or theft from vehicle,8,8 AM,88,2.7
+Kansas City,MO,Car break-in or theft from vehicle,9,9 AM,88,2.7
+Kansas City,MO,Car break-in or theft from vehicle,10,10 AM,75,2.3
+Kansas City,MO,Car break-in or theft from vehicle,11,11 AM,77,2.37
+Kansas City,MO,Car break-in or theft from vehicle,12,12 PM,139,4.27
+Kansas City,MO,Car break-in or theft from vehicle,13,1 PM,86,2.64
+Kansas City,MO,Car break-in or theft from vehicle,14,2 PM,93,2.86
+Kansas City,MO,Car break-in or theft from vehicle,15,3 PM,119,3.66
+Kansas City,MO,Car break-in or theft from vehicle,16,4 PM,136,4.18
+Kansas City,MO,Car break-in or theft from vehicle,17,5 PM,162,4.98
+Kansas City,MO,Car break-in or theft from vehicle,18,6 PM,152,4.67
+Kansas City,MO,Car break-in or theft from vehicle,19,7 PM,179,5.5
+Kansas City,MO,Car break-in or theft from vehicle,20,8 PM,190,5.84
+Kansas City,MO,Car break-in or theft from vehicle,21,9 PM,234,7.19
+Kansas City,MO,Car break-in or theft from vehicle,22,10 PM,268,8.23
+Kansas City,MO,Car break-in or theft from vehicle,23,11 PM,228,7.0
+Kansas City,MO,Vehicle stolen,0,12 AM,252,4.36
+Kansas City,MO,Vehicle stolen,1,1 AM,181,3.13
+Kansas City,MO,Vehicle stolen,2,2 AM,143,2.47
+Kansas City,MO,Vehicle stolen,3,3 AM,134,2.32
+Kansas City,MO,Vehicle stolen,4,4 AM,90,1.56
+Kansas City,MO,Vehicle stolen,5,5 AM,118,2.04
+Kansas City,MO,Vehicle stolen,6,6 AM,158,2.73
+Kansas City,MO,Vehicle stolen,7,7 AM,178,3.08
+Kansas City,MO,Vehicle stolen,8,8 AM,165,2.85
+Kansas City,MO,Vehicle stolen,9,9 AM,155,2.68
+Kansas City,MO,Vehicle stolen,10,10 AM,158,2.73
+Kansas City,MO,Vehicle stolen,11,11 AM,144,2.49
+Kansas City,MO,Vehicle stolen,12,12 PM,269,4.65
+Kansas City,MO,Vehicle stolen,13,1 PM,166,2.87
+Kansas City,MO,Vehicle stolen,14,2 PM,215,3.72
+Kansas City,MO,Vehicle stolen,15,3 PM,234,4.05
+Kansas City,MO,Vehicle stolen,16,4 PM,240,4.15
+Kansas City,MO,Vehicle stolen,17,5 PM,346,5.98
+Kansas City,MO,Vehicle stolen,18,6 PM,344,5.95
+Kansas City,MO,Vehicle stolen,19,7 PM,407,7.04
+Kansas City,MO,Vehicle stolen,20,8 PM,430,7.43
+Kansas City,MO,Vehicle stolen,21,9 PM,433,7.49
+Kansas City,MO,Vehicle stolen,22,10 PM,470,8.13
+Kansas City,MO,Vehicle stolen,23,11 PM,354,6.12
+Minneapolis,MN,Car break-in or theft from vehicle,0,12 AM,358,8.59
+Minneapolis,MN,Car break-in or theft from vehicle,1,1 AM,173,4.15
+Minneapolis,MN,Car break-in or theft from vehicle,2,2 AM,148,3.55
+Minneapolis,MN,Car break-in or theft from vehicle,3,3 AM,129,3.1
+Minneapolis,MN,Car break-in or theft from vehicle,4,4 AM,103,2.47
+Minneapolis,MN,Car break-in or theft from vehicle,5,5 AM,105,2.52
+Minneapolis,MN,Car break-in or theft from vehicle,6,6 AM,98,2.35
+Minneapolis,MN,Car break-in or theft from vehicle,7,7 AM,128,3.07
+Minneapolis,MN,Car break-in or theft from vehicle,8,8 AM,140,3.36
+Minneapolis,MN,Car break-in or theft from vehicle,9,9 AM,137,3.29
+Minneapolis,MN,Car break-in or theft from vehicle,10,10 AM,153,3.67
+Minneapolis,MN,Car break-in or theft from vehicle,11,11 AM,158,3.79
+Minneapolis,MN,Car break-in or theft from vehicle,12,12 PM,197,4.73
+Minneapolis,MN,Car break-in or theft from vehicle,13,1 PM,146,3.5
+Minneapolis,MN,Car break-in or theft from vehicle,14,2 PM,146,3.5
+Minneapolis,MN,Car break-in or theft from vehicle,15,3 PM,150,3.6
+Minneapolis,MN,Car break-in or theft from vehicle,16,4 PM,163,3.91
+Minneapolis,MN,Car break-in or theft from vehicle,17,5 PM,209,5.02
+Minneapolis,MN,Car break-in or theft from vehicle,18,6 PM,187,4.49
+Minneapolis,MN,Car break-in or theft from vehicle,19,7 PM,204,4.9
+Minneapolis,MN,Car break-in or theft from vehicle,20,8 PM,223,5.35
+Minneapolis,MN,Car break-in or theft from vehicle,21,9 PM,224,5.38
+Minneapolis,MN,Car break-in or theft from vehicle,22,10 PM,276,6.62
+Minneapolis,MN,Car break-in or theft from vehicle,23,11 PM,212,5.09
+Minneapolis,MN,Vehicle stolen,0,12 AM,316,6.35
+Minneapolis,MN,Vehicle stolen,1,1 AM,137,2.75
+Minneapolis,MN,Vehicle stolen,2,2 AM,122,2.45
+Minneapolis,MN,Vehicle stolen,3,3 AM,132,2.65
+Minneapolis,MN,Vehicle stolen,4,4 AM,94,1.89
+Minneapolis,MN,Vehicle stolen,5,5 AM,110,2.21
+Minneapolis,MN,Vehicle stolen,6,6 AM,122,2.45
+Minneapolis,MN,Vehicle stolen,7,7 AM,200,4.02
+Minneapolis,MN,Vehicle stolen,8,8 AM,221,4.44
+Minneapolis,MN,Vehicle stolen,9,9 AM,158,3.18
+Minneapolis,MN,Vehicle stolen,10,10 AM,168,3.38
+Minneapolis,MN,Vehicle stolen,11,11 AM,149,3.0
+Minneapolis,MN,Vehicle stolen,12,12 PM,216,4.34
+Minneapolis,MN,Vehicle stolen,13,1 PM,145,2.92
+Minneapolis,MN,Vehicle stolen,14,2 PM,190,3.82
+Minneapolis,MN,Vehicle stolen,15,3 PM,179,3.6
+Minneapolis,MN,Vehicle stolen,16,4 PM,207,4.16
+Minneapolis,MN,Vehicle stolen,17,5 PM,265,5.33
+Minneapolis,MN,Vehicle stolen,18,6 PM,327,6.57
+Minneapolis,MN,Vehicle stolen,19,7 PM,279,5.61
+Minneapolis,MN,Vehicle stolen,20,8 PM,297,5.97
+Minneapolis,MN,Vehicle stolen,21,9 PM,311,6.25
+Minneapolis,MN,Vehicle stolen,22,10 PM,371,7.46
+Minneapolis,MN,Vehicle stolen,23,11 PM,258,5.19
+Nashville,TN,Car break-in or theft from vehicle,0,12 AM,838,11.21
+Nashville,TN,Car break-in or theft from vehicle,1,1 AM,304,4.07
+Nashville,TN,Car break-in or theft from vehicle,2,2 AM,305,4.08
+Nashville,TN,Car break-in or theft from vehicle,3,3 AM,308,4.12
+Nashville,TN,Car break-in or theft from vehicle,4,4 AM,188,2.51
+Nashville,TN,Car break-in or theft from vehicle,5,5 AM,152,2.03
+Nashville,TN,Car break-in or theft from vehicle,6,6 AM,130,1.74
+Nashville,TN,Car break-in or theft from vehicle,7,7 AM,115,1.54
+Nashville,TN,Car break-in or theft from vehicle,8,8 AM,165,2.21
+Nashville,TN,Car break-in or theft from vehicle,9,9 AM,160,2.14
+Nashville,TN,Car break-in or theft from vehicle,10,10 AM,183,2.45
+Nashville,TN,Car break-in or theft from vehicle,11,11 AM,140,1.87
+Nashville,TN,Car break-in or theft from vehicle,12,12 PM,241,3.22
+Nashville,TN,Car break-in or theft from vehicle,13,1 PM,152,2.03
+Nashville,TN,Car break-in or theft from vehicle,14,2 PM,156,2.09
+Nashville,TN,Car break-in or theft from vehicle,15,3 PM,228,3.05
+Nashville,TN,Car break-in or theft from vehicle,16,4 PM,303,4.05
+Nashville,TN,Car break-in or theft from vehicle,17,5 PM,358,4.79
+Nashville,TN,Car break-in or theft from vehicle,18,6 PM,492,6.58
+Nashville,TN,Car break-in or theft from vehicle,19,7 PM,397,5.31
+Nashville,TN,Car break-in or theft from vehicle,20,8 PM,539,7.21
+Nashville,TN,Car break-in or theft from vehicle,21,9 PM,583,7.8
+Nashville,TN,Car break-in or theft from vehicle,22,10 PM,588,7.87
+Nashville,TN,Car break-in or theft from vehicle,23,11 PM,451,6.03
+Nashville,TN,Vehicle stolen,0,12 AM,347,8.47
+Nashville,TN,Vehicle stolen,1,1 AM,219,5.35
+Nashville,TN,Vehicle stolen,2,2 AM,174,4.25
+Nashville,TN,Vehicle stolen,3,3 AM,154,3.76
+Nashville,TN,Vehicle stolen,4,4 AM,117,2.86
+Nashville,TN,Vehicle stolen,5,5 AM,73,1.78
+Nashville,TN,Vehicle stolen,6,6 AM,89,2.17
+Nashville,TN,Vehicle stolen,7,7 AM,95,2.32
+Nashville,TN,Vehicle stolen,8,8 AM,105,2.56
+Nashville,TN,Vehicle stolen,9,9 AM,78,1.9
+Nashville,TN,Vehicle stolen,10,10 AM,81,1.98
+Nashville,TN,Vehicle stolen,11,11 AM,89,2.17
+Nashville,TN,Vehicle stolen,12,12 PM,147,3.59
+Nashville,TN,Vehicle stolen,13,1 PM,96,2.34
+Nashville,TN,Vehicle stolen,14,2 PM,110,2.68
+Nashville,TN,Vehicle stolen,15,3 PM,145,3.54
+Nashville,TN,Vehicle stolen,16,4 PM,162,3.95
+Nashville,TN,Vehicle stolen,17,5 PM,189,4.61
+Nashville,TN,Vehicle stolen,18,6 PM,222,5.42
+Nashville,TN,Vehicle stolen,19,7 PM,228,5.57
+Nashville,TN,Vehicle stolen,20,8 PM,287,7.01
+Nashville,TN,Vehicle stolen,21,9 PM,294,7.18
+Nashville,TN,Vehicle stolen,22,10 PM,339,8.27
+Nashville,TN,Vehicle stolen,23,11 PM,257,6.27
+New York,NY,Car break-in or theft from vehicle,0,12 AM,524,4.89
+New York,NY,Car break-in or theft from vehicle,1,1 AM,396,3.7
+New York,NY,Car break-in or theft from vehicle,2,2 AM,431,4.02
+New York,NY,Car break-in or theft from vehicle,3,3 AM,488,4.56
+New York,NY,Car break-in or theft from vehicle,4,4 AM,444,4.15
+New York,NY,Car break-in or theft from vehicle,5,5 AM,305,2.85
+New York,NY,Car break-in or theft from vehicle,6,6 AM,242,2.26
+New York,NY,Car break-in or theft from vehicle,7,7 AM,241,2.25
+New York,NY,Car break-in or theft from vehicle,8,8 AM,233,2.18
+New York,NY,Car break-in or theft from vehicle,9,9 AM,267,2.49
+New York,NY,Car break-in or theft from vehicle,10,10 AM,249,2.32
+New York,NY,Car break-in or theft from vehicle,11,11 AM,277,2.59
+New York,NY,Car break-in or theft from vehicle,12,12 PM,362,3.38
+New York,NY,Car break-in or theft from vehicle,13,1 PM,325,3.03
+New York,NY,Car break-in or theft from vehicle,14,2 PM,361,3.37
+New York,NY,Car break-in or theft from vehicle,15,3 PM,401,3.74
+New York,NY,Car break-in or theft from vehicle,16,4 PM,434,4.05
+New York,NY,Car break-in or theft from vehicle,17,5 PM,666,6.22
+New York,NY,Car break-in or theft from vehicle,18,6 PM,684,6.39
+New York,NY,Car break-in or theft from vehicle,19,7 PM,720,6.72
+New York,NY,Car break-in or theft from vehicle,20,8 PM,723,6.75
+New York,NY,Car break-in or theft from vehicle,21,9 PM,618,5.77
+New York,NY,Car break-in or theft from vehicle,22,10 PM,683,6.38
+New York,NY,Car break-in or theft from vehicle,23,11 PM,636,5.94
+New York,NY,Vehicle stolen,0,12 AM,628,4.86
+New York,NY,Vehicle stolen,1,1 AM,587,4.54
+New York,NY,Vehicle stolen,2,2 AM,668,5.17
+New York,NY,Vehicle stolen,3,3 AM,634,4.91
+New York,NY,Vehicle stolen,4,4 AM,546,4.23
+New York,NY,Vehicle stolen,5,5 AM,319,2.47
+New York,NY,Vehicle stolen,6,6 AM,225,1.74
+New York,NY,Vehicle stolen,7,7 AM,262,2.03
+New York,NY,Vehicle stolen,8,8 AM,253,1.96
+New York,NY,Vehicle stolen,9,9 AM,266,2.06
+New York,NY,Vehicle stolen,10,10 AM,277,2.14
+New York,NY,Vehicle stolen,11,11 AM,315,2.44
+New York,NY,Vehicle stolen,12,12 PM,372,2.88
+New York,NY,Vehicle stolen,13,1 PM,389,3.01
+New York,NY,Vehicle stolen,14,2 PM,439,3.4
+New York,NY,Vehicle stolen,15,3 PM,502,3.89
+New York,NY,Vehicle stolen,16,4 PM,621,4.81
+New York,NY,Vehicle stolen,17,5 PM,747,5.78
+New York,NY,Vehicle stolen,18,6 PM,806,6.24
+New York,NY,Vehicle stolen,19,7 PM,794,6.15
+New York,NY,Vehicle stolen,20,8 PM,857,6.63
+New York,NY,Vehicle stolen,21,9 PM,806,6.24
+New York,NY,Vehicle stolen,22,10 PM,827,6.4
+New York,NY,Vehicle stolen,23,11 PM,779,6.03
+San Francisco,CA,Car break-in or theft from vehicle,0,12 AM,439,8.27
+San Francisco,CA,Car break-in or theft from vehicle,1,1 AM,238,4.48
+San Francisco,CA,Car break-in or theft from vehicle,2,2 AM,150,2.83
+San Francisco,CA,Car break-in or theft from vehicle,3,3 AM,183,3.45
+San Francisco,CA,Car break-in or theft from vehicle,4,4 AM,135,2.54
+San Francisco,CA,Car break-in or theft from vehicle,5,5 AM,105,1.98
+San Francisco,CA,Car break-in or theft from vehicle,6,6 AM,109,2.05
+San Francisco,CA,Car break-in or theft from vehicle,7,7 AM,143,2.69
+San Francisco,CA,Car break-in or theft from vehicle,8,8 AM,145,2.73
+San Francisco,CA,Car break-in or theft from vehicle,9,9 AM,150,2.83
+San Francisco,CA,Car break-in or theft from vehicle,10,10 AM,149,2.81
+San Francisco,CA,Car break-in or theft from vehicle,11,11 AM,177,3.34
+San Francisco,CA,Car break-in or theft from vehicle,12,12 PM,194,3.66
+San Francisco,CA,Car break-in or theft from vehicle,13,1 PM,154,2.9
+San Francisco,CA,Car break-in or theft from vehicle,14,2 PM,196,3.69
+San Francisco,CA,Car break-in or theft from vehicle,15,3 PM,188,3.54
+San Francisco,CA,Car break-in or theft from vehicle,16,4 PM,214,4.03
+San Francisco,CA,Car break-in or theft from vehicle,17,5 PM,257,4.84
+San Francisco,CA,Car break-in or theft from vehicle,18,6 PM,353,6.65
+San Francisco,CA,Car break-in or theft from vehicle,19,7 PM,367,6.92
+San Francisco,CA,Car break-in or theft from vehicle,20,8 PM,316,5.95
+San Francisco,CA,Car break-in or theft from vehicle,21,9 PM,313,5.9
+San Francisco,CA,Car break-in or theft from vehicle,22,10 PM,336,6.33
+San Francisco,CA,Car break-in or theft from vehicle,23,11 PM,296,5.58
+San Francisco,CA,Vehicle stolen,0,12 AM,173,5.27
+San Francisco,CA,Vehicle stolen,1,1 AM,80,2.44
+San Francisco,CA,Vehicle stolen,2,2 AM,75,2.28
+San Francisco,CA,Vehicle stolen,3,3 AM,54,1.64
+San Francisco,CA,Vehicle stolen,4,4 AM,54,1.64
+San Francisco,CA,Vehicle stolen,5,5 AM,44,1.34
+San Francisco,CA,Vehicle stolen,6,6 AM,50,1.52
+San Francisco,CA,Vehicle stolen,7,7 AM,67,2.04
+San Francisco,CA,Vehicle stolen,8,8 AM,120,3.65
+San Francisco,CA,Vehicle stolen,9,9 AM,86,2.62
+San Francisco,CA,Vehicle stolen,10,10 AM,121,3.68
+San Francisco,CA,Vehicle stolen,11,11 AM,87,2.65
+San Francisco,CA,Vehicle stolen,12,12 PM,171,5.21
+San Francisco,CA,Vehicle stolen,13,1 PM,109,3.32
+San Francisco,CA,Vehicle stolen,14,2 PM,143,4.35
+San Francisco,CA,Vehicle stolen,15,3 PM,157,4.78
+San Francisco,CA,Vehicle stolen,16,4 PM,188,5.72
+San Francisco,CA,Vehicle stolen,17,5 PM,238,7.25
+San Francisco,CA,Vehicle stolen,18,6 PM,249,7.58
+San Francisco,CA,Vehicle stolen,19,7 PM,212,6.45
+San Francisco,CA,Vehicle stolen,20,8 PM,230,7.0
+San Francisco,CA,Vehicle stolen,21,9 PM,217,6.61
+San Francisco,CA,Vehicle stolen,22,10 PM,208,6.33
+San Francisco,CA,Vehicle stolen,23,11 PM,152,4.63
+Seattle,WA,Car break-in or theft from vehicle,0,12 AM,758,8.97
+Seattle,WA,Car break-in or theft from vehicle,1,1 AM,441,5.22
+Seattle,WA,Car break-in or theft from vehicle,2,2 AM,309,3.66
+Seattle,WA,Car break-in or theft from vehicle,3,3 AM,254,3.01
+Seattle,WA,Car break-in or theft from vehicle,4,4 AM,225,2.66
+Seattle,WA,Car break-in or theft from vehicle,5,5 AM,167,1.98
+Seattle,WA,Car break-in or theft from vehicle,6,6 AM,144,1.7
+Seattle,WA,Car break-in or theft from vehicle,7,7 AM,163,1.93
+Seattle,WA,Car break-in or theft from vehicle,8,8 AM,174,2.06
+Seattle,WA,Car break-in or theft from vehicle,9,9 AM,182,2.15
+Seattle,WA,Car break-in or theft from vehicle,10,10 AM,238,2.82
+Seattle,WA,Car break-in or theft from vehicle,11,11 AM,205,2.43
+Seattle,WA,Car break-in or theft from vehicle,12,12 PM,293,3.47
+Seattle,WA,Car break-in or theft from vehicle,13,1 PM,281,3.33
+Seattle,WA,Car break-in or theft from vehicle,14,2 PM,226,2.67
+Seattle,WA,Car break-in or theft from vehicle,15,3 PM,265,3.14
+Seattle,WA,Car break-in or theft from vehicle,16,4 PM,323,3.82
+Seattle,WA,Car break-in or theft from vehicle,17,5 PM,426,5.04
+Seattle,WA,Car break-in or theft from vehicle,18,6 PM,592,7.01
+Seattle,WA,Car break-in or theft from vehicle,19,7 PM,561,6.64
+Seattle,WA,Car break-in or theft from vehicle,20,8 PM,563,6.66
+Seattle,WA,Car break-in or theft from vehicle,21,9 PM,500,5.92
+Seattle,WA,Car break-in or theft from vehicle,22,10 PM,641,7.58
+Seattle,WA,Car break-in or theft from vehicle,23,11 PM,520,6.15
+Seattle,WA,Vehicle stolen,0,12 AM,668,11.51
+Seattle,WA,Vehicle stolen,1,1 AM,172,2.96
+Seattle,WA,Vehicle stolen,2,2 AM,108,1.86
+Seattle,WA,Vehicle stolen,3,3 AM,115,1.98
+Seattle,WA,Vehicle stolen,4,4 AM,107,1.84
+Seattle,WA,Vehicle stolen,5,5 AM,97,1.67
+Seattle,WA,Vehicle stolen,6,6 AM,100,1.72
+Seattle,WA,Vehicle stolen,7,7 AM,131,2.26
+Seattle,WA,Vehicle stolen,8,8 AM,153,2.64
+Seattle,WA,Vehicle stolen,9,9 AM,145,2.5
+Seattle,WA,Vehicle stolen,10,10 AM,142,2.45
+Seattle,WA,Vehicle stolen,11,11 AM,144,2.48
+Seattle,WA,Vehicle stolen,12,12 PM,207,3.57
+Seattle,WA,Vehicle stolen,13,1 PM,169,2.91
+Seattle,WA,Vehicle stolen,14,2 PM,172,2.96
+Seattle,WA,Vehicle stolen,15,3 PM,217,3.74
+Seattle,WA,Vehicle stolen,16,4 PM,233,4.02
+Seattle,WA,Vehicle stolen,17,5 PM,338,5.82
+Seattle,WA,Vehicle stolen,18,6 PM,414,7.13
+Seattle,WA,Vehicle stolen,19,7 PM,399,6.88
+Seattle,WA,Vehicle stolen,20,8 PM,424,7.31
+Seattle,WA,Vehicle stolen,21,9 PM,394,6.79
+Seattle,WA,Vehicle stolen,22,10 PM,416,7.17
+Seattle,WA,Vehicle stolen,23,11 PM,338,5.82
+Washington,DC,Car break-in or theft from vehicle,0,12 AM,263,4.96
+Washington,DC,Car break-in or theft from vehicle,1,1 AM,133,2.51
+Washington,DC,Car break-in or theft from vehicle,2,2 AM,132,2.49
+Washington,DC,Car break-in or theft from vehicle,3,3 AM,93,1.75
+Washington,DC,Car break-in or theft from vehicle,4,4 AM,73,1.38
+Washington,DC,Car break-in or theft from vehicle,5,5 AM,51,0.96
+Washington,DC,Car break-in or theft from vehicle,6,6 AM,105,1.98
+Washington,DC,Car break-in or theft from vehicle,7,7 AM,144,2.72
+Washington,DC,Car break-in or theft from vehicle,8,8 AM,213,4.02
+Washington,DC,Car break-in or theft from vehicle,9,9 AM,271,5.11
+Washington,DC,Car break-in or theft from vehicle,10,10 AM,304,5.73
+Washington,DC,Car break-in or theft from vehicle,11,11 AM,351,6.62
+Washington,DC,Car break-in or theft from vehicle,12,12 PM,369,6.96
+Washington,DC,Car break-in or theft from vehicle,13,1 PM,310,5.85
+Washington,DC,Car break-in or theft from vehicle,14,2 PM,273,5.15
+Washington,DC,Car break-in or theft from vehicle,15,3 PM,280,5.28
+Washington,DC,Car break-in or theft from vehicle,16,4 PM,230,4.34
+Washington,DC,Car break-in or theft from vehicle,17,5 PM,262,4.94
+Washington,DC,Car break-in or theft from vehicle,18,6 PM,264,4.98
+Washington,DC,Car break-in or theft from vehicle,19,7 PM,245,4.62
+Washington,DC,Car break-in or theft from vehicle,20,8 PM,250,4.71
+Washington,DC,Car break-in or theft from vehicle,21,9 PM,240,4.53
+Washington,DC,Car break-in or theft from vehicle,22,10 PM,214,4.04
+Washington,DC,Car break-in or theft from vehicle,23,11 PM,233,4.39
+Washington,DC,Vehicle stolen,0,12 AM,153,3.91
+Washington,DC,Vehicle stolen,1,1 AM,98,2.5
+Washington,DC,Vehicle stolen,2,2 AM,49,1.25
+Washington,DC,Vehicle stolen,3,3 AM,84,2.14
+Washington,DC,Vehicle stolen,4,4 AM,63,1.61
+Washington,DC,Vehicle stolen,5,5 AM,78,1.99
+Washington,DC,Vehicle stolen,6,6 AM,116,2.96
+Washington,DC,Vehicle stolen,7,7 AM,153,3.91
+Washington,DC,Vehicle stolen,8,8 AM,172,4.39
+Washington,DC,Vehicle stolen,9,9 AM,177,4.52
+Washington,DC,Vehicle stolen,10,10 AM,167,4.26
+Washington,DC,Vehicle stolen,11,11 AM,152,3.88
+Washington,DC,Vehicle stolen,12,12 PM,180,4.59
+Washington,DC,Vehicle stolen,13,1 PM,170,4.34
+Washington,DC,Vehicle stolen,14,2 PM,181,4.62
+Washington,DC,Vehicle stolen,15,3 PM,198,5.05
+Washington,DC,Vehicle stolen,16,4 PM,224,5.72
+Washington,DC,Vehicle stolen,17,5 PM,244,6.23
+Washington,DC,Vehicle stolen,18,6 PM,218,5.56
+Washington,DC,Vehicle stolen,19,7 PM,203,5.18
+Washington,DC,Vehicle stolen,20,8 PM,225,5.74
+Washington,DC,Vehicle stolen,21,9 PM,235,6.0
+Washington,DC,Vehicle stolen,22,10 PM,203,5.18
+Washington,DC,Vehicle stolen,23,11 PM,175,4.47

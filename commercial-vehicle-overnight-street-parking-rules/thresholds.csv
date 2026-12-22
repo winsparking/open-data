@@ -1,0 +1,32 @@
+threshold_id,jurisdiction_id,city,state,basis,operator,value,unit,applies_to,qualifier,source_ids,reviewed_on
+chicago-il-1,chicago-il,Chicago,IL,manufacturer_gvwr,<,8000,lb,Noncommercial pickup/van exemption and commercial pickup/van permit eligibility,"A threshold for exceptions, not a blanket ban at 8,000 lb.","[""W03""]",2026-12-12
+denver-co-1,denver-co,Denver,CO,empty_weight,>,6000,lb,Vehicle,,"[""W04""]",2026-12-12
+denver-co-2,denver-co,Denver,CO,overall_length,>,22,ft,Vehicle,,"[""W04""]",2026-12-12
+seattle-wa-1,seattle-wa,Seattle,WA,overall_width,>,80,in,Vehicle,,"[""W05""]",2026-12-12
+houston-tx-1,houston-tx,Houston,TX,overall_height,>,8,ft,Large vehicle,,"[""W06""]",2026-12-12
+houston-tx-2,houston-tx,Houston,TX,overall_length,>,22,ft,Large vehicle,,"[""W06""]",2026-12-12
+san-diego-ca-1,san-diego-ca,San Diego,CA,manufacturer_gvwr,>=,10000,lb,Heavy-duty commercial vehicle,,"[""W08"",""W09""]",2026-12-12
+san-diego-ca-2,san-diego-ca,San Diego,CA,overall_length,>,27,ft,Oversized vehicle,AND height >7 ft,"[""W08"",""W09""]",2026-12-12
+san-diego-ca-3,san-diego-ca,San Diego,CA,overall_height,>,7,ft,Oversized vehicle,AND length >27 ft,"[""W08"",""W09""]",2026-12-12
+san-francisco-ca-1,san-francisco-ca,San Francisco,CA,overall_length,>,22,ft,Covered commercial vehicle,,"[""W10"",""W11""]",2026-12-12
+san-francisco-ca-2,san-francisco-ca,San Francisco,CA,overall_height,>,7,ft,Covered commercial vehicle,,"[""W10"",""W11""]",2026-12-12
+san-jose-ca-1,san-jose-ca,San Jose,CA,manufacturer_gvwr,>=,10000,lb,Commercial vehicle,,"[""W12""]",2026-12-12
+boston-ma-1,boston-ma,Boston,MA,gross_vehicle_weight,>,12000,lb,Section 13 motor vehicle,,"[""W13""]",2026-12-12
+boston-ma-2,boston-ma,Boston,MA,carrying_capacity,>=,1,ton,Section 14 commercial vehicle or semitrailer,,"[""W13""]",2026-12-12
+philadelphia-pa-1,philadelphia-pa,Philadelphia,PA,carrying_capacity,<=,0.5,ton,Limited vehicle exemption,Original design and cargo conditions apply,"[""W16""]",2026-12-12
+philadelphia-pa-2,philadelphia-pa,Philadelphia,PA,distance_from_residential_property,<=,100,ft,Geographic scope,,"[""W16""]",2026-12-12
+charlotte-nc-1,charlotte-nc,Charlotte,NC,manufacturer_gvwr,>=,13000,lb,Large commercial class,,"[""W17"",""W18"",""W27""]",2026-12-12
+charlotte-nc-2,charlotte-nc,Charlotte,NC,overall_height,>,9.5,ft,"Large commercial class below 13,000 lb GVWR",Includes installed equipment,"[""W17"",""W18"",""W27""]",2026-12-12
+charlotte-nc-3,charlotte-nc,Charlotte,NC,cargo_platform_length,>,14,ft,"Large commercial class below 13,000 lb GVWR",Excludes step bumpers less than 18 inches,"[""W17"",""W18"",""W27""]",2026-12-12
+charlotte-nc-4,charlotte-nc,Charlotte,NC,cargo_platform_length,<=,9,ft,"Light commercial class, platform separate from cab",Additional height/GVWR criteria apply,"[""W17"",""W18"",""W27""]",2026-12-12
+virginia-beach-va-1,virginia-beach-va,Virginia Beach,VA,overall_length,>,20,ft,Commercial vehicle,,"[""W19""]",2026-12-12
+virginia-beach-va-2,virginia-beach-va,Virginia Beach,VA,overall_height,>,7,ft,Commercial vehicle,,"[""W19""]",2026-12-12
+minneapolis-mn-1,minneapolis-mn,Minneapolis,MN,actual_weight,>,10000,lb,"Vehicle or combination, with or without load",,"[""W20"",""W21""]",2026-12-12
+minneapolis-mn-2,minneapolis-mn,Minneapolis,MN,registered_gross_weight,>,12000,lb,Vehicle or combination,,"[""W20"",""W21""]",2026-12-12
+fort-worth-tx-1,fort-worth-tx,Fort Worth,TX,gross_vehicle_weight,>,15000,lb,Motor vehicle,,"[""W22"",""W23""]",2026-12-12
+fort-worth-tx-2,fort-worth-tx,Fort Worth,TX,registered_gross_weight,>,15000,lb,Motor vehicle,,"[""W22"",""W23""]",2026-12-12
+fort-worth-tx-3,fort-worth-tx,Fort Worth,TX,gross_weight_rating,>,15000,lb,Motor vehicle,"Code says gross weight rating, as defined by state law","[""W22"",""W23""]",2026-12-12
+fort-worth-tx-4,fort-worth-tx,Fort Worth,TX,overall_length,>,20,ft,Trailer/semitrailer,,"[""W22"",""W23""]",2026-12-12
+fort-worth-tx-5,fort-worth-tx,Fort Worth,TX,overall_width,>,7,ft,Trailer/semitrailer,,"[""W22"",""W23""]",2026-12-12
+fort-worth-tx-6,fort-worth-tx,Fort Worth,TX,overall_height,>,9,ft,Trailer/semitrailer,,"[""W22"",""W23""]",2026-12-12
+fort-worth-tx-7,fort-worth-tx,Fort Worth,TX,occupant_capacity,>,15,persons,"Vehicle, including driver",,"[""W22"",""W23""]",2026-12-12

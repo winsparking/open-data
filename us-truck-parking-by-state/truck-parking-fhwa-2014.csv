@@ -1,0 +1,51 @@
+state,public_spaces,private_spaces,total_spaces,public_facilities,spaces_per_100k_daily_truck_vmt,spaces_per_100_miles_nhs,data_year,source_url
+Alabama,633,7456,8089,26,117.7,180.0,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Alaska,,179,179,,86.1,6.6,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Arizona,495,6635,7130,18,135.3,173.1,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Arkansas,194,6277,6471,16,101.1,163.2,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+California,1252,11892,13144,87,53.7,90.6,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Colorado,842,3645,4487,18,106.2,89.7,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Connecticut,521,1015,1536,20,60.2,104.8,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Delaware,28,294,322,1,56.1,70.6,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Florida,2529,6573,9102,77,71.2,104.3,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Georgia,1701,12017,13718,47,122.3,197.0,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Hawaii,,,,,,,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Idaho,274,2809,3083,13,138.6,106.9,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Illinois,1622,9640,11262,90,76.9,141.1,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Indiana,2070,11810,13880,40,136.3,289.0,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Iowa,681,6499,7180,39,115.8,138.1,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Kansas,328,4516,4844,36,85.8,99.1,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Kentucky,1214,6734,7948,37,93.2,230.2,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Louisiana,329,11782,12111,21,151.7,359.2,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Maine,282,758,1040,14,80.2,74.8,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Maryland,492,2544,3036,20,72.2,129.0,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Massachusetts,192,1220,1412,19,134.7,53.5,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Michigan,1618,5774,7392,78,95.2,111.0,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Minnesota,625,3641,4266,50,116.9,74.6,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Mississippi,716,5424,6140,64,105.9,169.5,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Missouri,1109,9609,10718,44,166.4,176.5,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Montana,601,2967,3568,68,171.4,81.7,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Nebraska,330,4432,4762,21,115.8,125.2,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Nevada,225,3746,3971,17,157.4,150.6,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+New Hampshire,188,423,611,12,130.1,63.2,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+New Jersey,757,2213,2970,15,84.7,102.8,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+New Mexico,358,5458,5816,32,115.3,165.6,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+New York,632,4751,5383,36,83.2,68.9,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+North Carolina,723,5122,5845,53,80.5,93.4,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+North Dakota,177,2681,2858,20,102.9,74.0,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Ohio,2327,11968,14295,98,77.8,214.9,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Oklahoma,184,7343,7527,9,107.0,168.7,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Oregon,550,3971,4521,40,81.3,100.7,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Pennsylvania,1569,9363,10932,66,113.8,152.1,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Rhode Island,26,200,226,3,31.4,38.5,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+South Carolina,842,7106,7948,39,131.5,211.8,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+South Dakota,405,2360,2765,42,128.8,71.8,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Tennessee,710,6969,7679,42,54.2,162.6,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Texas,1150,26230,27380,69,80.6,147.3,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Utah,530,3103,3633,49,70.1,125.5,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Vermont,216,354,570,42,131.7,73.1,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Virginia,729,7463,8192,35,95.5,182.9,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Washington,920,2676,3596,96,68.5,77.6,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+West Virginia,641,1747,2388,30,107.9,116.1,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Wisconsin,818,6995,7813,33,94.0,122.3,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
+Wyoming,867,4314,5181,66,159.1,160.8,2014,https://ops.fhwa.dot.gov/freight/infrastructure/truck_parking/jasons_law/truckparkingsurvey/ch3.htm
