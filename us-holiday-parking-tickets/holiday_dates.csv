@@ -1,0 +1,408 @@
+city,state,holiday,date,weekday,tickets,normal_tickets_same_weekday,pct_of_normal,baseline_days
+Baltimore,MD,New Year's Day,2023-01-01,Sunday,180,266.5,67.5,4
+Baltimore,MD,Martin Luther King Jr. Day,2023-01-16,Monday,21,1034.0,2.0,5
+Baltimore,MD,Presidents' Day,2023-02-20,Monday,37,1105.0,3.3,8
+Baltimore,MD,Good Friday,2023-04-07,Friday,405,993.5,40.8,8
+Baltimore,MD,Easter Sunday,2023-04-09,Sunday,422,353.0,119.5,7
+Baltimore,MD,Memorial Day,2023-05-29,Monday,111,1020.0,10.9,7
+Baltimore,MD,Juneteenth,2023-06-19,Monday,14,1013.0,1.4,7
+Baltimore,MD,Independence Day,2023-07-04,Tuesday,56,1061.0,5.3,8
+Baltimore,MD,Labor Day,2023-09-04,Monday,31,924.5,3.4,8
+Baltimore,MD,Columbus Day / Indigenous Peoples' Day,2023-10-09,Monday,31,927.5,3.3,8
+Baltimore,MD,Halloween,2023-10-31,Tuesday,752,901.5,83.4,8
+Baltimore,MD,Veterans Day,2023-11-11,Saturday,220,287.0,76.7,8
+Baltimore,MD,Thanksgiving Day,2023-11-23,Thursday,36,825.5,4.4,8
+Baltimore,MD,Black Friday,2023-11-24,Friday,594,622.0,95.5,7
+Baltimore,MD,Christmas Eve,2023-12-24,Sunday,69,219.0,31.5,7
+Baltimore,MD,Christmas Day,2023-12-25,Monday,6,667.0,0.9,6
+Baltimore,MD,New Year's Eve,2023-12-31,Sunday,202,245.0,82.4,7
+Baltimore,MD,New Year's Day,2024-01-01,Monday,12,681.5,1.8,6
+Baltimore,MD,Martin Luther King Jr. Day,2024-01-15,Monday,19,718.0,2.6,6
+Baltimore,MD,Presidents' Day,2024-02-19,Monday,41,894.5,4.6,8
+Baltimore,MD,Good Friday,2024-03-29,Friday,41,826.0,5.0,8
+Baltimore,MD,Easter Sunday,2024-03-31,Sunday,221,273.5,80.8,8
+Baltimore,MD,Memorial Day,2024-05-27,Monday,70,796.0,8.8,8
+Baltimore,MD,Juneteenth,2024-06-19,Wednesday,26,782.5,3.3,8
+Baltimore,MD,Independence Day,2024-07-04,Thursday,77,765.0,10.1,8
+Baltimore,MD,Labor Day,2024-09-02,Monday,139,762.0,18.2,8
+Baltimore,MD,Columbus Day / Indigenous Peoples' Day,2024-10-14,Monday,18,760.0,2.4,7
+Baltimore,MD,Halloween,2024-10-31,Thursday,994,820.0,121.2,7
+Baltimore,MD,Veterans Day,2024-11-11,Monday,17,776.0,2.2,7
+Baltimore,MD,Thanksgiving Day,2024-11-28,Thursday,8,901.0,0.9,7
+Baltimore,MD,Black Friday,2024-11-29,Friday,350,809.0,43.3,8
+Baltimore,MD,Christmas Eve,2024-12-24,Tuesday,377,689.0,54.7,7
+Baltimore,MD,Christmas Day,2024-12-25,Wednesday,2,740.0,0.3,7
+Baltimore,MD,New Year's Eve,2024-12-31,Tuesday,1392,787.0,176.9,7
+Baltimore,MD,New Year's Day,2025-01-01,Wednesday,8,742.0,1.1,7
+Baltimore,MD,Martin Luther King Jr. Day,2025-01-20,Monday,17,918.0,1.9,7
+Baltimore,MD,Presidents' Day,2025-02-17,Monday,38,1004.0,3.8,7
+Baltimore,MD,Good Friday,2025-04-18,Friday,246,872.5,28.2,8
+Baltimore,MD,Easter Sunday,2025-04-20,Sunday,657,600.5,109.4,8
+Baltimore,MD,Memorial Day,2025-05-26,Monday,113,892.0,12.7,8
+Baltimore,MD,Juneteenth,2025-06-19,Thursday,62,904.5,6.9,8
+Baltimore,MD,Independence Day,2025-07-04,Friday,173,905.0,19.1,8
+Baltimore,MD,Labor Day,2025-09-01,Monday,51,1041.5,4.9,8
+Baltimore,MD,Columbus Day / Indigenous Peoples' Day,2025-10-13,Monday,22,1114.5,2.0,8
+Baltimore,MD,Halloween,2025-10-31,Friday,1036,1309.0,79.1,7
+Baltimore,MD,Veterans Day,2025-11-11,Tuesday,58,1282.0,4.5,8
+Baltimore,MD,Thanksgiving Day,2025-11-27,Thursday,350,1311.0,26.7,7
+Baltimore,MD,Black Friday,2025-11-28,Friday,898,1234.0,72.8,7
+Baltimore,MD,Christmas Eve,2025-12-24,Wednesday,797,1049.5,75.9,4
+Baltimore,MD,Christmas Day,2025-12-25,Thursday,15,1311.0,1.1,3
+Baltimore,MD,New Year's Eve,2025-12-31,Wednesday,633,1092.0,58.0,3
+Buffalo,NY,Martin Luther King Jr. Day,2023-01-16,Monday,64,680.0,9.4,5
+Buffalo,NY,Presidents' Day,2023-02-20,Monday,299,685.5,43.6,8
+Buffalo,NY,Good Friday,2023-04-07,Friday,78,296.5,26.3,8
+Buffalo,NY,Easter Sunday,2023-04-09,Sunday,49,94.0,52.1,7
+Buffalo,NY,Memorial Day,2023-05-29,Monday,102,576.0,17.7,7
+Buffalo,NY,Juneteenth,2023-06-19,Monday,97,576.0,16.8,7
+Buffalo,NY,Independence Day,2023-07-04,Tuesday,119,368.5,32.3,8
+Buffalo,NY,Labor Day,2023-09-04,Monday,110,482.5,22.8,8
+Buffalo,NY,Columbus Day / Indigenous Peoples' Day,2023-10-09,Monday,234,513.0,45.6,8
+Buffalo,NY,Halloween,2023-10-31,Tuesday,224,282.0,79.4,8
+Buffalo,NY,Veterans Day,2023-11-11,Saturday,197,109.5,179.9,8
+Buffalo,NY,Thanksgiving Day,2023-11-23,Thursday,113,597.5,18.9,8
+Buffalo,NY,Black Friday,2023-11-24,Friday,148,236.0,62.7,7
+Buffalo,NY,Christmas Eve,2023-12-24,Sunday,80,49.0,163.3,7
+Buffalo,NY,Christmas Day,2023-12-25,Monday,3,577.0,0.5,6
+Buffalo,NY,New Year's Eve,2023-12-31,Sunday,68,67.0,101.5,7
+Buffalo,NY,New Year's Day,2024-01-01,Monday,38,577.0,6.6,6
+Buffalo,NY,Martin Luther King Jr. Day,2024-01-15,Monday,87,761.0,11.4,6
+Buffalo,NY,Presidents' Day,2024-02-19,Monday,810,753.0,107.6,8
+Buffalo,NY,Good Friday,2024-03-29,Friday,141,320.0,44.1,8
+Buffalo,NY,Easter Sunday,2024-03-31,Sunday,104,115.5,90.0,8
+Buffalo,NY,Memorial Day,2024-05-27,Monday,278,541.5,51.3,8
+Buffalo,NY,Juneteenth,2024-06-19,Wednesday,184,448.5,41.0,8
+Buffalo,NY,Independence Day,2024-07-04,Thursday,261,772.5,33.8,8
+Buffalo,NY,Labor Day,2024-09-02,Monday,200,720.5,27.8,8
+Buffalo,NY,Columbus Day / Indigenous Peoples' Day,2024-10-14,Monday,248,713.0,34.8,7
+Buffalo,NY,Halloween,2024-10-31,Thursday,719,727.0,98.9,7
+Buffalo,NY,Veterans Day,2024-11-11,Monday,187,575.0,32.5,7
+Buffalo,NY,Thanksgiving Day,2024-11-28,Thursday,92,671.0,13.7,7
+Buffalo,NY,Black Friday,2024-11-29,Friday,236,440.0,53.6,8
+Buffalo,NY,Christmas Eve,2024-12-24,Tuesday,228,444.0,51.4,7
+Buffalo,NY,Christmas Day,2024-12-25,Wednesday,17,510.0,3.3,7
+Buffalo,NY,New Year's Eve,2024-12-31,Tuesday,370,444.0,83.3,7
+Buffalo,NY,New Year's Day,2025-01-01,Wednesday,124,474.0,26.2,7
+Buffalo,NY,Martin Luther King Jr. Day,2025-01-20,Monday,122,470.0,26.0,7
+Buffalo,NY,Presidents' Day,2025-02-17,Monday,194,568.0,34.2,7
+Buffalo,NY,Good Friday,2025-04-18,Friday,140,300.0,46.7,8
+Buffalo,NY,Easter Sunday,2025-04-20,Sunday,30,114.0,26.3,8
+Buffalo,NY,Memorial Day,2025-05-26,Monday,90,476.5,18.9,8
+Buffalo,NY,Juneteenth,2025-06-19,Thursday,179,508.5,35.2,8
+Buffalo,NY,Independence Day,2025-07-04,Friday,105,266.5,39.4,8
+Buffalo,NY,Labor Day,2025-09-01,Monday,175,460.0,38.0,8
+Buffalo,NY,Columbus Day / Indigenous Peoples' Day,2025-10-13,Monday,139,518.5,26.8,8
+Buffalo,NY,Halloween,2025-10-31,Friday,275,313.0,87.9,7
+Buffalo,NY,Veterans Day,2025-11-11,Tuesday,150,355.5,42.2,8
+Buffalo,NY,Thanksgiving Day,2025-11-27,Thursday,52,638.0,8.2,7
+Buffalo,NY,Black Friday,2025-11-28,Friday,221,331.0,66.8,7
+Buffalo,NY,Christmas Eve,2025-12-24,Wednesday,45,484.5,9.3,4
+Buffalo,NY,Christmas Day,2025-12-25,Thursday,9,781.0,1.2,3
+Buffalo,NY,New Year's Eve,2025-12-31,Wednesday,284,588.0,48.3,3
+Cambridge,MA,New Year's Day,2023-01-01,Sunday,3,23.0,13.0,4
+Cambridge,MA,Martin Luther King Jr. Day,2023-01-16,Monday,11,937.0,1.2,5
+Cambridge,MA,Presidents' Day,2023-02-20,Monday,31,1005.5,3.1,8
+Cambridge,MA,Good Friday,2023-04-07,Friday,1366,1159.0,117.9,8
+Cambridge,MA,Easter Sunday,2023-04-09,Sunday,2,13.0,15.4,7
+Cambridge,MA,Memorial Day,2023-05-29,Monday,4,1204.0,0.3,7
+Cambridge,MA,Juneteenth,2023-06-19,Monday,3,1132.0,0.3,7
+Cambridge,MA,Independence Day,2023-07-04,Tuesday,1,1177.0,0.1,8
+Cambridge,MA,Labor Day,2023-09-04,Monday,2,1230.5,0.2,8
+Cambridge,MA,Columbus Day / Indigenous Peoples' Day,2023-10-09,Monday,4,1251.0,0.3,8
+Cambridge,MA,Halloween,2023-10-31,Tuesday,915,1261.5,72.5,8
+Cambridge,MA,Veterans Day,2023-11-11,Saturday,7,973.5,0.7,8
+Cambridge,MA,Thanksgiving Day,2023-11-23,Thursday,0,1216.0,0.0,8
+Cambridge,MA,Black Friday,2023-11-24,Friday,1193,1160.0,102.8,7
+Cambridge,MA,Christmas Eve,2023-12-24,Sunday,0,6.0,0.0,7
+Cambridge,MA,Christmas Day,2023-12-25,Monday,0,1002.5,0.0,6
+Cambridge,MA,New Year's Eve,2023-12-31,Sunday,0,4.0,0.0,7
+Cambridge,MA,New Year's Day,2024-01-01,Monday,3,916.5,0.3,6
+Cambridge,MA,Martin Luther King Jr. Day,2024-01-15,Monday,1,916.5,0.1,6
+Cambridge,MA,Presidents' Day,2024-02-19,Monday,20,952.0,2.1,8
+Cambridge,MA,Good Friday,2024-03-29,Friday,898,986.0,91.1,8
+Cambridge,MA,Easter Sunday,2024-03-31,Sunday,1,12.0,8.3,8
+Cambridge,MA,Memorial Day,2024-05-27,Monday,3,1048.0,0.3,8
+Cambridge,MA,Juneteenth,2024-06-19,Wednesday,10,1132.0,0.9,8
+Cambridge,MA,Independence Day,2024-07-04,Thursday,17,991.5,1.7,8
+Cambridge,MA,Labor Day,2024-09-02,Monday,10,968.5,1.0,8
+Cambridge,MA,Columbus Day / Indigenous Peoples' Day,2024-10-14,Monday,15,1032.0,1.5,7
+Cambridge,MA,Halloween,2024-10-31,Thursday,944,1146.0,82.4,7
+Cambridge,MA,Veterans Day,2024-11-11,Monday,21,1012.0,2.1,7
+Cambridge,MA,Thanksgiving Day,2024-11-28,Thursday,9,1018.0,0.9,7
+Cambridge,MA,Black Friday,2024-11-29,Friday,1009,1051.0,96.0,8
+Cambridge,MA,Christmas Eve,2024-12-24,Tuesday,1,932.0,0.1,7
+Cambridge,MA,Christmas Day,2024-12-25,Wednesday,0,810.0,0.0,7
+Cambridge,MA,New Year's Eve,2024-12-31,Tuesday,589,968.0,60.8,7
+Cambridge,MA,New Year's Day,2025-01-01,Wednesday,6,912.0,0.7,7
+Cambridge,MA,Martin Luther King Jr. Day,2025-01-20,Monday,12,894.0,1.3,7
+Cambridge,MA,Presidents' Day,2025-02-17,Monday,3,898.0,0.3,7
+Cambridge,MA,Good Friday,2025-04-18,Friday,1106,974.0,113.6,8
+Cambridge,MA,Easter Sunday,2025-04-20,Sunday,9,19.0,47.4,8
+Cambridge,MA,Memorial Day,2025-05-26,Monday,3,1018.5,0.3,8
+Cambridge,MA,Juneteenth,2025-06-19,Thursday,3,1036.0,0.3,8
+Cambridge,MA,Independence Day,2025-07-04,Friday,4,934.0,0.4,8
+Cambridge,MA,Labor Day,2025-09-01,Monday,6,1077.5,0.6,8
+Cambridge,MA,Columbus Day / Indigenous Peoples' Day,2025-10-13,Monday,2,997.5,0.2,8
+Cambridge,MA,Halloween,2025-10-31,Friday,924,1122.0,82.4,7
+Cambridge,MA,Veterans Day,2025-11-11,Tuesday,5,1048.5,0.5,8
+Cambridge,MA,Thanksgiving Day,2025-11-27,Thursday,0,1095.0,0.0,7
+Cambridge,MA,Black Friday,2025-11-28,Friday,805,933.0,86.3,7
+Cambridge,MA,Christmas Eve,2025-12-24,Wednesday,113,1012.0,11.2,4
+Cambridge,MA,Christmas Day,2025-12-25,Thursday,0,1012.0,0.0,3
+Cambridge,MA,New Year's Eve,2025-12-31,Wednesday,715,1018.0,70.2,3
+Los Angeles,CA,New Year's Day,2023-01-01,Sunday,788,1456.5,54.1,4
+Los Angeles,CA,Martin Luther King Jr. Day,2023-01-16,Monday,1282,5853.0,21.9,5
+Los Angeles,CA,Presidents' Day,2023-02-20,Monday,1444,6176.0,23.4,8
+Los Angeles,CA,Good Friday,2023-04-07,Friday,5745,6128.0,93.8,8
+Los Angeles,CA,Easter Sunday,2023-04-09,Sunday,1677,1733.0,96.8,7
+Los Angeles,CA,Memorial Day,2023-05-29,Monday,1611,6479.0,24.9,7
+Los Angeles,CA,Juneteenth,2023-06-19,Monday,1337,6447.0,20.7,7
+Los Angeles,CA,Independence Day,2023-07-04,Tuesday,1204,6773.5,17.8,8
+Los Angeles,CA,Labor Day,2023-09-04,Monday,1534,6350.5,24.2,8
+Los Angeles,CA,Columbus Day / Indigenous Peoples' Day,2023-10-09,Monday,1217,6519.0,18.7,8
+Los Angeles,CA,Halloween,2023-10-31,Tuesday,5685,6878.0,82.7,8
+Los Angeles,CA,Veterans Day,2023-11-11,Saturday,1805,3115.0,57.9,8
+Los Angeles,CA,Thanksgiving Day,2023-11-23,Thursday,1253,6624.0,18.9,8
+Los Angeles,CA,Black Friday,2023-11-24,Friday,3233,5614.0,57.6,7
+Los Angeles,CA,Christmas Eve,2023-12-24,Sunday,792,1464.0,54.1,7
+Los Angeles,CA,Christmas Day,2023-12-25,Monday,698,5850.0,11.9,6
+Los Angeles,CA,New Year's Eve,2023-12-31,Sunday,1135,1464.0,77.5,7
+Los Angeles,CA,New Year's Day,2024-01-01,Monday,1179,5807.5,20.3,6
+Los Angeles,CA,Martin Luther King Jr. Day,2024-01-15,Monday,1334,5793.5,23.0,6
+Los Angeles,CA,Presidents' Day,2024-02-19,Monday,1008,6561.5,15.4,8
+Los Angeles,CA,Good Friday,2024-03-29,Friday,4640,5878.0,78.9,8
+Los Angeles,CA,Easter Sunday,2024-03-31,Sunday,1360,1825.0,74.5,8
+Los Angeles,CA,Memorial Day,2024-05-27,Monday,1606,6270.0,25.6,8
+Los Angeles,CA,Juneteenth,2024-06-19,Wednesday,1535,6626.0,23.2,8
+Los Angeles,CA,Independence Day,2024-07-04,Thursday,1486,7152.5,20.8,8
+Los Angeles,CA,Labor Day,2024-09-02,Monday,1665,6561.0,25.4,8
+Los Angeles,CA,Columbus Day / Indigenous Peoples' Day,2024-10-14,Monday,1434,6544.0,21.9,7
+Los Angeles,CA,Halloween,2024-10-31,Thursday,5022,7158.0,70.2,7
+Los Angeles,CA,Veterans Day,2024-11-11,Monday,1185,6685.0,17.7,7
+Los Angeles,CA,Thanksgiving Day,2024-11-28,Thursday,1200,7158.0,16.8,7
+Los Angeles,CA,Black Friday,2024-11-29,Friday,3997,6114.0,65.4,8
+Los Angeles,CA,Christmas Eve,2024-12-24,Tuesday,729,6699.0,10.9,7
+Los Angeles,CA,Christmas Day,2024-12-25,Wednesday,786,6543.0,12.0,7
+Los Angeles,CA,New Year's Eve,2024-12-31,Tuesday,4077,6699.0,60.9,7
+Los Angeles,CA,New Year's Day,2025-01-01,Wednesday,1314,6543.0,20.1,7
+Los Angeles,CA,Martin Luther King Jr. Day,2025-01-20,Monday,1239,6096.0,20.3,7
+Los Angeles,CA,Presidents' Day,2025-02-17,Monday,2262,6839.0,33.1,7
+Los Angeles,CA,Good Friday,2025-04-18,Friday,6765,6957.5,97.2,8
+Los Angeles,CA,Easter Sunday,2025-04-20,Sunday,1733,1834.0,94.5,8
+Los Angeles,CA,Memorial Day,2025-05-26,Monday,1687,7578.0,22.3,8
+Los Angeles,CA,Juneteenth,2025-06-19,Thursday,1570,8470.0,18.5,8
+Los Angeles,CA,Independence Day,2025-07-04,Friday,1434,7685.0,18.7,8
+Los Angeles,CA,Labor Day,2025-09-01,Monday,1425,7091.0,20.1,8
+Los Angeles,CA,Columbus Day / Indigenous Peoples' Day,2025-10-13,Monday,1432,6908.5,20.7,8
+Los Angeles,CA,Halloween,2025-10-31,Friday,4989,6564.0,76.0,7
+Los Angeles,CA,Veterans Day,2025-11-11,Tuesday,1489,7181.0,20.7,8
+Los Angeles,CA,Thanksgiving Day,2025-11-27,Thursday,1262,7452.0,16.9,7
+Los Angeles,CA,Black Friday,2025-11-28,Friday,4080,6124.0,66.6,7
+Los Angeles,CA,Christmas Eve,2025-12-24,Wednesday,2835,6920.5,41.0,4
+Los Angeles,CA,Christmas Day,2025-12-25,Thursday,937,7452.0,12.6,3
+Los Angeles,CA,New Year's Eve,2025-12-31,Wednesday,4073,7324.0,55.6,3
+New York City,NY,New Year's Day,2023-01-01,Sunday,3722,7194.5,51.7,4
+New York City,NY,Martin Luther King Jr. Day,2023-01-16,Monday,21279,29501.0,72.1,5
+New York City,NY,Presidents' Day,2023-02-20,Monday,21146,33786.5,62.6,8
+New York City,NY,Good Friday,2023-04-07,Friday,26821,34158.0,78.5,8
+New York City,NY,Easter Sunday,2023-04-09,Sunday,7512,7227.0,103.9,7
+New York City,NY,Memorial Day,2023-05-29,Monday,6408,33556.0,19.1,7
+New York City,NY,Juneteenth,2023-06-19,Monday,13676,30758.0,44.5,7
+New York City,NY,Independence Day,2023-07-04,Tuesday,3245,35447.5,9.2,8
+New York City,NY,Labor Day,2023-09-04,Monday,5436,29946.0,18.2,8
+New York City,NY,Columbus Day / Indigenous Peoples' Day,2023-10-09,Monday,14053,30220.0,46.5,8
+New York City,NY,Halloween,2023-10-31,Tuesday,30893,32877.0,94.0,8
+New York City,NY,Veterans Day,2023-11-11,Saturday,13000,18988.0,68.5,8
+New York City,NY,Thanksgiving Day,2023-11-23,Thursday,3880,30234.0,12.8,8
+New York City,NY,Black Friday,2023-11-24,Friday,37282,24248.0,153.8,7
+New York City,NY,Christmas Eve,2023-12-24,Sunday,5084,5113.0,99.4,7
+New York City,NY,Christmas Day,2023-12-25,Monday,2925,27381.0,10.7,6
+New York City,NY,New Year's Eve,2023-12-31,Sunday,3107,5113.0,60.8,7
+New York City,NY,New Year's Day,2024-01-01,Monday,3283,27381.0,12.0,6
+New York City,NY,Martin Luther King Jr. Day,2024-01-15,Monday,16565,30293.5,54.7,6
+New York City,NY,Presidents' Day,2024-02-19,Monday,20335,32399.5,62.8,8
+New York City,NY,Good Friday,2024-03-29,Friday,17346,33242.5,52.2,8
+New York City,NY,Easter Sunday,2024-03-31,Sunday,6808,7492.5,90.9,8
+New York City,NY,Memorial Day,2024-05-27,Monday,6714,32814.0,20.5,8
+New York City,NY,Juneteenth,2024-06-19,Wednesday,19881,30937.0,64.3,8
+New York City,NY,Independence Day,2024-07-04,Thursday,6061,35181.0,17.2,8
+New York City,NY,Labor Day,2024-09-02,Monday,6117,32108.0,19.1,8
+New York City,NY,Columbus Day / Indigenous Peoples' Day,2024-10-14,Monday,17117,33025.0,51.8,7
+New York City,NY,Halloween,2024-10-31,Thursday,27080,32577.0,83.1,7
+New York City,NY,Veterans Day,2024-11-11,Monday,19507,30999.0,62.9,7
+New York City,NY,Thanksgiving Day,2024-11-28,Thursday,3489,25967.0,13.4,7
+New York City,NY,Black Friday,2024-11-29,Friday,39879,26417.5,151.0,8
+New York City,NY,Christmas Eve,2024-12-24,Tuesday,14054,26143.0,53.8,7
+New York City,NY,Christmas Day,2024-12-25,Wednesday,3440,21799.0,15.8,7
+New York City,NY,New Year's Eve,2024-12-31,Tuesday,16224,26143.0,62.1,7
+New York City,NY,New Year's Day,2025-01-01,Wednesday,4525,21799.0,20.8,7
+New York City,NY,Martin Luther King Jr. Day,2025-01-20,Monday,14523,23645.0,61.4,7
+New York City,NY,Presidents' Day,2025-02-17,Monday,22045,28203.0,78.2,7
+New York City,NY,Good Friday,2025-04-18,Friday,22964,31623.5,72.6,8
+New York City,NY,Easter Sunday,2025-04-20,Sunday,7898,7908.0,99.9,8
+New York City,NY,Memorial Day,2025-05-26,Monday,8231,31303.5,26.3,8
+New York City,NY,Juneteenth,2025-06-19,Thursday,23491,33359.0,70.4,8
+New York City,NY,Independence Day,2025-07-04,Friday,5379,29028.0,18.5,8
+New York City,NY,Labor Day,2025-09-01,Monday,6544,27567.5,23.7,8
+New York City,NY,Columbus Day / Indigenous Peoples' Day,2025-10-13,Monday,18380,31469.5,58.4,8
+New York City,NY,Halloween,2025-10-31,Friday,26950,34486.0,78.1,7
+New York City,NY,Veterans Day,2025-11-11,Tuesday,21332,33704.0,63.3,8
+New York City,NY,Thanksgiving Day,2025-11-27,Thursday,5126,29601.0,17.3,7
+New York City,NY,Black Friday,2025-11-28,Friday,38927,24611.0,158.2,7
+New York City,NY,Christmas Eve,2025-12-24,Wednesday,22553,23843.0,94.6,4
+New York City,NY,Christmas Day,2025-12-25,Thursday,4386,29405.0,14.9,3
+New York City,NY,New Year's Eve,2025-12-31,Wednesday,11238,22593.0,49.7,3
+San Francisco,CA,New Year's Day,2023-01-01,Sunday,146,649.5,22.5,4
+San Francisco,CA,Martin Luther King Jr. Day,2023-01-16,Monday,1676,3840.0,43.6,5
+San Francisco,CA,Presidents' Day,2023-02-20,Monday,1531,3953.0,38.7,8
+San Francisco,CA,Good Friday,2023-04-07,Friday,4503,4175.0,107.9,8
+San Francisco,CA,Easter Sunday,2023-04-09,Sunday,770,784.0,98.2,7
+San Francisco,CA,Memorial Day,2023-05-29,Monday,1636,3733.0,43.8,7
+San Francisco,CA,Juneteenth,2023-06-19,Monday,1550,3771.0,41.1,7
+San Francisco,CA,Independence Day,2023-07-04,Tuesday,1632,3983.5,41.0,8
+San Francisco,CA,Labor Day,2023-09-04,Monday,1681,3825.5,43.9,8
+San Francisco,CA,Columbus Day / Indigenous Peoples' Day,2023-10-09,Monday,1552,3854.0,40.3,8
+San Francisco,CA,Halloween,2023-10-31,Tuesday,3669,4746.0,77.3,8
+San Francisco,CA,Veterans Day,2023-11-11,Saturday,1698,1344.5,126.3,8
+San Francisco,CA,Thanksgiving Day,2023-11-23,Thursday,181,4279.0,4.2,8
+San Francisco,CA,Black Friday,2023-11-24,Friday,1427,4426.0,32.2,7
+San Francisco,CA,Christmas Eve,2023-12-24,Sunday,354,724.0,48.9,7
+San Francisco,CA,Christmas Day,2023-12-25,Monday,92,3664.0,2.5,6
+San Francisco,CA,New Year's Eve,2023-12-31,Sunday,583,738.0,79.0,7
+San Francisco,CA,New Year's Day,2024-01-01,Monday,158,3664.0,4.3,6
+San Francisco,CA,Martin Luther King Jr. Day,2024-01-15,Monday,1787,3881.5,46.0,6
+San Francisco,CA,Presidents' Day,2024-02-19,Monday,1679,4072.0,41.2,8
+San Francisco,CA,Good Friday,2024-03-29,Friday,3519,4655.0,75.6,8
+San Francisco,CA,Easter Sunday,2024-03-31,Sunday,798,812.5,98.2,8
+San Francisco,CA,Memorial Day,2024-05-27,Monday,1629,3751.5,43.4,8
+San Francisco,CA,Juneteenth,2024-06-19,Wednesday,1447,4151.0,34.9,8
+San Francisco,CA,Independence Day,2024-07-04,Thursday,1491,4441.0,33.6,8
+San Francisco,CA,Labor Day,2024-09-02,Monday,1670,3651.0,45.7,8
+San Francisco,CA,Columbus Day / Indigenous Peoples' Day,2024-10-14,Monday,1508,4071.0,37.0,7
+San Francisco,CA,Halloween,2024-10-31,Thursday,4194,4912.0,85.4,7
+San Francisco,CA,Veterans Day,2024-11-11,Monday,1600,4089.0,39.1,7
+San Francisco,CA,Thanksgiving Day,2024-11-28,Thursday,113,4678.0,2.4,7
+San Francisco,CA,Black Friday,2024-11-29,Friday,1553,4653.5,33.4,8
+San Francisco,CA,Christmas Eve,2024-12-24,Tuesday,3892,4679.0,83.2,7
+San Francisco,CA,Christmas Day,2024-12-25,Wednesday,108,4669.0,2.3,7
+San Francisco,CA,New Year's Eve,2024-12-31,Tuesday,4054,4771.0,85.0,7
+San Francisco,CA,New Year's Day,2025-01-01,Wednesday,238,4669.0,5.1,7
+San Francisco,CA,Martin Luther King Jr. Day,2025-01-20,Monday,1444,4062.0,35.5,7
+San Francisco,CA,Presidents' Day,2025-02-17,Monday,1763,4287.0,41.1,7
+San Francisco,CA,Good Friday,2025-04-18,Friday,5286,5002.5,105.7,8
+San Francisco,CA,Easter Sunday,2025-04-20,Sunday,730,909.5,80.3,8
+San Francisco,CA,Memorial Day,2025-05-26,Monday,1970,4213.5,46.8,8
+San Francisco,CA,Juneteenth,2025-06-19,Thursday,1823,4973.5,36.7,8
+San Francisco,CA,Independence Day,2025-07-04,Friday,1625,4801.0,33.8,8
+San Francisco,CA,Labor Day,2025-09-01,Monday,1789,4399.0,40.7,8
+San Francisco,CA,Columbus Day / Indigenous Peoples' Day,2025-10-13,Monday,1516,4408.5,34.4,8
+San Francisco,CA,Halloween,2025-10-31,Friday,3942,5127.0,76.9,7
+San Francisco,CA,Veterans Day,2025-11-11,Tuesday,1641,4924.5,33.3,8
+San Francisco,CA,Thanksgiving Day,2025-11-27,Thursday,228,5100.0,4.5,7
+San Francisco,CA,Black Friday,2025-11-28,Friday,1512,4657.0,32.5,7
+San Francisco,CA,Christmas Eve,2025-12-24,Wednesday,3925,4709.5,83.3,4
+San Francisco,CA,Christmas Day,2025-12-25,Thursday,212,5100.0,4.2,3
+San Francisco,CA,New Year's Eve,2025-12-31,Wednesday,3801,4758.0,79.9,3
+Syracuse,NY,New Year's Day,2023-01-01,Sunday,51,59.5,85.7,4
+Syracuse,NY,Martin Luther King Jr. Day,2023-01-16,Monday,83,311.0,26.7,5
+Syracuse,NY,Presidents' Day,2023-02-20,Monday,73,287.0,25.4,8
+Syracuse,NY,Good Friday,2023-04-07,Friday,102,209.0,48.8,8
+Syracuse,NY,Easter Sunday,2023-04-09,Sunday,60,46.0,130.4,7
+Syracuse,NY,Memorial Day,2023-05-29,Monday,11,190.0,5.8,7
+Syracuse,NY,Juneteenth,2023-06-19,Monday,18,241.0,7.5,7
+Syracuse,NY,Independence Day,2023-07-04,Tuesday,30,232.0,12.9,8
+Syracuse,NY,Labor Day,2023-09-04,Monday,47,284.5,16.5,8
+Syracuse,NY,Columbus Day / Indigenous Peoples' Day,2023-10-09,Monday,24,220.5,10.9,8
+Syracuse,NY,Halloween,2023-10-31,Tuesday,175,213.0,82.2,8
+Syracuse,NY,Veterans Day,2023-11-11,Saturday,23,33.5,68.7,8
+Syracuse,NY,Thanksgiving Day,2023-11-23,Thursday,8,238.0,3.4,8
+Syracuse,NY,Black Friday,2023-11-24,Friday,67,185.0,36.2,7
+Syracuse,NY,Christmas Eve,2023-12-24,Sunday,7,54.0,13.0,7
+Syracuse,NY,Christmas Day,2023-12-25,Monday,2,218.0,0.9,6
+Syracuse,NY,New Year's Eve,2023-12-31,Sunday,17,54.0,31.5,7
+Syracuse,NY,New Year's Day,2024-01-01,Monday,9,231.5,3.9,6
+Syracuse,NY,Martin Luther King Jr. Day,2024-01-15,Monday,58,256.5,22.6,6
+Syracuse,NY,Presidents' Day,2024-02-19,Monday,45,289.0,15.6,8
+Syracuse,NY,Good Friday,2024-03-29,Friday,193,169.0,114.2,8
+Syracuse,NY,Easter Sunday,2024-03-31,Sunday,51,44.0,115.9,8
+Syracuse,NY,Memorial Day,2024-05-27,Monday,15,218.0,6.9,8
+Syracuse,NY,Juneteenth,2024-06-19,Wednesday,18,207.5,8.7,8
+Syracuse,NY,Independence Day,2024-07-04,Thursday,57,216.5,26.3,8
+Syracuse,NY,Labor Day,2024-09-02,Monday,24,237.0,10.1,8
+Syracuse,NY,Columbus Day / Indigenous Peoples' Day,2024-10-14,Monday,34,262.0,13.0,7
+Syracuse,NY,Halloween,2024-10-31,Thursday,178,275.0,64.7,7
+Syracuse,NY,Veterans Day,2024-11-11,Monday,17,263.0,6.5,7
+Syracuse,NY,Thanksgiving Day,2024-11-28,Thursday,12,261.0,4.6,7
+Syracuse,NY,Black Friday,2024-11-29,Friday,29,208.5,13.9,8
+Syracuse,NY,Christmas Eve,2024-12-24,Tuesday,87,251.0,34.7,7
+Syracuse,NY,Christmas Day,2024-12-25,Wednesday,4,196.0,2.0,7
+Syracuse,NY,New Year's Eve,2024-12-31,Tuesday,136,270.0,50.4,7
+Syracuse,NY,New Year's Day,2025-01-01,Wednesday,69,259.0,26.6,7
+Syracuse,NY,Martin Luther King Jr. Day,2025-01-20,Monday,94,273.0,34.4,7
+Syracuse,NY,Presidents' Day,2025-02-17,Monday,192,297.0,64.6,7
+Syracuse,NY,Good Friday,2025-04-18,Friday,220,246.0,89.4,8
+Syracuse,NY,Easter Sunday,2025-04-20,Sunday,0,12.5,0.0,8
+Syracuse,NY,Memorial Day,2025-05-26,Monday,25,224.5,11.1,8
+Syracuse,NY,Juneteenth,2025-06-19,Thursday,13,202.5,6.4,8
+Syracuse,NY,Independence Day,2025-07-04,Friday,8,209.0,3.8,8
+Syracuse,NY,Labor Day,2025-09-01,Monday,22,202.0,10.9,8
+Syracuse,NY,Columbus Day / Indigenous Peoples' Day,2025-10-13,Monday,21,202.5,10.4,8
+Syracuse,NY,Halloween,2025-10-31,Friday,431,177.0,243.5,7
+Syracuse,NY,Veterans Day,2025-11-11,Tuesday,95,284.0,33.5,8
+Syracuse,NY,Thanksgiving Day,2025-11-27,Thursday,11,217.0,5.1,7
+Syracuse,NY,Black Friday,2025-11-28,Friday,156,173.0,90.2,7
+Syracuse,NY,Christmas Eve,2025-12-24,Wednesday,75,199.5,37.6,4
+Syracuse,NY,Christmas Day,2025-12-25,Thursday,1,216.0,0.5,3
+Syracuse,NY,New Year's Eve,2025-12-31,Wednesday,246,228.0,107.9,3
+Washington,DC,New Year's Day,2023-01-01,Sunday,333,397.5,83.8,4
+Washington,DC,Martin Luther King Jr. Day,2023-01-16,Monday,103,4223.0,2.4,5
+Washington,DC,Presidents' Day,2023-02-20,Monday,141,4282.5,3.3,8
+Washington,DC,Good Friday,2023-04-07,Friday,4679,4804.5,97.4,8
+Washington,DC,Easter Sunday,2023-04-09,Sunday,366,499.0,73.3,7
+Washington,DC,Memorial Day,2023-05-29,Monday,396,4330.0,9.1,7
+Washington,DC,Juneteenth,2023-06-19,Monday,404,4332.0,9.3,7
+Washington,DC,Independence Day,2023-07-04,Tuesday,413,5370.5,7.7,8
+Washington,DC,Labor Day,2023-09-04,Monday,254,3881.0,6.5,8
+Washington,DC,Columbus Day / Indigenous Peoples' Day,2023-10-09,Monday,87,4183.5,2.1,8
+Washington,DC,Halloween,2023-10-31,Tuesday,4992,5053.5,98.8,8
+Washington,DC,Veterans Day,2023-11-11,Saturday,540,1940.0,27.8,8
+Washington,DC,Thanksgiving Day,2023-11-23,Thursday,31,4240.5,0.7,8
+Washington,DC,Black Friday,2023-11-24,Friday,258,4166.0,6.2,7
+Washington,DC,Christmas Eve,2023-12-24,Sunday,178,322.0,55.3,7
+Washington,DC,Christmas Day,2023-12-25,Monday,48,3246.5,1.5,6
+Washington,DC,New Year's Eve,2023-12-31,Sunday,216,322.0,67.1,7
+Washington,DC,New Year's Day,2024-01-01,Monday,98,3246.5,3.0,6
+Washington,DC,Martin Luther King Jr. Day,2024-01-15,Monday,81,3231.5,2.5,6
+Washington,DC,Presidents' Day,2024-02-19,Monday,116,3164.5,3.7,8
+Washington,DC,Good Friday,2024-03-29,Friday,4806,4309.5,111.5,8
+Washington,DC,Easter Sunday,2024-03-31,Sunday,415,444.5,93.4,8
+Washington,DC,Memorial Day,2024-05-27,Monday,146,3812.5,3.8,8
+Washington,DC,Juneteenth,2024-06-19,Wednesday,218,4617.5,4.7,8
+Washington,DC,Independence Day,2024-07-04,Thursday,320,4615.5,6.9,8
+Washington,DC,Labor Day,2024-09-02,Monday,280,3572.0,7.8,8
+Washington,DC,Columbus Day / Indigenous Peoples' Day,2024-10-14,Monday,139,3587.0,3.9,7
+Washington,DC,Halloween,2024-10-31,Thursday,3650,4626.0,78.9,7
+Washington,DC,Veterans Day,2024-11-11,Monday,92,3467.0,2.7,7
+Washington,DC,Thanksgiving Day,2024-11-28,Thursday,50,3602.0,1.4,7
+Washington,DC,Black Friday,2024-11-29,Friday,175,3595.5,4.9,8
+Washington,DC,Christmas Eve,2024-12-24,Tuesday,1083,3746.0,28.9,7
+Washington,DC,Christmas Day,2024-12-25,Wednesday,11,2913.0,0.4,7
+Washington,DC,New Year's Eve,2024-12-31,Tuesday,2148,3746.0,57.3,7
+Washington,DC,New Year's Day,2025-01-01,Wednesday,116,3026.0,3.8,7
+Washington,DC,Martin Luther King Jr. Day,2025-01-20,Monday,97,2793.0,3.5,7
+Washington,DC,Presidents' Day,2025-02-17,Monday,92,3158.0,2.9,7
+Washington,DC,Good Friday,2025-04-18,Friday,3924,4069.5,96.4,8
+Washington,DC,Easter Sunday,2025-04-20,Sunday,449,675.5,66.5,8
+Washington,DC,Memorial Day,2025-05-26,Monday,101,3932.0,2.6,8
+Washington,DC,Juneteenth,2025-06-19,Thursday,246,4262.5,5.8,8
+Washington,DC,Independence Day,2025-07-04,Friday,362,3232.5,11.2,8
+Washington,DC,Labor Day,2025-09-01,Monday,145,2629.0,5.5,8
+Washington,DC,Columbus Day / Indigenous Peoples' Day,2025-10-13,Monday,69,3495.0,2.0,8
+Washington,DC,Halloween,2025-10-31,Friday,3265,3899.0,83.7,7
+Washington,DC,Veterans Day,2025-11-11,Tuesday,78,3786.0,2.1,8
+Washington,DC,Thanksgiving Day,2025-11-27,Thursday,21,4206.0,0.5,7
+Washington,DC,Black Friday,2025-11-28,Friday,96,3578.0,2.7,7
+Washington,DC,Christmas Eve,2025-12-24,Wednesday,1454,4288.5,33.9,4
+Washington,DC,Christmas Day,2025-12-25,Thursday,18,4405.0,0.4,3
+Washington,DC,New Year's Eve,2025-12-31,Wednesday,2545,4359.0,58.4,3

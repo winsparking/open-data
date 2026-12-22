@@ -1,0 +1,57 @@
+city,state,weekday,tickets,pct_of_week,avg_tickets_per_day
+New York City,NY,Sunday,1068104,4.0,6803.2
+New York City,NY,Monday,4250601,15.8,27073.9
+New York City,NY,Tuesday,5077463,18.8,32340.5
+New York City,NY,Wednesday,4441533,16.5,28290.0
+New York City,NY,Thursday,4953547,18.4,31753.5
+New York City,NY,Friday,4528045,16.8,29025.9
+New York City,NY,Saturday,2666588,9.9,17093.5
+Los Angeles,CA,Sunday,252456,4.4,1608.0
+Los Angeles,CA,Monday,884156,15.6,5631.6
+Los Angeles,CA,Tuesday,1068507,18.8,6805.8
+Los Angeles,CA,Wednesday,1015639,17.9,6510.5
+Los Angeles,CA,Thursday,1063569,18.7,6817.8
+Los Angeles,CA,Friday,928603,16.3,5952.6
+Los Angeles,CA,Saturday,469215,8.3,3007.8
+San Francisco,CA,Sunday,127038,3.5,809.2
+San Francisco,CA,Monday,565389,15.4,3601.2
+San Francisco,CA,Tuesday,706771,19.2,4530.6
+San Francisco,CA,Wednesday,671015,18.3,4301.4
+San Francisco,CA,Thursday,675515,18.4,4330.2
+San Francisco,CA,Friday,676408,18.4,4335.9
+San Francisco,CA,Saturday,252187,6.9,1616.6
+Washington,DC,Sunday,69762,2.0,444.3
+Washington,DC,Monday,493479,14.3,3143.2
+Washington,DC,Tuesday,658937,19.1,4197.1
+Washington,DC,Wednesday,692473,20.1,4410.7
+Washington,DC,Thursday,681905,19.7,4371.2
+Washington,DC,Friday,593542,17.2,3804.8
+Washington,DC,Saturday,263315,7.6,1687.9
+Baltimore,MD,Sunday,57304,7.1,365.0
+Baltimore,MD,Monday,124455,15.4,792.7
+Baltimore,MD,Tuesday,145541,18.0,927.0
+Baltimore,MD,Wednesday,142877,17.6,910.0
+Baltimore,MD,Thursday,140348,17.3,899.7
+Baltimore,MD,Friday,129361,16.0,829.2
+Baltimore,MD,Saturday,70357,8.7,451.0
+Buffalo,NY,Sunday,14985,3.9,96.1
+Buffalo,NY,Monday,85263,22.3,546.6
+Buffalo,NY,Tuesday,59494,15.6,381.4
+Buffalo,NY,Wednesday,61004,16.0,391.1
+Buffalo,NY,Thursday,95002,24.9,612.9
+Buffalo,NY,Friday,49650,13.0,320.3
+Buffalo,NY,Saturday,16870,4.4,108.8
+Cambridge,MA,Sunday,2226,0.2,14.2
+Cambridge,MA,Monday,136046,15.0,866.5
+Cambridge,MA,Tuesday,160252,17.7,1020.7
+Cambridge,MA,Wednesday,167062,18.5,1064.1
+Cambridge,MA,Thursday,158284,17.5,1014.6
+Cambridge,MA,Friday,154222,17.0,988.6
+Cambridge,MA,Saturday,126941,14.0,813.7
+Syracuse,NY,Sunday,5935,3.1,37.8
+Syracuse,NY,Monday,33124,17.5,211.0
+Syracuse,NY,Tuesday,37954,20.0,241.7
+Syracuse,NY,Wednesday,36643,19.3,233.4
+Syracuse,NY,Thursday,36270,19.1,232.5
+Syracuse,NY,Friday,31587,16.7,202.5
+Syracuse,NY,Saturday,7900,4.2,50.6

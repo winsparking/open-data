@@ -1,0 +1,1177 @@
+city,state,weekday,hour,hour_label,tickets,pct_of_city_tickets
+New York City,NY,Sunday,0,12 AM,15977,0.059
+New York City,NY,Sunday,1,1 AM,16150,0.06
+New York City,NY,Sunday,2,2 AM,13739,0.051
+New York City,NY,Sunday,3,3 AM,9373,0.035
+New York City,NY,Sunday,4,4 AM,4747,0.018
+New York City,NY,Sunday,5,5 AM,6228,0.023
+New York City,NY,Sunday,6,6 AM,48591,0.18
+New York City,NY,Sunday,7,7 AM,119084,0.441
+New York City,NY,Sunday,8,8 AM,103133,0.382
+New York City,NY,Sunday,9,9 AM,78062,0.289
+New York City,NY,Sunday,10,10 AM,70772,0.262
+New York City,NY,Sunday,11,11 AM,83193,0.308
+New York City,NY,Sunday,12,12 PM,87117,0.323
+New York City,NY,Sunday,13,1 PM,108411,0.402
+New York City,NY,Sunday,14,2 PM,89648,0.332
+New York City,NY,Sunday,15,3 PM,61562,0.228
+New York City,NY,Sunday,16,4 PM,44450,0.165
+New York City,NY,Sunday,17,5 PM,39346,0.146
+New York City,NY,Sunday,18,6 PM,22099,0.082
+New York City,NY,Sunday,19,7 PM,10350,0.038
+New York City,NY,Sunday,20,8 PM,9241,0.034
+New York City,NY,Sunday,21,9 PM,9490,0.035
+New York City,NY,Sunday,22,10 PM,9760,0.036
+New York City,NY,Sunday,23,11 PM,7421,0.028
+New York City,NY,Monday,0,12 AM,12915,0.048
+New York City,NY,Monday,1,1 AM,27740,0.103
+New York City,NY,Monday,2,2 AM,16863,0.062
+New York City,NY,Monday,3,3 AM,12347,0.046
+New York City,NY,Monday,4,4 AM,7352,0.027
+New York City,NY,Monday,5,5 AM,37739,0.14
+New York City,NY,Monday,6,6 AM,129475,0.48
+New York City,NY,Monday,7,7 AM,284240,1.053
+New York City,NY,Monday,8,8 AM,506111,1.876
+New York City,NY,Monday,9,9 AM,537805,1.993
+New York City,NY,Monday,10,10 AM,368987,1.367
+New York City,NY,Monday,11,11 AM,492490,1.825
+New York City,NY,Monday,12,12 PM,420952,1.56
+New York City,NY,Monday,13,1 PM,373718,1.385
+New York City,NY,Monday,14,2 PM,322061,1.193
+New York City,NY,Monday,15,3 PM,240044,0.89
+New York City,NY,Monday,16,4 PM,153062,0.567
+New York City,NY,Monday,17,5 PM,123500,0.458
+New York City,NY,Monday,18,6 PM,54762,0.203
+New York City,NY,Monday,19,7 PM,23796,0.088
+New York City,NY,Monday,20,8 PM,51881,0.192
+New York City,NY,Monday,21,9 PM,27709,0.103
+New York City,NY,Monday,22,10 PM,15790,0.059
+New York City,NY,Monday,23,11 PM,9148,0.034
+New York City,NY,Tuesday,0,12 AM,19593,0.073
+New York City,NY,Tuesday,1,1 AM,40631,0.151
+New York City,NY,Tuesday,2,2 AM,28724,0.106
+New York City,NY,Tuesday,3,3 AM,17990,0.067
+New York City,NY,Tuesday,4,4 AM,8989,0.033
+New York City,NY,Tuesday,5,5 AM,42783,0.159
+New York City,NY,Tuesday,6,6 AM,141195,0.523
+New York City,NY,Tuesday,7,7 AM,309106,1.145
+New York City,NY,Tuesday,8,8 AM,573518,2.125
+New York City,NY,Tuesday,9,9 AM,632761,2.345
+New York City,NY,Tuesday,10,10 AM,426178,1.579
+New York City,NY,Tuesday,11,11 AM,589630,2.185
+New York City,NY,Tuesday,12,12 PM,504647,1.87
+New York City,NY,Tuesday,13,1 PM,451379,1.673
+New York City,NY,Tuesday,14,2 PM,389580,1.444
+New York City,NY,Tuesday,15,3 PM,293277,1.087
+New York City,NY,Tuesday,16,4 PM,182752,0.677
+New York City,NY,Tuesday,17,5 PM,152389,0.565
+New York City,NY,Tuesday,18,6 PM,63975,0.237
+New York City,NY,Tuesday,19,7 PM,29334,0.109
+New York City,NY,Tuesday,20,8 PM,74622,0.277
+New York City,NY,Tuesday,21,9 PM,51237,0.19
+New York City,NY,Tuesday,22,10 PM,31639,0.117
+New York City,NY,Tuesday,23,11 PM,21420,0.079
+New York City,NY,Wednesday,0,12 AM,29049,0.108
+New York City,NY,Wednesday,1,1 AM,38536,0.143
+New York City,NY,Wednesday,2,2 AM,33454,0.124
+New York City,NY,Wednesday,3,3 AM,19930,0.074
+New York City,NY,Wednesday,4,4 AM,7332,0.027
+New York City,NY,Wednesday,5,5 AM,29145,0.108
+New York City,NY,Wednesday,6,6 AM,123113,0.456
+New York City,NY,Wednesday,7,7 AM,284394,1.054
+New York City,NY,Wednesday,8,8 AM,456792,1.693
+New York City,NY,Wednesday,9,9 AM,460919,1.708
+New York City,NY,Wednesday,10,10 AM,384088,1.423
+New York City,NY,Wednesday,11,11 AM,454376,1.684
+New York City,NY,Wednesday,12,12 PM,432246,1.602
+New York City,NY,Wednesday,13,1 PM,434552,1.61
+New York City,NY,Wednesday,14,2 PM,389819,1.445
+New York City,NY,Wednesday,15,3 PM,289489,1.073
+New York City,NY,Wednesday,16,4 PM,181025,0.671
+New York City,NY,Wednesday,17,5 PM,140116,0.519
+New York City,NY,Wednesday,18,6 PM,56528,0.209
+New York City,NY,Wednesday,19,7 PM,28972,0.107
+New York City,NY,Wednesday,20,8 PM,67599,0.251
+New York City,NY,Wednesday,21,9 PM,47524,0.176
+New York City,NY,Wednesday,22,10 PM,31175,0.116
+New York City,NY,Wednesday,23,11 PM,21238,0.079
+New York City,NY,Thursday,0,12 AM,30625,0.113
+New York City,NY,Thursday,1,1 AM,48400,0.179
+New York City,NY,Thursday,2,2 AM,38062,0.141
+New York City,NY,Thursday,3,3 AM,22346,0.083
+New York City,NY,Thursday,4,4 AM,9069,0.034
+New York City,NY,Thursday,5,5 AM,39696,0.147
+New York City,NY,Thursday,6,6 AM,131091,0.486
+New York City,NY,Thursday,7,7 AM,296738,1.1
+New York City,NY,Thursday,8,8 AM,564617,2.092
+New York City,NY,Thursday,9,9 AM,619166,2.294
+New York City,NY,Thursday,10,10 AM,416829,1.545
+New York City,NY,Thursday,11,11 AM,574675,2.13
+New York City,NY,Thursday,12,12 PM,484516,1.796
+New York City,NY,Thursday,13,1 PM,433980,1.608
+New York City,NY,Thursday,14,2 PM,376736,1.396
+New York City,NY,Thursday,15,3 PM,284685,1.055
+New York City,NY,Thursday,16,4 PM,180913,0.67
+New York City,NY,Thursday,17,5 PM,142190,0.527
+New York City,NY,Thursday,18,6 PM,57695,0.214
+New York City,NY,Thursday,19,7 PM,29093,0.108
+New York City,NY,Thursday,20,8 PM,71799,0.266
+New York City,NY,Thursday,21,9 PM,48297,0.179
+New York City,NY,Thursday,22,10 PM,31364,0.116
+New York City,NY,Thursday,23,11 PM,20702,0.077
+New York City,NY,Friday,0,12 AM,31547,0.117
+New York City,NY,Friday,1,1 AM,50807,0.188
+New York City,NY,Friday,2,2 AM,36908,0.137
+New York City,NY,Friday,3,3 AM,21337,0.079
+New York City,NY,Friday,4,4 AM,8641,0.032
+New York City,NY,Friday,5,5 AM,39515,0.146
+New York City,NY,Friday,6,6 AM,128877,0.478
+New York City,NY,Friday,7,7 AM,282793,1.048
+New York City,NY,Friday,8,8 AM,537259,1.991
+New York City,NY,Friday,9,9 AM,579726,2.148
+New York City,NY,Friday,10,10 AM,396389,1.469
+New York City,NY,Friday,11,11 AM,534879,1.982
+New York City,NY,Friday,12,12 PM,454757,1.685
+New York City,NY,Friday,13,1 PM,326633,1.21
+New York City,NY,Friday,14,2 PM,342231,1.268
+New York City,NY,Friday,15,3 PM,254251,0.942
+New York City,NY,Friday,16,4 PM,157829,0.585
+New York City,NY,Friday,17,5 PM,115338,0.427
+New York City,NY,Friday,18,6 PM,44696,0.166
+New York City,NY,Friday,19,7 PM,23814,0.088
+New York City,NY,Friday,20,8 PM,51015,0.189
+New York City,NY,Friday,21,9 PM,47923,0.178
+New York City,NY,Friday,22,10 PM,34521,0.128
+New York City,NY,Friday,23,11 PM,26236,0.097
+New York City,NY,Saturday,0,12 AM,27809,0.103
+New York City,NY,Saturday,1,1 AM,30574,0.113
+New York City,NY,Saturday,2,2 AM,26752,0.099
+New York City,NY,Saturday,3,3 AM,17621,0.065
+New York City,NY,Saturday,4,4 AM,13154,0.049
+New York City,NY,Saturday,5,5 AM,47449,0.176
+New York City,NY,Saturday,6,6 AM,149493,0.554
+New York City,NY,Saturday,7,7 AM,312312,1.157
+New York City,NY,Saturday,8,8 AM,408787,1.515
+New York City,NY,Saturday,9,9 AM,276912,1.026
+New York City,NY,Saturday,10,10 AM,191786,0.711
+New York City,NY,Saturday,11,11 AM,182049,0.675
+New York City,NY,Saturday,12,12 PM,186939,0.693
+New York City,NY,Saturday,13,1 PM,234614,0.869
+New York City,NY,Saturday,14,2 PM,174948,0.648
+New York City,NY,Saturday,15,3 PM,121633,0.451
+New York City,NY,Saturday,16,4 PM,74183,0.275
+New York City,NY,Saturday,17,5 PM,66493,0.246
+New York City,NY,Saturday,18,6 PM,30573,0.113
+New York City,NY,Saturday,19,7 PM,12102,0.045
+New York City,NY,Saturday,20,8 PM,20779,0.077
+New York City,NY,Saturday,21,9 PM,25952,0.096
+New York City,NY,Saturday,22,10 PM,19370,0.072
+New York City,NY,Saturday,23,11 PM,14166,0.052
+Los Angeles,CA,Sunday,0,12 AM,3980,0.07
+Los Angeles,CA,Sunday,1,1 AM,13069,0.23
+Los Angeles,CA,Sunday,2,2 AM,12249,0.216
+Los Angeles,CA,Sunday,3,3 AM,8304,0.146
+Los Angeles,CA,Sunday,4,4 AM,5080,0.089
+Los Angeles,CA,Sunday,5,5 AM,4800,0.084
+Los Angeles,CA,Sunday,6,6 AM,8958,0.158
+Los Angeles,CA,Sunday,7,7 AM,8980,0.158
+Los Angeles,CA,Sunday,8,8 AM,26109,0.459
+Los Angeles,CA,Sunday,9,9 AM,24178,0.426
+Los Angeles,CA,Sunday,10,10 AM,19212,0.338
+Los Angeles,CA,Sunday,11,11 AM,18918,0.333
+Los Angeles,CA,Sunday,12,12 PM,15539,0.273
+Los Angeles,CA,Sunday,13,1 PM,13208,0.232
+Los Angeles,CA,Sunday,14,2 PM,11159,0.196
+Los Angeles,CA,Sunday,15,3 PM,5883,0.104
+Los Angeles,CA,Sunday,16,4 PM,6983,0.123
+Los Angeles,CA,Sunday,17,5 PM,9539,0.168
+Los Angeles,CA,Sunday,18,6 PM,10189,0.179
+Los Angeles,CA,Sunday,19,7 PM,7906,0.139
+Los Angeles,CA,Sunday,20,8 PM,5803,0.102
+Los Angeles,CA,Sunday,21,9 PM,4813,0.085
+Los Angeles,CA,Sunday,22,10 PM,5399,0.095
+Los Angeles,CA,Sunday,23,11 PM,2198,0.039
+Los Angeles,CA,Monday,0,12 AM,4824,0.085
+Los Angeles,CA,Monday,1,1 AM,18691,0.329
+Los Angeles,CA,Monday,2,2 AM,18660,0.328
+Los Angeles,CA,Monday,3,3 AM,10584,0.186
+Los Angeles,CA,Monday,4,4 AM,6253,0.11
+Los Angeles,CA,Monday,5,5 AM,7899,0.139
+Los Angeles,CA,Monday,6,6 AM,12987,0.229
+Los Angeles,CA,Monday,7,7 AM,29722,0.523
+Los Angeles,CA,Monday,8,8 AM,119820,2.109
+Los Angeles,CA,Monday,9,9 AM,75606,1.331
+Los Angeles,CA,Monday,10,10 AM,117329,2.065
+Los Angeles,CA,Monday,11,11 AM,85293,1.501
+Los Angeles,CA,Monday,12,12 PM,109313,1.924
+Los Angeles,CA,Monday,13,1 PM,61297,1.079
+Los Angeles,CA,Monday,14,2 PM,34123,0.601
+Los Angeles,CA,Monday,15,3 PM,27222,0.479
+Los Angeles,CA,Monday,16,4 PM,38588,0.679
+Los Angeles,CA,Monday,17,5 PM,28699,0.505
+Los Angeles,CA,Monday,18,6 PM,27142,0.478
+Los Angeles,CA,Monday,19,7 PM,16236,0.286
+Los Angeles,CA,Monday,20,8 PM,10362,0.182
+Los Angeles,CA,Monday,21,9 PM,10262,0.181
+Los Angeles,CA,Monday,22,10 PM,9851,0.173
+Los Angeles,CA,Monday,23,11 PM,3393,0.06
+Los Angeles,CA,Tuesday,0,12 AM,5955,0.105
+Los Angeles,CA,Tuesday,1,1 AM,24898,0.438
+Los Angeles,CA,Tuesday,2,2 AM,22703,0.4
+Los Angeles,CA,Tuesday,3,3 AM,12430,0.219
+Los Angeles,CA,Tuesday,4,4 AM,7962,0.14
+Los Angeles,CA,Tuesday,5,5 AM,9693,0.171
+Los Angeles,CA,Tuesday,6,6 AM,15421,0.271
+Los Angeles,CA,Tuesday,7,7 AM,32379,0.57
+Los Angeles,CA,Tuesday,8,8 AM,146192,2.573
+Los Angeles,CA,Tuesday,9,9 AM,83183,1.464
+Los Angeles,CA,Tuesday,10,10 AM,145361,2.558
+Los Angeles,CA,Tuesday,11,11 AM,100142,1.762
+Los Angeles,CA,Tuesday,12,12 PM,137652,2.423
+Los Angeles,CA,Tuesday,13,1 PM,74443,1.31
+Los Angeles,CA,Tuesday,14,2 PM,41798,0.736
+Los Angeles,CA,Tuesday,15,3 PM,33825,0.595
+Los Angeles,CA,Tuesday,16,4 PM,46311,0.815
+Los Angeles,CA,Tuesday,17,5 PM,33257,0.585
+Los Angeles,CA,Tuesday,18,6 PM,32487,0.572
+Los Angeles,CA,Tuesday,19,7 PM,19569,0.344
+Los Angeles,CA,Tuesday,20,8 PM,13198,0.232
+Los Angeles,CA,Tuesday,21,9 PM,13462,0.237
+Los Angeles,CA,Tuesday,22,10 PM,12578,0.221
+Los Angeles,CA,Tuesday,23,11 PM,3608,0.063
+Los Angeles,CA,Wednesday,0,12 AM,5076,0.089
+Los Angeles,CA,Wednesday,1,1 AM,22115,0.389
+Los Angeles,CA,Wednesday,2,2 AM,20800,0.366
+Los Angeles,CA,Wednesday,3,3 AM,10845,0.191
+Los Angeles,CA,Wednesday,4,4 AM,9388,0.165
+Los Angeles,CA,Wednesday,5,5 AM,9729,0.171
+Los Angeles,CA,Wednesday,6,6 AM,14367,0.253
+Los Angeles,CA,Wednesday,7,7 AM,32735,0.576
+Los Angeles,CA,Wednesday,8,8 AM,145508,2.561
+Los Angeles,CA,Wednesday,9,9 AM,84597,1.489
+Los Angeles,CA,Wednesday,10,10 AM,126116,2.22
+Los Angeles,CA,Wednesday,11,11 AM,99026,1.743
+Los Angeles,CA,Wednesday,12,12 PM,125153,2.203
+Los Angeles,CA,Wednesday,13,1 PM,76570,1.348
+Los Angeles,CA,Wednesday,14,2 PM,38617,0.68
+Los Angeles,CA,Wednesday,15,3 PM,30050,0.529
+Los Angeles,CA,Wednesday,16,4 PM,42542,0.749
+Los Angeles,CA,Wednesday,17,5 PM,29845,0.525
+Los Angeles,CA,Wednesday,18,6 PM,30950,0.545
+Los Angeles,CA,Wednesday,19,7 PM,20306,0.357
+Los Angeles,CA,Wednesday,20,8 PM,12812,0.225
+Los Angeles,CA,Wednesday,21,9 PM,12989,0.229
+Los Angeles,CA,Wednesday,22,10 PM,11785,0.207
+Los Angeles,CA,Wednesday,23,11 PM,3718,0.065
+Los Angeles,CA,Thursday,0,12 AM,5531,0.097
+Los Angeles,CA,Thursday,1,1 AM,23034,0.405
+Los Angeles,CA,Thursday,2,2 AM,22931,0.404
+Los Angeles,CA,Thursday,3,3 AM,12220,0.215
+Los Angeles,CA,Thursday,4,4 AM,9069,0.16
+Los Angeles,CA,Thursday,5,5 AM,10680,0.188
+Los Angeles,CA,Thursday,6,6 AM,16383,0.288
+Los Angeles,CA,Thursday,7,7 AM,33240,0.585
+Los Angeles,CA,Thursday,8,8 AM,148513,2.614
+Los Angeles,CA,Thursday,9,9 AM,90730,1.597
+Los Angeles,CA,Thursday,10,10 AM,145861,2.567
+Los Angeles,CA,Thursday,11,11 AM,96349,1.696
+Los Angeles,CA,Thursday,12,12 PM,135995,2.393
+Los Angeles,CA,Thursday,13,1 PM,73899,1.301
+Los Angeles,CA,Thursday,14,2 PM,40038,0.705
+Los Angeles,CA,Thursday,15,3 PM,31589,0.556
+Los Angeles,CA,Thursday,16,4 PM,42513,0.748
+Los Angeles,CA,Thursday,17,5 PM,30301,0.533
+Los Angeles,CA,Thursday,18,6 PM,30877,0.543
+Los Angeles,CA,Thursday,19,7 PM,19743,0.347
+Los Angeles,CA,Thursday,20,8 PM,13574,0.239
+Los Angeles,CA,Thursday,21,9 PM,13727,0.242
+Los Angeles,CA,Thursday,22,10 PM,12897,0.227
+Los Angeles,CA,Thursday,23,11 PM,3875,0.068
+Los Angeles,CA,Friday,0,12 AM,4753,0.084
+Los Angeles,CA,Friday,1,1 AM,19149,0.337
+Los Angeles,CA,Friday,2,2 AM,19047,0.335
+Los Angeles,CA,Friday,3,3 AM,11273,0.198
+Los Angeles,CA,Friday,4,4 AM,8057,0.142
+Los Angeles,CA,Friday,5,5 AM,9289,0.163
+Los Angeles,CA,Friday,6,6 AM,16633,0.293
+Los Angeles,CA,Friday,7,7 AM,31097,0.547
+Los Angeles,CA,Friday,8,8 AM,126543,2.227
+Los Angeles,CA,Friday,9,9 AM,77078,1.356
+Los Angeles,CA,Friday,10,10 AM,121096,2.131
+Los Angeles,CA,Friday,11,11 AM,87617,1.542
+Los Angeles,CA,Friday,12,12 PM,109766,1.932
+Los Angeles,CA,Friday,13,1 PM,59011,1.039
+Los Angeles,CA,Friday,14,2 PM,36378,0.64
+Los Angeles,CA,Friday,15,3 PM,29398,0.517
+Los Angeles,CA,Friday,16,4 PM,40729,0.717
+Los Angeles,CA,Friday,17,5 PM,28788,0.507
+Los Angeles,CA,Friday,18,6 PM,29538,0.52
+Los Angeles,CA,Friday,19,7 PM,18505,0.326
+Los Angeles,CA,Friday,20,8 PM,13690,0.241
+Los Angeles,CA,Friday,21,9 PM,13478,0.237
+Los Angeles,CA,Friday,22,10 PM,13589,0.239
+Los Angeles,CA,Friday,23,11 PM,4101,0.072
+Los Angeles,CA,Saturday,0,12 AM,4001,0.07
+Los Angeles,CA,Saturday,1,1 AM,11628,0.205
+Los Angeles,CA,Saturday,2,2 AM,11306,0.199
+Los Angeles,CA,Saturday,3,3 AM,7993,0.141
+Los Angeles,CA,Saturday,4,4 AM,5407,0.095
+Los Angeles,CA,Saturday,5,5 AM,6339,0.112
+Los Angeles,CA,Saturday,6,6 AM,12859,0.226
+Los Angeles,CA,Saturday,7,7 AM,16139,0.284
+Los Angeles,CA,Saturday,8,8 AM,53215,0.937
+Los Angeles,CA,Saturday,9,9 AM,42325,0.745
+Los Angeles,CA,Saturday,10,10 AM,47148,0.83
+Los Angeles,CA,Saturday,11,11 AM,49028,0.863
+Los Angeles,CA,Saturday,12,12 PM,39832,0.701
+Los Angeles,CA,Saturday,13,1 PM,32919,0.579
+Los Angeles,CA,Saturday,14,2 PM,26742,0.471
+Los Angeles,CA,Saturday,15,3 PM,18132,0.319
+Los Angeles,CA,Saturday,16,4 PM,17884,0.315
+Los Angeles,CA,Saturday,17,5 PM,12579,0.221
+Los Angeles,CA,Saturday,18,6 PM,13070,0.23
+Los Angeles,CA,Saturday,19,7 PM,11311,0.199
+Los Angeles,CA,Saturday,20,8 PM,8949,0.157
+Los Angeles,CA,Saturday,21,9 PM,8407,0.148
+Los Angeles,CA,Saturday,22,10 PM,8839,0.156
+Los Angeles,CA,Saturday,23,11 PM,3163,0.056
+San Francisco,CA,Sunday,0,12 AM,2439,0.066
+San Francisco,CA,Sunday,1,1 AM,1866,0.051
+San Francisco,CA,Sunday,2,2 AM,16126,0.439
+San Francisco,CA,Sunday,3,3 AM,1536,0.042
+San Francisco,CA,Sunday,4,4 AM,6887,0.187
+San Francisco,CA,Sunday,5,5 AM,2969,0.081
+San Francisco,CA,Sunday,6,6 AM,16038,0.436
+San Francisco,CA,Sunday,7,7 AM,6457,0.176
+San Francisco,CA,Sunday,8,8 AM,3498,0.095
+San Francisco,CA,Sunday,9,9 AM,3691,0.1
+San Francisco,CA,Sunday,10,10 AM,5683,0.155
+San Francisco,CA,Sunday,11,11 AM,8790,0.239
+San Francisco,CA,Sunday,12,12 PM,8264,0.225
+San Francisco,CA,Sunday,13,1 PM,6551,0.178
+San Francisco,CA,Sunday,14,2 PM,5487,0.149
+San Francisco,CA,Sunday,15,3 PM,4946,0.135
+San Francisco,CA,Sunday,16,4 PM,4618,0.126
+San Francisco,CA,Sunday,17,5 PM,3246,0.088
+San Francisco,CA,Sunday,18,6 PM,4476,0.122
+San Francisco,CA,Sunday,19,7 PM,4847,0.132
+San Francisco,CA,Sunday,20,8 PM,3432,0.093
+San Francisco,CA,Sunday,21,9 PM,1769,0.048
+San Francisco,CA,Sunday,22,10 PM,1539,0.042
+San Francisco,CA,Sunday,23,11 PM,1883,0.051
+San Francisco,CA,Monday,0,12 AM,16727,0.455
+San Francisco,CA,Monday,1,1 AM,2880,0.078
+San Francisco,CA,Monday,2,2 AM,12763,0.347
+San Francisco,CA,Monday,3,3 AM,1662,0.045
+San Francisco,CA,Monday,4,4 AM,4889,0.133
+San Francisco,CA,Monday,5,5 AM,1182,0.032
+San Francisco,CA,Monday,6,6 AM,33427,0.91
+San Francisco,CA,Monday,7,7 AM,42445,1.155
+San Francisco,CA,Monday,8,8 AM,56246,1.531
+San Francisco,CA,Monday,9,9 AM,77085,2.098
+San Francisco,CA,Monday,10,10 AM,39556,1.077
+San Francisco,CA,Monday,11,11 AM,34635,0.943
+San Francisco,CA,Monday,12,12 PM,83385,2.269
+San Francisco,CA,Monday,13,1 PM,41521,1.13
+San Francisco,CA,Monday,14,2 PM,19292,0.525
+San Francisco,CA,Monday,15,3 PM,22128,0.602
+San Francisco,CA,Monday,16,4 PM,26342,0.717
+San Francisco,CA,Monday,17,5 PM,19121,0.52
+San Francisco,CA,Monday,18,6 PM,10695,0.291
+San Francisco,CA,Monday,19,7 PM,8782,0.239
+San Francisco,CA,Monday,20,8 PM,4945,0.135
+San Francisco,CA,Monday,21,9 PM,2285,0.062
+San Francisco,CA,Monday,22,10 PM,1581,0.043
+San Francisco,CA,Monday,23,11 PM,1815,0.049
+San Francisco,CA,Tuesday,0,12 AM,16508,0.449
+San Francisco,CA,Tuesday,1,1 AM,3016,0.082
+San Francisco,CA,Tuesday,2,2 AM,11695,0.318
+San Francisco,CA,Tuesday,3,3 AM,1357,0.037
+San Francisco,CA,Tuesday,4,4 AM,4951,0.135
+San Francisco,CA,Tuesday,5,5 AM,1802,0.049
+San Francisco,CA,Tuesday,6,6 AM,37196,1.012
+San Francisco,CA,Tuesday,7,7 AM,43690,1.189
+San Francisco,CA,Tuesday,8,8 AM,67176,1.828
+San Francisco,CA,Tuesday,9,9 AM,90436,2.461
+San Francisco,CA,Tuesday,10,10 AM,49852,1.357
+San Francisco,CA,Tuesday,11,11 AM,45345,1.234
+San Francisco,CA,Tuesday,12,12 PM,121908,3.318
+San Francisco,CA,Tuesday,13,1 PM,58812,1.601
+San Francisco,CA,Tuesday,14,2 PM,31817,0.866
+San Francisco,CA,Tuesday,15,3 PM,30673,0.835
+San Francisco,CA,Tuesday,16,4 PM,29917,0.814
+San Francisco,CA,Tuesday,17,5 PM,22780,0.62
+San Francisco,CA,Tuesday,18,6 PM,13391,0.364
+San Francisco,CA,Tuesday,19,7 PM,11238,0.306
+San Francisco,CA,Tuesday,20,8 PM,6573,0.179
+San Francisco,CA,Tuesday,21,9 PM,2864,0.078
+San Francisco,CA,Tuesday,22,10 PM,1617,0.044
+San Francisco,CA,Tuesday,23,11 PM,2157,0.059
+San Francisco,CA,Wednesday,0,12 AM,20224,0.55
+San Francisco,CA,Wednesday,1,1 AM,3690,0.1
+San Francisco,CA,Wednesday,2,2 AM,11365,0.309
+San Francisco,CA,Wednesday,3,3 AM,1377,0.037
+San Francisco,CA,Wednesday,4,4 AM,5397,0.147
+San Francisco,CA,Wednesday,5,5 AM,1190,0.032
+San Francisco,CA,Wednesday,6,6 AM,34390,0.936
+San Francisco,CA,Wednesday,7,7 AM,40202,1.094
+San Francisco,CA,Wednesday,8,8 AM,66988,1.823
+San Francisco,CA,Wednesday,9,9 AM,87239,2.374
+San Francisco,CA,Wednesday,10,10 AM,44530,1.212
+San Francisco,CA,Wednesday,11,11 AM,40142,1.093
+San Francisco,CA,Wednesday,12,12 PM,110605,3.01
+San Francisco,CA,Wednesday,13,1 PM,53934,1.468
+San Francisco,CA,Wednesday,14,2 PM,30586,0.832
+San Francisco,CA,Wednesday,15,3 PM,30267,0.824
+San Francisco,CA,Wednesday,16,4 PM,29325,0.798
+San Francisco,CA,Wednesday,17,5 PM,22027,0.599
+San Francisco,CA,Wednesday,18,6 PM,13093,0.356
+San Francisco,CA,Wednesday,19,7 PM,11317,0.308
+San Francisco,CA,Wednesday,20,8 PM,6323,0.172
+San Francisco,CA,Wednesday,21,9 PM,3137,0.085
+San Francisco,CA,Wednesday,22,10 PM,1781,0.048
+San Francisco,CA,Wednesday,23,11 PM,1886,0.051
+San Francisco,CA,Thursday,0,12 AM,21470,0.584
+San Francisco,CA,Thursday,1,1 AM,3287,0.089
+San Francisco,CA,Thursday,2,2 AM,12293,0.335
+San Francisco,CA,Thursday,3,3 AM,1766,0.048
+San Francisco,CA,Thursday,4,4 AM,5621,0.153
+San Francisco,CA,Thursday,5,5 AM,1590,0.043
+San Francisco,CA,Thursday,6,6 AM,33966,0.924
+San Francisco,CA,Thursday,7,7 AM,39742,1.082
+San Francisco,CA,Thursday,8,8 AM,56683,1.543
+San Francisco,CA,Thursday,9,9 AM,90894,2.474
+San Francisco,CA,Thursday,10,10 AM,49425,1.345
+San Francisco,CA,Thursday,11,11 AM,42821,1.165
+San Francisco,CA,Thursday,12,12 PM,109655,2.984
+San Francisco,CA,Thursday,13,1 PM,54725,1.489
+San Francisco,CA,Thursday,14,2 PM,31735,0.864
+San Francisco,CA,Thursday,15,3 PM,31447,0.856
+San Francisco,CA,Thursday,16,4 PM,29842,0.812
+San Francisco,CA,Thursday,17,5 PM,22092,0.601
+San Francisco,CA,Thursday,18,6 PM,12660,0.345
+San Francisco,CA,Thursday,19,7 PM,10696,0.291
+San Francisco,CA,Thursday,20,8 PM,6437,0.175
+San Francisco,CA,Thursday,21,9 PM,3308,0.09
+San Francisco,CA,Thursday,22,10 PM,1532,0.042
+San Francisco,CA,Thursday,23,11 PM,1828,0.05
+San Francisco,CA,Friday,0,12 AM,21990,0.598
+San Francisco,CA,Friday,1,1 AM,3136,0.085
+San Francisco,CA,Friday,2,2 AM,11665,0.317
+San Francisco,CA,Friday,3,3 AM,1620,0.044
+San Francisco,CA,Friday,4,4 AM,4826,0.131
+San Francisco,CA,Friday,5,5 AM,917,0.025
+San Francisco,CA,Friday,6,6 AM,31222,0.85
+San Francisco,CA,Friday,7,7 AM,43987,1.197
+San Francisco,CA,Friday,8,8 AM,64849,1.765
+San Francisco,CA,Friday,9,9 AM,84923,2.311
+San Francisco,CA,Friday,10,10 AM,45054,1.226
+San Francisco,CA,Friday,11,11 AM,44722,1.217
+San Francisco,CA,Friday,12,12 PM,115785,3.151
+San Francisco,CA,Friday,13,1 PM,55247,1.504
+San Francisco,CA,Friday,14,2 PM,29969,0.816
+San Francisco,CA,Friday,15,3 PM,29070,0.791
+San Francisco,CA,Friday,16,4 PM,27943,0.76
+San Francisco,CA,Friday,17,5 PM,22098,0.601
+San Francisco,CA,Friday,18,6 PM,12584,0.342
+San Francisco,CA,Friday,19,7 PM,10854,0.295
+San Francisco,CA,Friday,20,8 PM,6636,0.181
+San Francisco,CA,Friday,21,9 PM,3612,0.098
+San Francisco,CA,Friday,22,10 PM,1657,0.045
+San Francisco,CA,Friday,23,11 PM,2042,0.056
+San Francisco,CA,Saturday,0,12 AM,2130,0.058
+San Francisco,CA,Saturday,1,1 AM,1531,0.042
+San Francisco,CA,Saturday,2,2 AM,13024,0.354
+San Francisco,CA,Saturday,3,3 AM,1245,0.034
+San Francisco,CA,Saturday,4,4 AM,5413,0.147
+San Francisco,CA,Saturday,5,5 AM,2653,0.072
+San Francisco,CA,Saturday,6,6 AM,14715,0.4
+San Francisco,CA,Saturday,7,7 AM,6355,0.173
+San Francisco,CA,Saturday,8,8 AM,3481,0.095
+San Francisco,CA,Saturday,9,9 AM,5604,0.153
+San Francisco,CA,Saturday,10,10 AM,22213,0.605
+San Francisco,CA,Saturday,11,11 AM,35089,0.955
+San Francisco,CA,Saturday,12,12 PM,31828,0.866
+San Francisco,CA,Saturday,13,1 PM,26323,0.716
+San Francisco,CA,Saturday,14,2 PM,16768,0.456
+San Francisco,CA,Saturday,15,3 PM,19050,0.518
+San Francisco,CA,Saturday,16,4 PM,18326,0.499
+San Francisco,CA,Saturday,17,5 PM,4833,0.132
+San Francisco,CA,Saturday,18,6 PM,5176,0.141
+San Francisco,CA,Saturday,19,7 PM,5868,0.16
+San Francisco,CA,Saturday,20,8 PM,4365,0.119
+San Francisco,CA,Saturday,21,9 PM,2330,0.063
+San Francisco,CA,Saturday,22,10 PM,1659,0.045
+San Francisco,CA,Saturday,23,11 PM,2208,0.06
+Washington,DC,Sunday,0,12 AM,10810,0.313
+Washington,DC,Sunday,1,1 AM,10219,0.296
+Washington,DC,Sunday,2,2 AM,3961,0.115
+Washington,DC,Sunday,3,3 AM,788,0.023
+Washington,DC,Sunday,4,4 AM,351,0.01
+Washington,DC,Sunday,5,5 AM,231,0.007
+Washington,DC,Sunday,6,6 AM,631,0.018
+Washington,DC,Sunday,7,7 AM,713,0.021
+Washington,DC,Sunday,8,8 AM,1044,0.03
+Washington,DC,Sunday,9,9 AM,1017,0.029
+Washington,DC,Sunday,10,10 AM,1224,0.035
+Washington,DC,Sunday,11,11 AM,1419,0.041
+Washington,DC,Sunday,12,12 PM,2188,0.063
+Washington,DC,Sunday,13,1 PM,3339,0.097
+Washington,DC,Sunday,14,2 PM,2764,0.08
+Washington,DC,Sunday,15,3 PM,4555,0.132
+Washington,DC,Sunday,16,4 PM,3715,0.108
+Washington,DC,Sunday,17,5 PM,2962,0.086
+Washington,DC,Sunday,18,6 PM,2245,0.065
+Washington,DC,Sunday,19,7 PM,1487,0.043
+Washington,DC,Sunday,20,8 PM,1285,0.037
+Washington,DC,Sunday,21,9 PM,1327,0.038
+Washington,DC,Sunday,22,10 PM,3315,0.096
+Washington,DC,Sunday,23,11 PM,8171,0.237
+Washington,DC,Monday,0,12 AM,8313,0.241
+Washington,DC,Monday,1,1 AM,7682,0.222
+Washington,DC,Monday,2,2 AM,6181,0.179
+Washington,DC,Monday,3,3 AM,5344,0.155
+Washington,DC,Monday,4,4 AM,2293,0.066
+Washington,DC,Monday,5,5 AM,791,0.023
+Washington,DC,Monday,6,6 AM,890,0.026
+Washington,DC,Monday,7,7 AM,25491,0.738
+Washington,DC,Monday,8,8 AM,22611,0.655
+Washington,DC,Monday,9,9 AM,44372,1.285
+Washington,DC,Monday,10,10 AM,56686,1.641
+Washington,DC,Monday,11,11 AM,52096,1.509
+Washington,DC,Monday,12,12 PM,54111,1.567
+Washington,DC,Monday,13,1 PM,36765,1.065
+Washington,DC,Monday,14,2 PM,20554,0.595
+Washington,DC,Monday,15,3 PM,19224,0.557
+Washington,DC,Monday,16,4 PM,45110,1.306
+Washington,DC,Monday,17,5 PM,23283,0.674
+Washington,DC,Monday,18,6 PM,19143,0.554
+Washington,DC,Monday,19,7 PM,15183,0.44
+Washington,DC,Monday,20,8 PM,14863,0.43
+Washington,DC,Monday,21,9 PM,4697,0.136
+Washington,DC,Monday,22,10 PM,1136,0.033
+Washington,DC,Monday,23,11 PM,6659,0.193
+Washington,DC,Tuesday,0,12 AM,8784,0.254
+Washington,DC,Tuesday,1,1 AM,8865,0.257
+Washington,DC,Tuesday,2,2 AM,7564,0.219
+Washington,DC,Tuesday,3,3 AM,6537,0.189
+Washington,DC,Tuesday,4,4 AM,3043,0.088
+Washington,DC,Tuesday,5,5 AM,981,0.028
+Washington,DC,Tuesday,6,6 AM,942,0.027
+Washington,DC,Tuesday,7,7 AM,29665,0.859
+Washington,DC,Tuesday,8,8 AM,27948,0.809
+Washington,DC,Tuesday,9,9 AM,56314,1.631
+Washington,DC,Tuesday,10,10 AM,74790,2.166
+Washington,DC,Tuesday,11,11 AM,69600,2.015
+Washington,DC,Tuesday,12,12 PM,76704,2.221
+Washington,DC,Tuesday,13,1 PM,51854,1.502
+Washington,DC,Tuesday,14,2 PM,29279,0.848
+Washington,DC,Tuesday,15,3 PM,24956,0.723
+Washington,DC,Tuesday,16,4 PM,57495,1.665
+Washington,DC,Tuesday,17,5 PM,29181,0.845
+Washington,DC,Tuesday,18,6 PM,25596,0.741
+Washington,DC,Tuesday,19,7 PM,21689,0.628
+Washington,DC,Tuesday,20,8 PM,23316,0.675
+Washington,DC,Tuesday,21,9 PM,10540,0.305
+Washington,DC,Tuesday,22,10 PM,3529,0.102
+Washington,DC,Tuesday,23,11 PM,9765,0.283
+Washington,DC,Wednesday,0,12 AM,11749,0.34
+Washington,DC,Wednesday,1,1 AM,11244,0.326
+Washington,DC,Wednesday,2,2 AM,9744,0.282
+Washington,DC,Wednesday,3,3 AM,6925,0.201
+Washington,DC,Wednesday,4,4 AM,2782,0.081
+Washington,DC,Wednesday,5,5 AM,974,0.028
+Washington,DC,Wednesday,6,6 AM,1082,0.031
+Washington,DC,Wednesday,7,7 AM,29718,0.861
+Washington,DC,Wednesday,8,8 AM,29428,0.852
+Washington,DC,Wednesday,9,9 AM,59531,1.724
+Washington,DC,Wednesday,10,10 AM,73301,2.123
+Washington,DC,Wednesday,11,11 AM,68182,1.974
+Washington,DC,Wednesday,12,12 PM,78281,2.267
+Washington,DC,Wednesday,13,1 PM,53264,1.542
+Washington,DC,Wednesday,14,2 PM,28574,0.827
+Washington,DC,Wednesday,15,3 PM,25754,0.746
+Washington,DC,Wednesday,16,4 PM,57608,1.668
+Washington,DC,Wednesday,17,5 PM,30846,0.893
+Washington,DC,Wednesday,18,6 PM,27846,0.806
+Washington,DC,Wednesday,19,7 PM,28922,0.837
+Washington,DC,Wednesday,20,8 PM,28899,0.837
+Washington,DC,Wednesday,21,9 PM,13080,0.379
+Washington,DC,Wednesday,22,10 PM,4373,0.127
+Washington,DC,Wednesday,23,11 PM,10366,0.3
+Washington,DC,Thursday,0,12 AM,11530,0.334
+Washington,DC,Thursday,1,1 AM,11731,0.34
+Washington,DC,Thursday,2,2 AM,10220,0.296
+Washington,DC,Thursday,3,3 AM,6941,0.201
+Washington,DC,Thursday,4,4 AM,2785,0.081
+Washington,DC,Thursday,5,5 AM,900,0.026
+Washington,DC,Thursday,6,6 AM,1063,0.031
+Washington,DC,Thursday,7,7 AM,28176,0.816
+Washington,DC,Thursday,8,8 AM,28756,0.833
+Washington,DC,Thursday,9,9 AM,57606,1.668
+Washington,DC,Thursday,10,10 AM,70165,2.032
+Washington,DC,Thursday,11,11 AM,64860,1.878
+Washington,DC,Thursday,12,12 PM,75327,2.181
+Washington,DC,Thursday,13,1 PM,52617,1.524
+Washington,DC,Thursday,14,2 PM,28422,0.823
+Washington,DC,Thursday,15,3 PM,25220,0.73
+Washington,DC,Thursday,16,4 PM,57014,1.651
+Washington,DC,Thursday,17,5 PM,30909,0.895
+Washington,DC,Thursday,18,6 PM,26324,0.762
+Washington,DC,Thursday,19,7 PM,30720,0.89
+Washington,DC,Thursday,20,8 PM,29459,0.853
+Washington,DC,Thursday,21,9 PM,13678,0.396
+Washington,DC,Thursday,22,10 PM,6307,0.183
+Washington,DC,Thursday,23,11 PM,11175,0.324
+Washington,DC,Friday,0,12 AM,11840,0.343
+Washington,DC,Friday,1,1 AM,10812,0.313
+Washington,DC,Friday,2,2 AM,8691,0.252
+Washington,DC,Friday,3,3 AM,5526,0.16
+Washington,DC,Friday,4,4 AM,2402,0.07
+Washington,DC,Friday,5,5 AM,639,0.019
+Washington,DC,Friday,6,6 AM,1116,0.032
+Washington,DC,Friday,7,7 AM,27422,0.794
+Washington,DC,Friday,8,8 AM,28709,0.831
+Washington,DC,Friday,9,9 AM,43332,1.255
+Washington,DC,Friday,10,10 AM,45074,1.305
+Washington,DC,Friday,11,11 AM,52261,1.513
+Washington,DC,Friday,12,12 PM,58520,1.695
+Washington,DC,Friday,13,1 PM,41100,1.19
+Washington,DC,Friday,14,2 PM,23402,0.678
+Washington,DC,Friday,15,3 PM,21959,0.636
+Washington,DC,Friday,16,4 PM,52698,1.526
+Washington,DC,Friday,17,5 PM,28802,0.834
+Washington,DC,Friday,18,6 PM,24341,0.705
+Washington,DC,Friday,19,7 PM,27932,0.809
+Washington,DC,Friday,20,8 PM,28266,0.818
+Washington,DC,Friday,21,9 PM,22222,0.643
+Washington,DC,Friday,22,10 PM,14181,0.411
+Washington,DC,Friday,23,11 PM,12294,0.356
+Washington,DC,Saturday,0,12 AM,11562,0.335
+Washington,DC,Saturday,1,1 AM,10315,0.299
+Washington,DC,Saturday,2,2 AM,6437,0.186
+Washington,DC,Saturday,3,3 AM,1314,0.038
+Washington,DC,Saturday,4,4 AM,710,0.021
+Washington,DC,Saturday,5,5 AM,1034,0.03
+Washington,DC,Saturday,6,6 AM,1519,0.044
+Washington,DC,Saturday,7,7 AM,9366,0.271
+Washington,DC,Saturday,8,8 AM,10433,0.302
+Washington,DC,Saturday,9,9 AM,14764,0.428
+Washington,DC,Saturday,10,10 AM,14184,0.411
+Washington,DC,Saturday,11,11 AM,18109,0.524
+Washington,DC,Saturday,12,12 PM,21669,0.627
+Washington,DC,Saturday,13,1 PM,18194,0.527
+Washington,DC,Saturday,14,2 PM,13722,0.397
+Washington,DC,Saturday,15,3 PM,10515,0.304
+Washington,DC,Saturday,16,4 PM,9318,0.27
+Washington,DC,Saturday,17,5 PM,6017,0.174
+Washington,DC,Saturday,18,6 PM,2646,0.077
+Washington,DC,Saturday,19,7 PM,12032,0.348
+Washington,DC,Saturday,20,8 PM,19211,0.556
+Washington,DC,Saturday,21,9 PM,19838,0.574
+Washington,DC,Saturday,22,10 PM,17093,0.495
+Washington,DC,Saturday,23,11 PM,13312,0.385
+Baltimore,MD,Sunday,0,12 AM,3327,0.411
+Baltimore,MD,Sunday,1,1 AM,1359,0.168
+Baltimore,MD,Sunday,2,2 AM,969,0.12
+Baltimore,MD,Sunday,3,3 AM,854,0.105
+Baltimore,MD,Sunday,4,4 AM,566,0.07
+Baltimore,MD,Sunday,5,5 AM,465,0.057
+Baltimore,MD,Sunday,6,6 AM,799,0.099
+Baltimore,MD,Sunday,7,7 AM,1127,0.139
+Baltimore,MD,Sunday,8,8 AM,2070,0.255
+Baltimore,MD,Sunday,9,9 AM,3848,0.475
+Baltimore,MD,Sunday,10,10 AM,3691,0.456
+Baltimore,MD,Sunday,11,11 AM,3326,0.41
+Baltimore,MD,Sunday,12,12 PM,3341,0.412
+Baltimore,MD,Sunday,13,1 PM,3331,0.411
+Baltimore,MD,Sunday,14,2 PM,4151,0.512
+Baltimore,MD,Sunday,15,3 PM,2505,0.309
+Baltimore,MD,Sunday,16,4 PM,2918,0.36
+Baltimore,MD,Sunday,17,5 PM,3454,0.426
+Baltimore,MD,Sunday,18,6 PM,3539,0.437
+Baltimore,MD,Sunday,19,7 PM,3852,0.475
+Baltimore,MD,Sunday,20,8 PM,3264,0.403
+Baltimore,MD,Sunday,21,9 PM,2431,0.3
+Baltimore,MD,Sunday,22,10 PM,1302,0.161
+Baltimore,MD,Sunday,23,11 PM,815,0.101
+Baltimore,MD,Monday,0,12 AM,898,0.111
+Baltimore,MD,Monday,1,1 AM,1252,0.155
+Baltimore,MD,Monday,2,2 AM,1646,0.203
+Baltimore,MD,Monday,3,3 AM,1202,0.148
+Baltimore,MD,Monday,4,4 AM,693,0.086
+Baltimore,MD,Monday,5,5 AM,420,0.052
+Baltimore,MD,Monday,6,6 AM,1721,0.212
+Baltimore,MD,Monday,7,7 AM,6397,0.79
+Baltimore,MD,Monday,8,8 AM,11864,1.464
+Baltimore,MD,Monday,9,9 AM,15406,1.901
+Baltimore,MD,Monday,10,10 AM,13333,1.646
+Baltimore,MD,Monday,11,11 AM,11322,1.397
+Baltimore,MD,Monday,12,12 PM,12006,1.482
+Baltimore,MD,Monday,13,1 PM,8151,1.006
+Baltimore,MD,Monday,14,2 PM,5468,0.675
+Baltimore,MD,Monday,15,3 PM,3370,0.416
+Baltimore,MD,Monday,16,4 PM,5846,0.722
+Baltimore,MD,Monday,17,5 PM,4224,0.521
+Baltimore,MD,Monday,18,6 PM,3239,0.4
+Baltimore,MD,Monday,19,7 PM,4751,0.586
+Baltimore,MD,Monday,20,8 PM,4427,0.546
+Baltimore,MD,Monday,21,9 PM,3409,0.421
+Baltimore,MD,Monday,22,10 PM,2087,0.258
+Baltimore,MD,Monday,23,11 PM,1323,0.163
+Baltimore,MD,Tuesday,0,12 AM,1258,0.155
+Baltimore,MD,Tuesday,1,1 AM,1454,0.179
+Baltimore,MD,Tuesday,2,2 AM,1759,0.217
+Baltimore,MD,Tuesday,3,3 AM,1431,0.177
+Baltimore,MD,Tuesday,4,4 AM,815,0.101
+Baltimore,MD,Tuesday,5,5 AM,528,0.065
+Baltimore,MD,Tuesday,6,6 AM,2015,0.249
+Baltimore,MD,Tuesday,7,7 AM,8008,0.988
+Baltimore,MD,Tuesday,8,8 AM,14492,1.789
+Baltimore,MD,Tuesday,9,9 AM,17966,2.217
+Baltimore,MD,Tuesday,10,10 AM,15641,1.93
+Baltimore,MD,Tuesday,11,11 AM,12477,1.54
+Baltimore,MD,Tuesday,12,12 PM,13547,1.672
+Baltimore,MD,Tuesday,13,1 PM,9157,1.13
+Baltimore,MD,Tuesday,14,2 PM,6267,0.773
+Baltimore,MD,Tuesday,15,3 PM,3633,0.448
+Baltimore,MD,Tuesday,16,4 PM,6298,0.777
+Baltimore,MD,Tuesday,17,5 PM,4822,0.595
+Baltimore,MD,Tuesday,18,6 PM,4431,0.547
+Baltimore,MD,Tuesday,19,7 PM,6791,0.838
+Baltimore,MD,Tuesday,20,8 PM,5370,0.663
+Baltimore,MD,Tuesday,21,9 PM,3768,0.465
+Baltimore,MD,Tuesday,22,10 PM,2287,0.282
+Baltimore,MD,Tuesday,23,11 PM,1326,0.164
+Baltimore,MD,Wednesday,0,12 AM,1368,0.169
+Baltimore,MD,Wednesday,1,1 AM,1605,0.198
+Baltimore,MD,Wednesday,2,2 AM,1993,0.246
+Baltimore,MD,Wednesday,3,3 AM,1527,0.188
+Baltimore,MD,Wednesday,4,4 AM,1000,0.123
+Baltimore,MD,Wednesday,5,5 AM,635,0.078
+Baltimore,MD,Wednesday,6,6 AM,2459,0.303
+Baltimore,MD,Wednesday,7,7 AM,7494,0.925
+Baltimore,MD,Wednesday,8,8 AM,10914,1.347
+Baltimore,MD,Wednesday,9,9 AM,15091,1.863
+Baltimore,MD,Wednesday,10,10 AM,14155,1.747
+Baltimore,MD,Wednesday,11,11 AM,13455,1.661
+Baltimore,MD,Wednesday,12,12 PM,14007,1.729
+Baltimore,MD,Wednesday,13,1 PM,9719,1.2
+Baltimore,MD,Wednesday,14,2 PM,7045,0.869
+Baltimore,MD,Wednesday,15,3 PM,3707,0.458
+Baltimore,MD,Wednesday,16,4 PM,6219,0.768
+Baltimore,MD,Wednesday,17,5 PM,4603,0.568
+Baltimore,MD,Wednesday,18,6 PM,4685,0.578
+Baltimore,MD,Wednesday,19,7 PM,6648,0.82
+Baltimore,MD,Wednesday,20,8 PM,5997,0.74
+Baltimore,MD,Wednesday,21,9 PM,4201,0.518
+Baltimore,MD,Wednesday,22,10 PM,2664,0.329
+Baltimore,MD,Wednesday,23,11 PM,1686,0.208
+Baltimore,MD,Thursday,0,12 AM,1724,0.213
+Baltimore,MD,Thursday,1,1 AM,1499,0.185
+Baltimore,MD,Thursday,2,2 AM,1518,0.187
+Baltimore,MD,Thursday,3,3 AM,1288,0.159
+Baltimore,MD,Thursday,4,4 AM,734,0.091
+Baltimore,MD,Thursday,5,5 AM,491,0.061
+Baltimore,MD,Thursday,6,6 AM,2121,0.262
+Baltimore,MD,Thursday,7,7 AM,6784,0.837
+Baltimore,MD,Thursday,8,8 AM,13851,1.709
+Baltimore,MD,Thursday,9,9 AM,17114,2.112
+Baltimore,MD,Thursday,10,10 AM,13206,1.63
+Baltimore,MD,Thursday,11,11 AM,11859,1.464
+Baltimore,MD,Thursday,12,12 PM,14600,1.802
+Baltimore,MD,Thursday,13,1 PM,9537,1.177
+Baltimore,MD,Thursday,14,2 PM,6202,0.765
+Baltimore,MD,Thursday,15,3 PM,3572,0.441
+Baltimore,MD,Thursday,16,4 PM,6024,0.743
+Baltimore,MD,Thursday,17,5 PM,4051,0.5
+Baltimore,MD,Thursday,18,6 PM,3694,0.456
+Baltimore,MD,Thursday,19,7 PM,5703,0.704
+Baltimore,MD,Thursday,20,8 PM,5686,0.702
+Baltimore,MD,Thursday,21,9 PM,4431,0.547
+Baltimore,MD,Thursday,22,10 PM,2781,0.343
+Baltimore,MD,Thursday,23,11 PM,1878,0.232
+Baltimore,MD,Friday,0,12 AM,1813,0.224
+Baltimore,MD,Friday,1,1 AM,1254,0.155
+Baltimore,MD,Friday,2,2 AM,1586,0.196
+Baltimore,MD,Friday,3,3 AM,1227,0.151
+Baltimore,MD,Friday,4,4 AM,662,0.082
+Baltimore,MD,Friday,5,5 AM,505,0.062
+Baltimore,MD,Friday,6,6 AM,2073,0.256
+Baltimore,MD,Friday,7,7 AM,6843,0.845
+Baltimore,MD,Friday,8,8 AM,10929,1.349
+Baltimore,MD,Friday,9,9 AM,12942,1.597
+Baltimore,MD,Friday,10,10 AM,10587,1.307
+Baltimore,MD,Friday,11,11 AM,10678,1.318
+Baltimore,MD,Friday,12,12 PM,12389,1.529
+Baltimore,MD,Friday,13,1 PM,8176,1.009
+Baltimore,MD,Friday,14,2 PM,5559,0.686
+Baltimore,MD,Friday,15,3 PM,3203,0.395
+Baltimore,MD,Friday,16,4 PM,5397,0.666
+Baltimore,MD,Friday,17,5 PM,4024,0.497
+Baltimore,MD,Friday,18,6 PM,3391,0.419
+Baltimore,MD,Friday,19,7 PM,6004,0.741
+Baltimore,MD,Friday,20,8 PM,6077,0.75
+Baltimore,MD,Friday,21,9 PM,5497,0.678
+Baltimore,MD,Friday,22,10 PM,4693,0.579
+Baltimore,MD,Friday,23,11 PM,3852,0.475
+Baltimore,MD,Saturday,0,12 AM,3451,0.426
+Baltimore,MD,Saturday,1,1 AM,1680,0.207
+Baltimore,MD,Saturday,2,2 AM,1406,0.174
+Baltimore,MD,Saturday,3,3 AM,1140,0.141
+Baltimore,MD,Saturday,4,4 AM,845,0.104
+Baltimore,MD,Saturday,5,5 AM,678,0.084
+Baltimore,MD,Saturday,6,6 AM,1184,0.146
+Baltimore,MD,Saturday,7,7 AM,1809,0.223
+Baltimore,MD,Saturday,8,8 AM,3036,0.375
+Baltimore,MD,Saturday,9,9 AM,4637,0.572
+Baltimore,MD,Saturday,10,10 AM,4240,0.523
+Baltimore,MD,Saturday,11,11 AM,3503,0.432
+Baltimore,MD,Saturday,12,12 PM,3321,0.41
+Baltimore,MD,Saturday,13,1 PM,3141,0.388
+Baltimore,MD,Saturday,14,2 PM,2952,0.364
+Baltimore,MD,Saturday,15,3 PM,1641,0.203
+Baltimore,MD,Saturday,16,4 PM,3497,0.432
+Baltimore,MD,Saturday,17,5 PM,3597,0.444
+Baltimore,MD,Saturday,18,6 PM,3704,0.457
+Baltimore,MD,Saturday,19,7 PM,4398,0.543
+Baltimore,MD,Saturday,20,8 PM,3983,0.492
+Baltimore,MD,Saturday,21,9 PM,4987,0.615
+Baltimore,MD,Saturday,22,10 PM,3940,0.486
+Baltimore,MD,Saturday,23,11 PM,3587,0.443
+Cambridge,MA,Sunday,0,12 AM,120,0.013
+Cambridge,MA,Sunday,1,1 AM,57,0.006
+Cambridge,MA,Sunday,2,2 AM,20,0.002
+Cambridge,MA,Sunday,3,3 AM,14,0.002
+Cambridge,MA,Sunday,4,4 AM,3,0.0
+Cambridge,MA,Sunday,5,5 AM,6,0.001
+Cambridge,MA,Sunday,6,6 AM,14,0.002
+Cambridge,MA,Sunday,7,7 AM,32,0.004
+Cambridge,MA,Sunday,8,8 AM,122,0.013
+Cambridge,MA,Sunday,9,9 AM,128,0.014
+Cambridge,MA,Sunday,10,10 AM,178,0.02
+Cambridge,MA,Sunday,11,11 AM,199,0.022
+Cambridge,MA,Sunday,12,12 PM,182,0.02
+Cambridge,MA,Sunday,13,1 PM,184,0.02
+Cambridge,MA,Sunday,14,2 PM,155,0.017
+Cambridge,MA,Sunday,15,3 PM,210,0.023
+Cambridge,MA,Sunday,16,4 PM,227,0.025
+Cambridge,MA,Sunday,17,5 PM,65,0.007
+Cambridge,MA,Sunday,18,6 PM,75,0.008
+Cambridge,MA,Sunday,19,7 PM,75,0.008
+Cambridge,MA,Sunday,20,8 PM,77,0.009
+Cambridge,MA,Sunday,21,9 PM,40,0.004
+Cambridge,MA,Sunday,22,10 PM,27,0.003
+Cambridge,MA,Sunday,23,11 PM,16,0.002
+Cambridge,MA,Monday,0,12 AM,67,0.007
+Cambridge,MA,Monday,1,1 AM,9,0.001
+Cambridge,MA,Monday,2,2 AM,53,0.006
+Cambridge,MA,Monday,3,3 AM,6,0.001
+Cambridge,MA,Monday,4,4 AM,1,0.0
+Cambridge,MA,Monday,5,5 AM,5,0.001
+Cambridge,MA,Monday,6,6 AM,11,0.001
+Cambridge,MA,Monday,7,7 AM,808,0.089
+Cambridge,MA,Monday,8,8 AM,20831,2.302
+Cambridge,MA,Monday,9,9 AM,15227,1.682
+Cambridge,MA,Monday,10,10 AM,11438,1.264
+Cambridge,MA,Monday,11,11 AM,13666,1.51
+Cambridge,MA,Monday,12,12 PM,8898,0.983
+Cambridge,MA,Monday,13,1 PM,19371,2.14
+Cambridge,MA,Monday,14,2 PM,10395,1.149
+Cambridge,MA,Monday,15,3 PM,9411,1.04
+Cambridge,MA,Monday,16,4 PM,7859,0.868
+Cambridge,MA,Monday,17,5 PM,7486,0.827
+Cambridge,MA,Monday,18,6 PM,5543,0.612
+Cambridge,MA,Monday,19,7 PM,4833,0.534
+Cambridge,MA,Monday,20,8 PM,47,0.005
+Cambridge,MA,Monday,21,9 PM,39,0.004
+Cambridge,MA,Monday,22,10 PM,21,0.002
+Cambridge,MA,Monday,23,11 PM,21,0.002
+Cambridge,MA,Tuesday,0,12 AM,97,0.011
+Cambridge,MA,Tuesday,1,1 AM,30,0.003
+Cambridge,MA,Tuesday,2,2 AM,35,0.004
+Cambridge,MA,Tuesday,3,3 AM,17,0.002
+Cambridge,MA,Tuesday,4,4 AM,0,0.0
+Cambridge,MA,Tuesday,5,5 AM,5,0.001
+Cambridge,MA,Tuesday,6,6 AM,19,0.002
+Cambridge,MA,Tuesday,7,7 AM,950,0.105
+Cambridge,MA,Tuesday,8,8 AM,23667,2.615
+Cambridge,MA,Tuesday,9,9 AM,17110,1.891
+Cambridge,MA,Tuesday,10,10 AM,13890,1.535
+Cambridge,MA,Tuesday,11,11 AM,15884,1.755
+Cambridge,MA,Tuesday,12,12 PM,10230,1.13
+Cambridge,MA,Tuesday,13,1 PM,23512,2.598
+Cambridge,MA,Tuesday,14,2 PM,12656,1.398
+Cambridge,MA,Tuesday,15,3 PM,11641,1.286
+Cambridge,MA,Tuesday,16,4 PM,9539,1.054
+Cambridge,MA,Tuesday,17,5 PM,8978,0.992
+Cambridge,MA,Tuesday,18,6 PM,6304,0.697
+Cambridge,MA,Tuesday,19,7 PM,5552,0.613
+Cambridge,MA,Tuesday,20,8 PM,51,0.006
+Cambridge,MA,Tuesday,21,9 PM,52,0.006
+Cambridge,MA,Tuesday,22,10 PM,23,0.003
+Cambridge,MA,Tuesday,23,11 PM,10,0.001
+Cambridge,MA,Wednesday,0,12 AM,149,0.016
+Cambridge,MA,Wednesday,1,1 AM,20,0.002
+Cambridge,MA,Wednesday,2,2 AM,25,0.003
+Cambridge,MA,Wednesday,3,3 AM,6,0.001
+Cambridge,MA,Wednesday,4,4 AM,0,0.0
+Cambridge,MA,Wednesday,5,5 AM,3,0.0
+Cambridge,MA,Wednesday,6,6 AM,13,0.001
+Cambridge,MA,Wednesday,7,7 AM,859,0.095
+Cambridge,MA,Wednesday,8,8 AM,24091,2.662
+Cambridge,MA,Wednesday,9,9 AM,19170,2.118
+Cambridge,MA,Wednesday,10,10 AM,14784,1.634
+Cambridge,MA,Wednesday,11,11 AM,16391,1.811
+Cambridge,MA,Wednesday,12,12 PM,9944,1.099
+Cambridge,MA,Wednesday,13,1 PM,23706,2.619
+Cambridge,MA,Wednesday,14,2 PM,12758,1.41
+Cambridge,MA,Wednesday,15,3 PM,12078,1.335
+Cambridge,MA,Wednesday,16,4 PM,10245,1.132
+Cambridge,MA,Wednesday,17,5 PM,9725,1.075
+Cambridge,MA,Wednesday,18,6 PM,7023,0.776
+Cambridge,MA,Wednesday,19,7 PM,5899,0.652
+Cambridge,MA,Wednesday,20,8 PM,68,0.008
+Cambridge,MA,Wednesday,21,9 PM,68,0.008
+Cambridge,MA,Wednesday,22,10 PM,25,0.003
+Cambridge,MA,Wednesday,23,11 PM,12,0.001
+Cambridge,MA,Thursday,0,12 AM,93,0.01
+Cambridge,MA,Thursday,1,1 AM,75,0.008
+Cambridge,MA,Thursday,2,2 AM,11,0.001
+Cambridge,MA,Thursday,3,3 AM,1,0.0
+Cambridge,MA,Thursday,4,4 AM,2,0.0
+Cambridge,MA,Thursday,5,5 AM,10,0.001
+Cambridge,MA,Thursday,6,6 AM,21,0.002
+Cambridge,MA,Thursday,7,7 AM,1047,0.116
+Cambridge,MA,Thursday,8,8 AM,22398,2.475
+Cambridge,MA,Thursday,9,9 AM,16518,1.825
+Cambridge,MA,Thursday,10,10 AM,13914,1.537
+Cambridge,MA,Thursday,11,11 AM,15538,1.717
+Cambridge,MA,Thursday,12,12 PM,10304,1.139
+Cambridge,MA,Thursday,13,1 PM,23295,2.574
+Cambridge,MA,Thursday,14,2 PM,12462,1.377
+Cambridge,MA,Thursday,15,3 PM,11472,1.268
+Cambridge,MA,Thursday,16,4 PM,9232,1.02
+Cambridge,MA,Thursday,17,5 PM,9119,1.008
+Cambridge,MA,Thursday,18,6 PM,6712,0.742
+Cambridge,MA,Thursday,19,7 PM,5853,0.647
+Cambridge,MA,Thursday,20,8 PM,82,0.009
+Cambridge,MA,Thursday,21,9 PM,62,0.007
+Cambridge,MA,Thursday,22,10 PM,43,0.005
+Cambridge,MA,Thursday,23,11 PM,20,0.002
+Cambridge,MA,Friday,0,12 AM,98,0.011
+Cambridge,MA,Friday,1,1 AM,44,0.005
+Cambridge,MA,Friday,2,2 AM,43,0.005
+Cambridge,MA,Friday,3,3 AM,31,0.003
+Cambridge,MA,Friday,4,4 AM,0,0.0
+Cambridge,MA,Friday,5,5 AM,4,0.0
+Cambridge,MA,Friday,6,6 AM,11,0.001
+Cambridge,MA,Friday,7,7 AM,1137,0.126
+Cambridge,MA,Friday,8,8 AM,23566,2.604
+Cambridge,MA,Friday,9,9 AM,16058,1.774
+Cambridge,MA,Friday,10,10 AM,12970,1.433
+Cambridge,MA,Friday,11,11 AM,14867,1.643
+Cambridge,MA,Friday,12,12 PM,9779,1.081
+Cambridge,MA,Friday,13,1 PM,21271,2.35
+Cambridge,MA,Friday,14,2 PM,11975,1.323
+Cambridge,MA,Friday,15,3 PM,11290,1.247
+Cambridge,MA,Friday,16,4 PM,9808,1.084
+Cambridge,MA,Friday,17,5 PM,9272,1.024
+Cambridge,MA,Friday,18,6 PM,6407,0.708
+Cambridge,MA,Friday,19,7 PM,5320,0.588
+Cambridge,MA,Friday,20,8 PM,84,0.009
+Cambridge,MA,Friday,21,9 PM,94,0.01
+Cambridge,MA,Friday,22,10 PM,62,0.007
+Cambridge,MA,Friday,23,11 PM,31,0.003
+Cambridge,MA,Saturday,0,12 AM,154,0.017
+Cambridge,MA,Saturday,1,1 AM,51,0.006
+Cambridge,MA,Saturday,2,2 AM,35,0.004
+Cambridge,MA,Saturday,3,3 AM,11,0.001
+Cambridge,MA,Saturday,4,4 AM,0,0.0
+Cambridge,MA,Saturday,5,5 AM,0,0.0
+Cambridge,MA,Saturday,6,6 AM,12,0.001
+Cambridge,MA,Saturday,7,7 AM,35,0.004
+Cambridge,MA,Saturday,8,8 AM,137,0.015
+Cambridge,MA,Saturday,9,9 AM,162,0.018
+Cambridge,MA,Saturday,10,10 AM,3831,0.423
+Cambridge,MA,Saturday,11,11 AM,17073,1.886
+Cambridge,MA,Saturday,12,12 PM,12130,1.34
+Cambridge,MA,Saturday,13,1 PM,20166,2.228
+Cambridge,MA,Saturday,14,2 PM,17245,1.905
+Cambridge,MA,Saturday,15,3 PM,17194,1.9
+Cambridge,MA,Saturday,16,4 PM,12762,1.41
+Cambridge,MA,Saturday,17,5 PM,13238,1.463
+Cambridge,MA,Saturday,18,6 PM,5711,0.631
+Cambridge,MA,Saturday,19,7 PM,6779,0.749
+Cambridge,MA,Saturday,20,8 PM,78,0.009
+Cambridge,MA,Saturday,21,9 PM,59,0.007
+Cambridge,MA,Saturday,22,10 PM,42,0.005
+Cambridge,MA,Saturday,23,11 PM,36,0.004
+Syracuse,NY,Sunday,0,12 AM,557,0.294
+Syracuse,NY,Sunday,1,1 AM,390,0.206
+Syracuse,NY,Sunday,2,2 AM,220,0.116
+Syracuse,NY,Sunday,3,3 AM,155,0.082
+Syracuse,NY,Sunday,4,4 AM,143,0.075
+Syracuse,NY,Sunday,5,5 AM,110,0.058
+Syracuse,NY,Sunday,6,6 AM,98,0.052
+Syracuse,NY,Sunday,7,7 AM,95,0.05
+Syracuse,NY,Sunday,8,8 AM,146,0.077
+Syracuse,NY,Sunday,9,9 AM,167,0.088
+Syracuse,NY,Sunday,10,10 AM,146,0.077
+Syracuse,NY,Sunday,11,11 AM,164,0.087
+Syracuse,NY,Sunday,12,12 PM,212,0.112
+Syracuse,NY,Sunday,13,1 PM,210,0.111
+Syracuse,NY,Sunday,14,2 PM,177,0.093
+Syracuse,NY,Sunday,15,3 PM,207,0.109
+Syracuse,NY,Sunday,16,4 PM,244,0.129
+Syracuse,NY,Sunday,17,5 PM,200,0.106
+Syracuse,NY,Sunday,18,6 PM,167,0.088
+Syracuse,NY,Sunday,19,7 PM,464,0.245
+Syracuse,NY,Sunday,20,8 PM,572,0.302
+Syracuse,NY,Sunday,21,9 PM,584,0.308
+Syracuse,NY,Sunday,22,10 PM,314,0.166
+Syracuse,NY,Sunday,23,11 PM,193,0.102
+Syracuse,NY,Monday,0,12 AM,218,0.115
+Syracuse,NY,Monday,1,1 AM,138,0.073
+Syracuse,NY,Monday,2,2 AM,187,0.099
+Syracuse,NY,Monday,3,3 AM,136,0.072
+Syracuse,NY,Monday,4,4 AM,158,0.083
+Syracuse,NY,Monday,5,5 AM,144,0.076
+Syracuse,NY,Monday,6,6 AM,872,0.46
+Syracuse,NY,Monday,7,7 AM,717,0.379
+Syracuse,NY,Monday,8,8 AM,441,0.233
+Syracuse,NY,Monday,9,9 AM,3076,1.624
+Syracuse,NY,Monday,10,10 AM,8951,4.726
+Syracuse,NY,Monday,11,11 AM,5484,2.895
+Syracuse,NY,Monday,12,12 PM,1247,0.658
+Syracuse,NY,Monday,13,1 PM,3632,1.918
+Syracuse,NY,Monday,14,2 PM,4445,2.347
+Syracuse,NY,Monday,15,3 PM,1028,0.543
+Syracuse,NY,Monday,16,4 PM,200,0.106
+Syracuse,NY,Monday,17,5 PM,100,0.053
+Syracuse,NY,Monday,18,6 PM,154,0.081
+Syracuse,NY,Monday,19,7 PM,504,0.266
+Syracuse,NY,Monday,20,8 PM,549,0.29
+Syracuse,NY,Monday,21,9 PM,241,0.127
+Syracuse,NY,Monday,22,10 PM,202,0.107
+Syracuse,NY,Monday,23,11 PM,300,0.158
+Syracuse,NY,Tuesday,0,12 AM,225,0.119
+Syracuse,NY,Tuesday,1,1 AM,228,0.12
+Syracuse,NY,Tuesday,2,2 AM,184,0.097
+Syracuse,NY,Tuesday,3,3 AM,182,0.096
+Syracuse,NY,Tuesday,4,4 AM,105,0.055
+Syracuse,NY,Tuesday,5,5 AM,144,0.076
+Syracuse,NY,Tuesday,6,6 AM,878,0.464
+Syracuse,NY,Tuesday,7,7 AM,697,0.368
+Syracuse,NY,Tuesday,8,8 AM,514,0.271
+Syracuse,NY,Tuesday,9,9 AM,3665,1.935
+Syracuse,NY,Tuesday,10,10 AM,11063,5.841
+Syracuse,NY,Tuesday,11,11 AM,6360,3.358
+Syracuse,NY,Tuesday,12,12 PM,1823,0.962
+Syracuse,NY,Tuesday,13,1 PM,4133,2.182
+Syracuse,NY,Tuesday,14,2 PM,4027,2.126
+Syracuse,NY,Tuesday,15,3 PM,1121,0.592
+Syracuse,NY,Tuesday,16,4 PM,301,0.159
+Syracuse,NY,Tuesday,17,5 PM,359,0.19
+Syracuse,NY,Tuesday,18,6 PM,290,0.153
+Syracuse,NY,Tuesday,19,7 PM,431,0.228
+Syracuse,NY,Tuesday,20,8 PM,323,0.171
+Syracuse,NY,Tuesday,21,9 PM,286,0.151
+Syracuse,NY,Tuesday,22,10 PM,319,0.168
+Syracuse,NY,Tuesday,23,11 PM,296,0.156
+Syracuse,NY,Wednesday,0,12 AM,184,0.097
+Syracuse,NY,Wednesday,1,1 AM,194,0.102
+Syracuse,NY,Wednesday,2,2 AM,225,0.119
+Syracuse,NY,Wednesday,3,3 AM,146,0.077
+Syracuse,NY,Wednesday,4,4 AM,101,0.053
+Syracuse,NY,Wednesday,5,5 AM,92,0.049
+Syracuse,NY,Wednesday,6,6 AM,823,0.435
+Syracuse,NY,Wednesday,7,7 AM,713,0.376
+Syracuse,NY,Wednesday,8,8 AM,530,0.28
+Syracuse,NY,Wednesday,9,9 AM,3760,1.985
+Syracuse,NY,Wednesday,10,10 AM,10561,5.576
+Syracuse,NY,Wednesday,11,11 AM,5870,3.099
+Syracuse,NY,Wednesday,12,12 PM,1264,0.667
+Syracuse,NY,Wednesday,13,1 PM,3899,2.058
+Syracuse,NY,Wednesday,14,2 PM,4421,2.334
+Syracuse,NY,Wednesday,15,3 PM,1080,0.57
+Syracuse,NY,Wednesday,16,4 PM,298,0.157
+Syracuse,NY,Wednesday,17,5 PM,242,0.128
+Syracuse,NY,Wednesday,18,6 PM,322,0.17
+Syracuse,NY,Wednesday,19,7 PM,721,0.381
+Syracuse,NY,Wednesday,20,8 PM,426,0.225
+Syracuse,NY,Wednesday,21,9 PM,297,0.157
+Syracuse,NY,Wednesday,22,10 PM,245,0.129
+Syracuse,NY,Wednesday,23,11 PM,229,0.121
+Syracuse,NY,Thursday,0,12 AM,229,0.121
+Syracuse,NY,Thursday,1,1 AM,233,0.123
+Syracuse,NY,Thursday,2,2 AM,154,0.081
+Syracuse,NY,Thursday,3,3 AM,117,0.062
+Syracuse,NY,Thursday,4,4 AM,151,0.08
+Syracuse,NY,Thursday,5,5 AM,146,0.077
+Syracuse,NY,Thursday,6,6 AM,927,0.489
+Syracuse,NY,Thursday,7,7 AM,724,0.382
+Syracuse,NY,Thursday,8,8 AM,591,0.312
+Syracuse,NY,Thursday,9,9 AM,5329,2.813
+Syracuse,NY,Thursday,10,10 AM,10147,5.357
+Syracuse,NY,Thursday,11,11 AM,5681,2.999
+Syracuse,NY,Thursday,12,12 PM,1786,0.943
+Syracuse,NY,Thursday,13,1 PM,3324,1.755
+Syracuse,NY,Thursday,14,2 PM,3924,2.072
+Syracuse,NY,Thursday,15,3 PM,982,0.518
+Syracuse,NY,Thursday,16,4 PM,327,0.173
+Syracuse,NY,Thursday,17,5 PM,240,0.127
+Syracuse,NY,Thursday,18,6 PM,255,0.135
+Syracuse,NY,Thursday,19,7 PM,232,0.122
+Syracuse,NY,Thursday,20,8 PM,204,0.108
+Syracuse,NY,Thursday,21,9 PM,208,0.11
+Syracuse,NY,Thursday,22,10 PM,183,0.097
+Syracuse,NY,Thursday,23,11 PM,176,0.093
+Syracuse,NY,Friday,0,12 AM,198,0.105
+Syracuse,NY,Friday,1,1 AM,185,0.098
+Syracuse,NY,Friday,2,2 AM,213,0.112
+Syracuse,NY,Friday,3,3 AM,137,0.072
+Syracuse,NY,Friday,4,4 AM,91,0.048
+Syracuse,NY,Friday,5,5 AM,100,0.053
+Syracuse,NY,Friday,6,6 AM,940,0.496
+Syracuse,NY,Friday,7,7 AM,748,0.395
+Syracuse,NY,Friday,8,8 AM,594,0.314
+Syracuse,NY,Friday,9,9 AM,3334,1.76
+Syracuse,NY,Friday,10,10 AM,9000,4.752
+Syracuse,NY,Friday,11,11 AM,5047,2.665
+Syracuse,NY,Friday,12,12 PM,1225,0.647
+Syracuse,NY,Friday,13,1 PM,3070,1.621
+Syracuse,NY,Friday,14,2 PM,3184,1.681
+Syracuse,NY,Friday,15,3 PM,684,0.361
+Syracuse,NY,Friday,16,4 PM,257,0.136
+Syracuse,NY,Friday,17,5 PM,294,0.155
+Syracuse,NY,Friday,18,6 PM,264,0.139
+Syracuse,NY,Friday,19,7 PM,360,0.19
+Syracuse,NY,Friday,20,8 PM,504,0.266
+Syracuse,NY,Friday,21,9 PM,350,0.185
+Syracuse,NY,Friday,22,10 PM,432,0.228
+Syracuse,NY,Friday,23,11 PM,376,0.199
+Syracuse,NY,Saturday,0,12 AM,341,0.18
+Syracuse,NY,Saturday,1,1 AM,361,0.191
+Syracuse,NY,Saturday,2,2 AM,180,0.095
+Syracuse,NY,Saturday,3,3 AM,146,0.077
+Syracuse,NY,Saturday,4,4 AM,138,0.073
+Syracuse,NY,Saturday,5,5 AM,67,0.035
+Syracuse,NY,Saturday,6,6 AM,134,0.071
+Syracuse,NY,Saturday,7,7 AM,122,0.064
+Syracuse,NY,Saturday,8,8 AM,110,0.058
+Syracuse,NY,Saturday,9,9 AM,142,0.075
+Syracuse,NY,Saturday,10,10 AM,254,0.134
+Syracuse,NY,Saturday,11,11 AM,660,0.348
+Syracuse,NY,Saturday,12,12 PM,757,0.4
+Syracuse,NY,Saturday,13,1 PM,666,0.352
+Syracuse,NY,Saturday,14,2 PM,603,0.318
+Syracuse,NY,Saturday,15,3 PM,510,0.269
+Syracuse,NY,Saturday,16,4 PM,367,0.194
+Syracuse,NY,Saturday,17,5 PM,326,0.172
+Syracuse,NY,Saturday,18,6 PM,216,0.114
+Syracuse,NY,Saturday,19,7 PM,260,0.137
+Syracuse,NY,Saturday,20,8 PM,195,0.103
+Syracuse,NY,Saturday,21,9 PM,370,0.195
+Syracuse,NY,Saturday,22,10 PM,417,0.22
+Syracuse,NY,Saturday,23,11 PM,558,0.295
