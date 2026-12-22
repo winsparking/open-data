@@ -1,0 +1,51 @@
+state,state_code,noaa_stations,median_season_days,median_season_start,median_season_end,shortest_station_season_days,longest_station_season_days,pct_stations_year_round,best_month,best_three_months,median_days_low_40f_or_below,median_days_rain_0_50in_or_more,median_days_high_90f_or_above
+Alaska,AK,126,106,05-30,09-13,0,190,0.0,July,June; July; August,258.9,6.9,0.0
+Alabama,AL,98,266,02-28,11-19,219,365,4.1,May,April; May; October,101.4,38.2,64.0
+Arkansas,AR,104,248,03-13,11-15,209,285,0.0,May,April; May; October,116.1,34.7,64.4
+Arizona,AZ,142,243,04-01,11-06,72,365,15.5,October,April; May; October,119.4,6.5,127.3
+California,CA,320,302,02-28,11-19,0,365,32.8,May,April; May; October,80.2,10.1,57.0
+Colorado,CO,199,136,05-15,09-29,0,188,0.0,June,June; August; September,228.5,7.4,30.8
+Connecticut,CT,20,188,04-21,10-24,159,214,0.0,September,June; August; September,179.8,32.7,11.3
+Delaware,DE,7,216,04-05,11-06,206,242,0.0,May,May; June; September,143.9,30.7,25.1
+Florida,FL,142,365,year-round,year-round,291,365,90.1,November,March; April; November,13.4,34.0,90.7
+Georgia,GA,97,265,03-04,11-20,194,365,6.2,October,April; May; October,98.3,33.4,62.2
+Hawaii,HI,41,365,year-round,year-round,143,365,97.6,June,April; June; July,0.0,15.5,1.4
+Iowa,IA,131,172,04-25,10-13,153,204,0.0,August,June; August; September,192.8,23.7,15.8
+Idaho,ID,109,131,05-16,09-24,0,202,0.0,June,June; August; September,236.0,5.2,28.0
+Illinois,IL,149,194,04-14,10-25,166,228,0.0,September,May; August; September,168.8,26.3,23.5
+Indiana,IN,103,193,04-15,10-24,174,241,0.0,September,June; August; September,169.7,28.4,16.6
+Kansas,KS,164,194,04-14,10-23,147,226,0.0,May,May; June; September,168.6,20.9,57.4
+Kentucky,KY,71,209,04-06,10-30,179,255,0.0,May,May; June; September,149.5,34.8,28.1
+Louisiana,LA,87,324,02-11,12-11,254,365,39.1,April,April; May; October,68.5,37.4,86.8
+Massachusetts,MA,58,174,04-28,10-18,150,212,0.0,June,June; August; September,189.7,32.4,9.8
+Maryland,MD,29,217,04-04,11-06,174,249,0.0,September,May; June; September,148.0,30.5,30.3
+Maine,ME,70,148,05-12,10-04,110,180,0.0,August,June; July; August,221.7,30.9,2.6
+Michigan,MI,143,161,05-07,10-14,113,198,0.0,August,June; July; August,203.6,20.5,7.2
+Minnesota,MN,143,154,05-05,10-05,112,182,0.0,August,June; July; August,212.7,18.4,7.2
+Missouri,MO,135,209,04-05,10-30,179,244,0.0,May,May; June; September,156.7,29.0,36.6
+Mississippi,MS,83,272,02-28,11-23,217,365,7.2,May,April; May; October,97.5,38.6,74.4
+Montana,MT,201,126,05-19,09-21,0,161,0.0,June,June; July; August,239.7,6.9,21.3
+North Carolina,NC,143,233,03-22,11-08,150,365,0.7,May,May; September; October,122.4,33.4,38.0
+North Dakota,ND,87,138,05-13,09-28,122,161,0.0,June,June; July; August,228.6,10.6,11.4
+Nebraska,NE,154,162,05-01,10-09,116,194,0.0,June,May; June; September,201.6,16.3,33.4
+New Hampshire,NH,40,152,05-08,10-06,82,183,0.0,August,June; July; August,214.0,30.6,6.2
+New Jersey,NJ,40,199,04-13,10-29,170,242,0.0,September,May; June; September,163.7,32.8,23.5
+New Mexico,NM,162,168,04-30,10-14,47,263,0.0,September,May; August; September,194.6,7.8,57.1
+Nevada,NV,103,141,05-13,09-28,36,365,1.0,June,May; June; September,227.0,3.3,57.6
+New York,NY,129,170,05-01,10-17,115,242,0.0,August,June; July; August,196.4,27.3,6.1
+Ohio,OH,114,190,04-17,10-23,164,212,0.0,September,June; August; September,174.8,27.4,14.4
+Oklahoma,OK,103,229,03-24,11-07,175,272,0.0,May,April; May; October,133.4,23.6,77.6
+Oregon,OR,145,170,04-29,10-12,0,365,3.4,June,June; August; September,189.5,19.8,18.9
+Pennsylvania,PA,131,179,04-23,10-19,136,237,0.0,June,June; August; September,186.0,29.2,10.6
+Rhode Island,RI,10,190,04-20,10-26,172,211,0.0,June,June; August; September,173.8,33.8,3.6
+South Carolina,SC,70,251,03-11,11-16,183,365,1.4,May,April; May; October,104.5,31.7,59.9
+South Dakota,SD,138,150,05-07,10-04,111,172,0.0,June,June; August; September,214.5,12.5,25.9
+Tennessee,TN,124,223,03-27,11-03,140,271,0.0,May,May; June; September,136.5,38.3,40.8
+Texas,TX,424,281,02-28,11-22,172,365,23.1,April,March; April; October,89.4,18.6,104.8
+Utah,UT,140,148,05-09,10-03,39,242,0.0,September,May; June; September,220.2,5.6,44.8
+Virginia,VA,105,205,04-08,10-29,151,269,0.0,September,May; June; September,153.4,30.8,27.4
+Vermont,VT,31,147,05-10,10-03,114,180,0.0,August,June; July; August,216.8,26.6,3.9
+Washington,WA,129,176,04-27,10-19,78,261,0.0,June,June; July; September,180.3,14.7,13.7
+Wisconsin,WI,173,161,05-03,10-10,132,190,0.0,August,June; July; August,205.2,21.6,6.4
+West Virginia,WV,78,185,04-19,10-20,150,218,0.0,September,June; August; September,174.4,31.7,12.6
+Wyoming,WY,130,126,05-21,09-22,0,161,0.0,June,June; July; August,242.0,6.0,22.4

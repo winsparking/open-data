@@ -1,0 +1,820 @@
+city,state,population_2025,cold_free_season,season_start,season_end,season_days,best_month,best_month_problem_days,best_three_months,hardest_month,hardest_month_problem_days,days_low_40f_or_below,days_low_32f_or_below,days_high_32f_or_below,days_high_90f_or_above,days_rain_0_10in_or_more,days_rain_0_50in_or_more,days_snow_1in_or_more,annual_precipitation_in,noaa_station,noaa_station_id,station_miles_from_city_center,station_elevation_ft
+New York,NY,8584629,seasonal,03-31,11-22,237,May,3.8,May; September; October,January,30.8,126.3,67.2,16.0,17.4,78.8,33.3,7.0,49.5,"NEW YORK CNTRL PK TWR, NY",USW00094728,8.2,130
+Los Angeles,CA,3869089,year-round,,,365,June,0.6,May; June; July,October,3.1,0.9,0.0,0.0,10.4,22.1,11.2,0.0,17.7,"U C L A, CA",USC00049152,3.9,430
+Chicago,IL,2731585,seasonal,04-12,11-02,205,September,3.9,May; August; September,January,31.6,158.6,106.3,39.2,19.8,67.5,22.3,,34.4,"CHICAGO MIDWAY AP, IL",USW00014819,4.9,612
+Houston,TX,2397315,year-round,,,365,April,2.9,March; April; November,July,29.9,30.7,4.8,0.0,108.8,54.8,29.0,0.0,54.1,"HOUSTON-PORT, TX",USC00414326,7.1,19
+Phoenix,AZ,1665481,year-round,,,365,March,2.7,February; March; November,July,31.2,29.0,2.6,0.0,159.0,17.6,4.7,,8.9,"PHOENIX DEER VALLEY MUNI AP, AZ",USW00003184,8.0,1455
+Philadelphia,PA,1574281,seasonal,03-29,11-20,237,October,4.6,May; September; October,January,30.7,120.3,62.3,12.3,39.8,82.1,35.3,4.4,50.7,"PHILA FRANKLIN INST, PA",USC00366886,4.1,60
+San Antonio,TX,1548422,year-round,,,365,April,5.5,March; April; November,August,30.0,50.1,14.0,0.2,122.4,45.6,19.2,0.0,32.4,"SAN ANTONIO INTL AP, TX",USW00012921,6.1,789
+San Diego,CA,1406106,year-round,,,365,June,0.7,March; May; June,December,6.5,14.3,0.1,0.0,16.1,19.9,5.8,,11.0,"SAN DIEGO MONTGOMERY FLD, CA",USW00003131,1.5,417
+Dallas,TX,1329491,seasonal,02-06,12-13,311,April,4.1,March; April; October,July,29.6,65.2,23.1,1.3,107.6,52.3,24.7,0.5,38.3,"DALLAS LOVE FLD, TX",USW00013960,6.6,440
+Fort Worth,TX,1028117,seasonal,02-19,12-02,287,April,5.8,March; April; October,July,29.4,79.3,32.8,1.8,105.6,49.5,23.2,,35.3,"FT WORTH MEACHAM FLD, TX",USW00013961,2.7,687
+Jacksonville,FL,1017689,year-round,,,365,November,3.0,April; October; November,July,28.8,20.8,3.6,0.0,96.5,75.7,31.4,0.0,47.6,"JACKSONVILLE NAS, FL",USW00093837,7.1,20
+Austin,TX,1002632,year-round,,,365,April,4.7,March; April; November,August,30.6,47.1,11.9,0.5,122.9,49.7,22.1,0.0,36.2,"AUSTIN-CAMP MABRY, TX",USW00013958,1.6,670
+San Jose,CA,989814,year-round,,,365,October,1.2,April; May; October,December,15.1,36.4,2.2,0.0,20.9,38.4,11.2,0.0,16.1,"SAN JOSE, CA",USC00047821,6.1,67
+Charlotte,NC,964784,seasonal,03-11,11-13,248,May,4.8,May; September; October,January,27.1,110.6,58.4,1.1,49.3,72.8,30.0,1.0,43.6,"CHARLOTTE DOUGLAS AP, NC",USW00013881,7.1,728
+Columbus,OH,938396,seasonal,04-10,10-29,203,September,5.0,May; June; September,December,30.5,155.3,103.2,27.6,20.7,81.9,27.9,8.8,41.6,"COLUMBUS PORT COLUMBUS INTL AP, OH",USW00014821,5.6,810
+Indianapolis,IN,901116,seasonal,04-07,10-31,208,September,5.4,May; June; September,January,31.6,155.9,105.4,29.1,19.9,77.7,29.6,7.6,43.6,"INDIANAPOLIS, IN",USW00093819,8.6,790
+Seattle,WA,784777,seasonal,03-23,11-20,243,June,0.9,June; July; September,December,25.7,107.7,24.9,0.8,2.1,94.5,21.0,1.5,37.8,"SEATTLE SAND PT WSFO, WA",USW00094290,6.5,60
+Denver,CO,740613,seasonal,05-07,10-04,151,September,8.2,May; June; September,January,31.1,207.3,155.7,20.6,42.1,37.5,7.1,15.9,15.4,"DENVER-STAPLETON, CO",USW00023062,0.6,5286
+Nashville,TN,721074,seasonal,03-16,11-12,242,May,5.4,April; May; October,January,28.4,115.4,66.2,6.2,54.2,80.7,34.2,1.4,50.5,"NASHVILLE INTL AP, TN",USW00013897,6.5,600
+Oklahoma City,OK,719849,seasonal,03-17,11-08,237,May,6.5,April; May; October,January,29.2,122.6,72.1,7.3,73.5,52.5,24.0,2.1,36.4,"OKLAHOMA CITY WILL ROGERS AP, OK",USW00013967,7.3,1285
+El Paso,TX,683012,seasonal,02-21,11-20,273,April,4.4,March; April; October,July,28.4,95.7,42.0,0.3,116.7,21.7,4.5,0.9,8.8,"EL PASO INTL AP, TX",USW00023044,4.1,3918
+Las Vegas,NV,679817,seasonal,01-22,12-01,314,March,2.8,March; April; October,July,30.8,57.2,10.8,0.0,136.2,10.2,2.3,,4.0,"LAS VEGAS AIR TERMINAL, NV",USW00053123,4.1,2203
+Boston,MA,672973,seasonal,04-14,11-08,209,September,3.0,May; June; September,January,32.8,153.6,91.6,23.2,14.1,77.0,29.0,11.1,43.6,"BOSTON LOGAN INTL AP, MA",USW00014739,1.6,12
+Detroit,MI,649095,seasonal,04-20,10-29,193,September,3.8,June; August; September,January,31.0,169.7,112.4,41.0,13.4,67.1,19.0,,29.9,"DETROIT CITY AP, MI",USW00014822,5.1,626
+Louisville,KY,641962,seasonal,03-28,11-07,225,May,5.8,May; June; September,January,30.2,135.5,85.4,16.1,30.4,84.9,36.5,4.6,53.1,"LOUISVILLE WFO, KY",USC00154958,3.5,632
+Portland,OR,635109,seasonal,03-05,11-25,266,June,1.9,May; June; September,December,26.7,94.9,17.6,1.9,11.1,102.0,28.5,1.0,44.1,"PORTLAND KGW-TV, OR",USC00356749,2.3,159
+Memphis,TN,609647,seasonal,02-28,11-25,271,October,5.6,April; May; October,January,26.6,91.8,44.5,3.8,72.1,74.4,36.9,1.0,54.9,"MEMPHIS INTL AP, TN",USW00013893,3.8,254
+Baltimore,MD,569997,seasonal,03-21,11-24,249,October,4.3,April; May; October,January,28.9,108.3,51.9,9.1,42.6,72.5,30.0,,43.7,"MD SCI CTR BALTIMORE, MD",USW00093784,1.3,20
+Milwaukee,WI,562407,seasonal,04-25,10-20,179,September,5.3,June; August; September,January,31.6,188.1,134.4,45.7,16.4,65.5,21.1,12.9,33.8,"MT MARY COLLEGE, WI",USC00475474,3.2,715
+Albuquerque,NM,556588,seasonal,04-12,10-22,194,May,9.1,May; September; October,January,30.9,166.7,111.9,0.7,90.7,23.0,4.8,,9.8,"PETROGLYPH NATL MON, NM",USC00296754,4.3,5121
+Fresno,CA,555549,seasonal,01-06,12-09,338,April,4.0,March; April; October,July,29.5,60.6,10.7,0.0,113.1,26.3,6.7,0.0,11.0,"FRESNO YOSEMITE INTL AP, CA",USW00093193,4.1,333
+Tucson,AZ,548371,seasonal,01-02,12-16,349,November,6.2,March; April; November,July,30.9,54.1,11.7,0.0,157.8,25.0,6.0,0.1,10.6,"TUCSON INTL AP, AZ",USW00023160,5.2,2549
+Sacramento,CA,536449,year-round,,,365,April,3.2,March; April; October,July,24.0,46.2,4.1,0.0,89.9,38.0,14.0,0.0,19.2,"SACRAMENTO 5 ESE, CA",USW00023271,2.9,38
+Atlanta,GA,529110,seasonal,03-03,11-17,260,May,4.7,April; May; October,January,26.5,101.0,52.4,0.9,54.0,74.6,31.9,,48.1,"ATLANTA FULTON CO AP, GA",USW00003888,5.8,840
+Kansas City,MO,521220,seasonal,03-28,11-05,223,May,5.8,May; September; October,January,30.4,140.4,93.3,21.8,47.2,59.6,25.4,4.1,38.1,"KANSAS CITY DOWNTOWN AP, MO",USW00013988,2.5,742
+Mesa,AZ,513656,seasonal,01-01,12-11,345,March,6.5,March; April; November,August,31.4,50.7,11.0,0.0,176.4,20.0,5.8,,10.8,"E MESA, AZ",USC00022782,4.4,1518
+Raleigh,NC,506306,seasonal,03-16,11-18,248,May,5.6,May; September; October,January,27.7,113.3,57.1,2.2,47.4,73.7,33.6,1.5,49.4,"RALEIGH STATE UNIV, NC",USC00317079,4.3,400
+Colorado Springs,CO,494743,seasonal,05-07,10-07,154,September,5.5,June; August; September,December,31.0,209.9,159.8,21.3,23.3,36.8,7.2,11.0,15.9,"COLORADO SPRINGS MUNI AP, CO",USW00093037,5.6,6181
+Miami,FL,489812,year-round,,,365,December,1.5,February; March; December,August,15.2,0.6,0.0,0.0,29.6,81.0,34.9,0.0,57.2,"MIAMI BEACH, FL",USW00092811,5.1,1
+Omaha,NE,488797,seasonal,04-13,10-23,194,September,7.4,May; June; September,December,31.5,176.3,134.4,40.2,33.1,56.6,20.3,8.4,31.9,"OMAHA EPPLEY AIRFIELD, NE",USW00014942,8.7,982
+Virginia Beach,VA,453737,seasonal,03-21,11-20,245,May,3.8,May; September; October,January,26.6,106.0,50.1,2.3,32.1,76.6,29.8,1.3,46.6,"OCEANA NAS, VA",USW00013769,2.6,23
+Long Beach,CA,450469,year-round,,,365,June,1.0,April; May; June,September,5.9,8.8,0.1,0.0,23.3,20.2,7.7,,12.0,"LONG BEACH DAUGHERTY FLD, CA",USW00023129,2.5,31
+Oakland,CA,440838,year-round,,,365,July,0.3,June; July; August,December,7.3,11.2,0.1,0.0,4.7,41.8,15.5,0.0,22.6,"OAKLAND MUSEUM, CA",USC00046336,2.9,30
+Minneapolis,MN,430324,seasonal,04-25,10-17,176,September,4.8,June; August; September,December,31.7,187.9,146.8,72.1,17.9,65.8,21.6,,34.4,"LOWER ST ANTHONY FALLS, MN",USC00214884,1.5,754
+Bakersfield,CA,422165,seasonal,01-08,12-07,334,April,4.4,March; April; October,July,29.3,59.8,10.0,0.0,112.0,18.3,2.9,0.0,6.4,"BAKERSFIELD AP, CA",USW00023155,5.7,489
+Tulsa,OK,416209,seasonal,03-14,11-13,245,May,7.0,April; May; October,January,28.9,120.0,71.9,7.6,74.0,60.2,27.5,2.4,41.0,"TULSA INTL AP, OK",USW00013968,5.0,650
+Tampa,FL,413554,year-round,,,365,November,1.1,March; April; November,August,28.2,7.5,0.7,0.0,94.2,69.1,30.7,0.0,49.5,"TAMPA INTL AP, FL",USW00012842,3.7,19
+Aurora,CO,410053,seasonal,05-07,10-04,151,September,8.2,May; June; September,January,31.1,207.3,155.7,20.6,42.1,37.5,7.1,15.9,15.4,"DENVER-STAPLETON, CO",USW00023062,8.8,5286
+Arlington,TX,402134,seasonal,02-14,12-08,298,April,4.9,March; April; October,July,29.4,80.1,35.5,1.2,105.6,49.0,22.9,,36.2,"ARLINGTON MUNI AP, TX",USW00053907,3.1,630
+Wichita,KS,400987,seasonal,03-30,11-02,218,May,7.8,May; September; October,January,30.7,149.3,102.7,16.0,65.0,51.7,22.7,3.9,34.3,"WICHITA, KS",USW00003928,5.9,1335
+Cleveland,OH,363608,seasonal,04-13,11-10,212,May,3.5,May; June; September,January,30.4,147.2,91.4,34.7,9.3,73.5,19.8,,33.3,"CLEVELAND BURKE AP, OH",USW00004853,2.7,584
+New Orleans,LA,362154,year-round,,,365,October,2.7,April; October; November,August,27.2,14.1,2.2,0.0,85.5,74.8,37.0,0.1,60.1,"NEW ORLEANS LAKEFRONT AP, LA",USW00053917,5.7,9
+Henderson,NV,353289,seasonal,01-10,12-08,333,March,3.0,March; April; November,July,30.8,53.4,9.8,0.0,137.2,11.0,2.1,0.1,4.2,"LAS VEGAS MCCARRAN AP, NV",USW00023169,8.8,2131
+Anaheim,CA,341008,year-round,,,365,April,2.6,April; May; June,August,11.3,7.4,0.0,0.0,47.2,22.5,9.3,0.0,13.5,"ANAHEIM, CA",USC00040192,4.9,235
+Orlando,FL,333888,year-round,,,365,November,1.5,February; March; November,July,30.4,10.7,1.6,0.0,110.0,77.1,33.2,0.0,51.4,"ORLANDO INTL AP, FL",USW00012815,2.7,90
+Lexington,KY,329751,seasonal,04-01,11-04,218,May,5.5,May; June; September,January,30.1,139.6,89.9,17.9,25.1,84.5,34.2,4.0,49.8,"LEXINGTON BLUEGRASS AP, KY",USW00093820,8.0,980
+Stockton,CA,324597,seasonal,01-25,12-05,315,April,7.2,April; May; October,December,24.3,87.2,24.9,0.0,89.6,38.7,12.7,0.0,17.3,"STOCKTON FIRE STN 4, CA",USC00048560,1.7,12
+Newark,NJ,323808,seasonal,04-04,11-11,222,September,4.6,May; September; October,January,31.4,136.7,79.8,14.5,28.3,76.3,32.5,7.1,46.6,"NEWARK INTL AP, NJ",USW00014734,2.9,7
+Riverside,CA,323057,year-round,,,365,April,4.5,March; April; November,August,26.7,36.7,2.1,0.0,110.0,19.4,6.2,0.0,10.0,"RIVERSIDE FIRE STN 3, CA",USC00047470,0.9,840
+Irvine,CA,318764,year-round,,,365,May,1.3,April; May; June,December,14.5,37.4,1.9,0.0,34.7,25.3,11.5,0.0,14.1,"TUSTIN IRVINE RCH, CA",USC00049087,1.9,235
+Corpus Christi,TX,317247,year-round,,,365,April,1.4,March; April; November,August,23.1,7.6,0.8,0.0,57.0,43.9,19.1,0.0,35.6,"PORT ARANSAS, TX",USC00417170,9.1,12
+Santa Ana,CA,315586,year-round,,,365,June,1.3,April; May; June,September,7.1,7.3,0.0,0.0,30.1,22.2,9.1,0.0,12.5,"SANTA ANA FIRE STN, CA",USC00047888,1.1,135
+Cincinnati,OH,314367,seasonal,04-09,10-27,202,May,5.6,May; June; September,January,30.5,156.0,101.5,17.8,26.8,80.0,29.2,,43.4,"CINCINNATI LUNKEN AP, OH",USW00093812,5.3,490
+Greensboro,NC,308667,seasonal,03-19,11-09,236,October,5.4,May; September; October,January,29.5,117.7,62.5,2.7,42.0,86.1,31.6,,45.9,"GREENSBORO WTP, NC",USC00313625,1.3,765
+Pittsburgh,PA,307632,seasonal,04-19,10-25,190,September,4.4,May; June; September,January,31.8,167.0,107.3,23.1,20.1,81.7,24.5,,38.3,"EMSWORTH L/D OHIO RVR, PA",USC00362574,7.4,717
+St. Paul,MN,306684,seasonal,04-23,10-15,176,September,4.7,June; August; September,December,31.2,187.7,145.5,70.1,11.5,54.0,18.9,,29.2,"ST PAUL DOWNTOWN AP, MN",USW00014927,2.7,700
+Durham,NC,305561,seasonal,03-27,11-03,222,May,4.4,May; September; October,January,31.3,141.8,84.3,3.5,40.2,76.7,32.7,,48.6,"DURHAM, NC",USC00312515,5.7,400
+Jersey City,NJ,302013,seasonal,04-04,11-11,222,September,4.6,May; September; October,January,31.4,136.7,79.8,14.5,28.3,76.3,32.5,7.1,46.6,"NEWARK INTL AP, NJ",USW00014734,5.8,7
+Lincoln,NE,301522,seasonal,04-18,10-18,184,September,9.4,May; June; September,December,31.5,183.6,142.7,36.9,41.7,54.2,19.0,8.2,29.3,"LINCOLN MUNI AP, NE",USW00014939,4.7,1190
+North Las Vegas,NV,296653,seasonal,02-09,11-27,292,March,4.2,March; April; October,July,30.8,74.0,18.1,0.0,142.3,10.8,2.8,0.0,4.3,"N LAS VEGAS, NV",USC00265705,4.1,1898
+Plano,TX,293028,seasonal,02-18,12-06,292,April,4.9,April; May; October,July,28.3,80.4,34.8,2.3,93.4,57.1,27.5,,41.9,"RICHARDSON, TX",USC00417588,3.8,678
+Gilbert,AZ,287285,seasonal,01-01,12-11,345,March,6.5,March; April; November,August,31.4,50.7,11.0,0.0,176.4,20.0,5.8,,10.8,"E MESA, AZ",USC00022782,9.4,1518
+Anchorage,AK,287155,seasonal,06-02,09-10,101,July,1.1,June; July; August,December,31.4,260.0,205.1,98.9,0.3,39.9,4.5,22.3,12.5,"EAGLE RVR 5 SE, AK",USC00502656,9.9,498
+Madison,WI,286233,seasonal,04-27,10-14,171,August,5.6,June; July; August,January,31.8,203.4,157.3,56.7,9.5,72.7,25.6,,40.2,"UW ARBORETUM - MADISON, WI",USC00470273,3.2,870
+Reno,NV,283621,seasonal,04-23,10-14,175,May,8.7,May; June; September,January,31.3,193.8,121.8,4.1,65.1,20.4,3.3,5.9,7.4,"RENO TAHOE INTL AP, NV",USW00023185,6.2,4410
+Chandler,AZ,278748,year-round,,,365,February,2.2,February; March; November,July,31.4,14.0,0.6,0.0,173.4,17.2,4.1,,7.2,"PHOENIX SKY HARBOR INTL AP, AZ",USW00023183,13.3,1107
+St. Louis,MO,278144,seasonal,04-01,11-01,215,May,5.6,May; June; September,January,31.5,147.0,97.1,17.2,39.5,75.8,28.6,4.7,42.8,"CAHOKIA, IL",USC00111160,5.5,400
+Chula Vista,CA,275533,year-round,,,365,June,0.0,May; June; July,December,5.5,12.0,0.0,0.0,4.8,19.5,6.3,0.0,9.2,"CHULA VISTA, CA",USC00041758,4.2,56
+Fort Wayne,IN,275203,seasonal,04-18,10-25,191,September,5.1,June; August; September,January,31.6,176.2,123.6,39.8,15.7,77.3,25.2,10.7,39.5,"FT WAYNE INTL AP, IN",USW00014827,8.8,791
+Buffalo,NY,274613,seasonal,04-25,10-28,187,June,2.8,June; August; September,January,32.0,180.5,123.7,48.6,3.4,93.9,24.6,25.6,40.7,"BUFFALO, NY",USW00014733,7.3,693
+Lubbock,TX,273071,seasonal,03-22,11-05,229,October,9.4,April; September; October,January,30.0,137.2,84.2,4.4,91.5,33.4,11.3,2.2,18.3,"LUBBOCK, TX",USW00023042,7.7,3259
+Laredo,TX,269515,year-round,,,365,November,4.7,February; March; November,August,31.3,24.4,4.6,0.0,177.5,30.0,11.9,0.1,19.7,"LAREDO 2, TX",USC00415060,0.8,430
+Port St. Lucie,FL,268062,year-round,,,365,November,2.2,February; March; November,August,26.2,4.0,0.3,0.0,80.8,92.0,37.7,0.0,62.7,"STUART, FL",USC00088620,11.1,13
+St. Petersburg,FL,264033,year-round,,,365,November,1.3,February; March; November,August,26.1,2.8,0.2,0.0,74.7,69.4,33.2,0.0,52.5,"ST PETERSBURG, FL",USC00087886,1.1,8
+Toledo,OH,263423,seasonal,04-16,10-29,197,September,4.1,May; August; September,January,31.0,169.3,117.7,39.8,18.3,66.7,19.1,,32.4,"TOLEDO METCALF FLD, OH",USW00004848,8.9,622
+Glendale,AZ,260572,seasonal,01-01,12-12,346,March,4.3,February; March; November,August,31.6,36.5,3.9,0.0,175.5,18.2,5.8,0.0,8.3,"YOUNGTOWN, AZ",USC00029634,7.7,1135
+Winston-Salem,NC,257271,seasonal,03-16,11-11,241,May,4.1,May; September; October,January,27.0,116.7,63.7,3.4,32.8,76.4,28.9,,43.2,"WINSTON SALEM RYNLDS AP, NC",USW00093807,3.0,970
+Irving,TX,257076,seasonal,02-15,12-06,295,April,4.6,March; April; October,July,30.1,74.2,29.2,1.7,106.3,52.2,25.2,0.6,37.0,"DALLAS FT WORTH AP, TX",USW00003927,4.0,560
+Chesapeake,VA,255332,seasonal,04-14,10-25,195,May,11.8,May; September; October,January,32.8,160.2,109.2,1.9,68.3,88.6,37.8,,54.1,"WALLACETON-LAKE DRUMMOND, VA",USC00448837,9.6,20
+Garland,TX,249625,seasonal,02-18,12-06,292,April,4.9,April; May; October,July,28.3,80.4,34.8,2.3,93.4,57.1,27.5,,41.9,"RICHARDSON, TX",USC00417588,8.8,678
+Scottsdale,AZ,243006,year-round,,,365,November,2.7,February; March; November,July,31.2,29.0,3.0,0.0,161.5,17.1,4.6,,8.7,"SCOTTSDALE MUNI AP, AZ",USW00003192,5.1,1473
+Boise,ID,238429,seasonal,04-19,10-19,184,September,6.4,May; June; September,January,31.0,179.0,108.2,16.2,54.8,37.8,3.3,6.1,11.5,"BOISE AIR TERMINAL, ID",USW00024131,2.2,2814
+Richmond,VA,237257,seasonal,03-26,11-10,230,May,5.6,May; September; October,January,29.4,127.5,73.5,4.8,44.9,75.0,30.3,2.7,45.5,"RICHMOND INTL AP, VA",USW00013740,8.7,164
+Frisco,TX,236955,seasonal,02-18,12-06,292,April,4.9,April; May; October,July,28.3,80.4,34.8,2.3,93.4,57.1,27.5,,41.9,"RICHARDSON, TX",USC00417588,11.9,678
+Cape Coral,FL,236264,year-round,,,365,November,1.4,February; March; November,August,32.8,3.4,0.1,0.0,120.2,77.3,37.2,,57.4,"FT MYERS PAGE FLD AP, FL",USW00012835,9.3,15
+McKinney,TX,236001,seasonal,02-23,11-27,278,April,5.6,April; May; October,July,28.6,92.8,47.7,2.2,97.3,53.6,24.3,,38.3,"MCKINNEY MUNI AP, TX",USW00053914,4.5,580
+Huntsville,AL,233627,seasonal,03-03,11-19,262,May,7.3,April; May; October,January,27.2,104.2,55.6,2.8,61.8,78.6,37.1,0.7,54.3,"HUNTSVILLE INTL AP, AL",USW00003856,7.3,624
+Norfolk,VA,231013,seasonal,03-11,12-04,269,October,2.5,April; May; October,January,25.6,85.6,32.4,2.6,41.5,72.9,27.8,1.1,45.7,"NORFOLK NAS, VA",USW00013750,2.8,17
+Hialeah,FL,230968,year-round,,,365,February,1.8,January; February; December,August,30.4,0.9,0.0,0.0,90.9,96.8,43.9,0.0,72.9,"HIALEAH, FL",USC00083909,3.8,12
+Spokane,WA,230783,seasonal,04-30,10-09,163,June,3.1,June; August; September,December,31.8,204.7,132.0,33.6,20.9,52.9,5.3,15.0,16.5,"SPOKANE INTL AP, WA",USW00024157,5.4,2353
+Tacoma,WA,229816,seasonal,03-15,11-18,249,July,0.6,June; July; August,December,25.7,101.9,27.3,0.7,0.6,96.0,24.4,,40.8,"TACOMA #1, WA",USC00458278,2.3,25
+Santa Clarita,CA,228430,year-round,,,365,November,3.4,April; October; November,August,23.9,34.9,1.2,0.0,86.7,19.4,9.1,0.1,16.8,"NEWHALL 5NW, CA",USC00046161,5.6,1765
+Fremont,CA,226442,year-round,,,365,May,0.7,April; May; October,December,13.2,32.1,2.1,0.0,9.5,36.2,8.2,0.0,14.4,"NEWARK, CA",USC00046144,5.2,10
+San Bernardino,CA,222044,seasonal,01-01,12-10,344,April,5.0,March; April; May,August,26.4,46.9,3.2,0.0,104.2,23.8,7.9,0.0,12.9,"REDLANDS, CA",USC00047306,9.2,1410
+Fontana,CA,221223,year-round,,,365,March,3.6,March; April; November,August,23.8,28.5,1.7,0.0,93.3,19.9,6.7,,11.6,"ONTARIO INTL AP, CA",USW00003102,8.7,949
+Modesto,CA,219652,seasonal,02-01,11-30,303,April,3.2,March; April; October,July,25.6,60.5,12.4,0.0,90.2,30.3,7.8,,12.3,"MODESTO CITY CO AP, CA",USW00023258,3.0,73
+Salt Lake City,UT,218428,seasonal,04-08,10-25,201,May,6.4,May; June; September,January,31.4,174.3,111.7,20.6,62.3,45.4,6.9,16.1,15.5,"SALT LAKE CITY INTL AP, UT",USW00024127,2.0,4225
+Moreno Valley,CA,214263,seasonal,01-01,12-10,344,April,5.0,March; April; May,August,26.4,46.9,3.2,0.0,104.2,23.8,7.9,0.0,12.9,"REDLANDS, CA",USC00047306,7.9,1410
+Worcester,MA,213862,seasonal,04-25,10-22,181,June,3.3,June; August; September,January,33.2,182.2,129.7,45.4,2.9,84.0,32.4,16.3,48.3,"WORCESTER RGNL AP, MA",USW00094746,3.3,1000
+Sioux Falls,SD,213748,seasonal,04-28,10-11,167,June,5.7,June; August; September,December,31.4,202.3,162.1,65.6,15.0,53.1,17.1,12.5,27.8,"SIOUX FALLS, SD",USW00014944,3.3,1430
+Yonkers,NY,212603,seasonal,04-16,10-31,199,September,5.0,May; June; September,January,32.9,165.5,108.9,13.8,18.6,80.0,33.9,9.1,51.2,"DOBBS FERRY-ARDSLEY, NY",USC00302129,4.6,200
+Des Moines,IA,212086,seasonal,04-14,10-23,193,September,5.5,May; June; September,December,31.4,171.0,127.8,45.5,22.0,65.6,23.9,11.0,36.6,"DES MOINES INTL AP, IA",USW00014933,3.5,957
+Grand Prairie,TX,209434,seasonal,02-26,11-29,277,April,6.3,April; May; October,August,28.2,98.3,51.7,1.2,100.7,53.9,26.3,,41.1,"JOE POOL LAKE, TX",USC00414597,3.8,591
+Fayetteville,NC,209120,seasonal,03-18,11-15,243,October,6.2,May; September; October,January,27.5,116.0,63.0,1.3,53.2,78.2,32.9,0.4,47.9,"FAYETTEVILLE (PWC), NC",USC00313017,6.7,96
+Little Rock,AR,206427,seasonal,03-10,11-15,251,October,6.6,April; May; October,January,27.9,100.5,50.0,3.2,76.4,71.3,34.2,1.1,50.4,"LITTLE ROCK AP ADAMS FLD, AR",USW00013963,6.8,258
+Rochester,NY,206108,seasonal,04-23,10-26,187,June,4.0,June; August; September,December,31.2,184.8,128.7,45.4,8.3,81.1,20.1,29.2,35.1,"ROCHESTER GTR INTL AP, NY",USW00014768,4.8,533
+Amarillo,TX,205130,seasonal,04-06,10-29,207,September,9.5,May; September; October,January,30.8,160.4,108.0,9.2,72.4,37.2,13.2,5.0,19.7,"AMARILLO, TX",USW00023047,7.2,3587
+Tallahassee,FL,204902,year-round,,,365,April,6.1,March; April; October,July,29.6,62.4,26.9,0.0,102.6,76.7,37.1,,58.8,"TALLAHASSEE, FL",USW00093805,6.0,63
+Overland Park,KS,203677,seasonal,03-31,11-02,217,May,5.2,May; June; September,January,30.6,147.6,100.9,24.2,33.1,59.1,24.3,,37.7,"OLATHE JOHNSON CO EXEC AP, KS",USW00003967,3.8,1070
+Columbus,GA,202171,seasonal,02-07,12-20,317,October,3.4,April; May; October,July,27.0,70.5,27.8,0.1,80.4,71.6,31.8,0.3,48.8,"COLUMBUS METRO AP, GA",USW00093842,3.9,392
+Knoxville,TN,202021,seasonal,04-04,10-28,208,May,5.3,May; June; September,January,31.3,140.1,87.3,5.3,36.1,90.4,39.3,,55.8,"KNOXVILLE EXP STN, TN",USC00404946,5.0,830
+Augusta,GA,201999,seasonal,02-25,11-25,274,October,6.6,April; May; October,July,28.0,98.7,51.0,0.1,86.3,68.2,29.4,0.3,44.1,"AUGUSTA BUSH FLD AP, GA",USW00003820,6.4,132
+Grand Rapids,MI,201183,seasonal,04-23,10-23,184,August,4.5,June; August; September,January,31.9,187.1,133.2,50.5,10.0,81.1,23.5,23.5,39.4,"GRAND RAPIDS, MI",USW00094860,7.3,778
+Peoria,AZ,200881,seasonal,01-01,12-12,346,March,4.3,February; March; November,August,31.6,36.5,3.9,0.0,175.5,18.2,5.8,0.0,8.3,"YOUNGTOWN, AZ",USC00029634,13.2,1135
+Mobile,AL,200824,year-round,,,365,April,2.8,April; May; October,August,26.1,50.6,15.1,0.0,73.0,72.0,35.9,,60.5,"MOBILE DWTN AP, AL",USW00013838,3.7,26
+Vancouver,WA,199698,seasonal,03-18,11-19,247,June,2.5,May; June; September,December,27.4,112.4,31.7,1.6,14.6,93.3,20.4,1.4,36.9,"PORTLAND INTL AP, OR",USW00024229,3.2,19
+Oxnard,CA,199651,year-round,,,365,June,0.0,June; July; August,January,5.2,12.0,0.3,0.0,2.4,19.2,7.0,,12.9,"OXNARD VENTURA CO AP, CA",USW00093110,0.1,36
+Birmingham,AL,195893,seasonal,02-22,11-29,281,October,5.8,April; May; October,January,25.8,92.0,47.0,1.2,65.1,81.0,38.5,0.5,56.6,"BIRMINGHAM AP, AL",USW00013876,4.0,615
+Providence,RI,195310,seasonal,04-17,10-31,198,September,3.6,May; June; September,January,33.3,165.7,109.0,20.0,11.9,78.9,31.4,9.8,47.5,"PROVIDENCE T F GREEN AP, RI",USW00014765,7.0,60
+Montgomery,AL,195300,seasonal,02-13,12-03,294,April,5.6,April; May; October,July,28.9,81.1,37.0,0.2,92.6,71.8,34.1,,51.2,"MONTGOMERY AP, AL",USW00013895,8.9,202
+Chattanooga,TN,194144,seasonal,03-06,11-15,255,May,5.1,April; May; October,January,27.6,107.5,56.1,2.3,57.8,83.4,37.4,1.0,55.0,"CHATTANOOGA LOVELL AP, TN",USW00013882,3.6,671
+Brownsville,TX,192957,year-round,,,365,February,2.4,February; March; November,August,30.9,8.3,0.9,0.0,140.4,39.1,14.5,0.0,26.8,"BROWNSVILLE, TX",USW00012919,6.4,23
+Huntington Beach,CA,191451,year-round,,,365,June,1.3,April; May; June,September,7.1,7.3,0.0,0.0,30.1,22.2,9.1,0.0,12.5,"SANTA ANA FIRE STN, CA",USC00047888,8.5,135
+Tempe,AZ,190571,year-round,,,365,February,2.2,February; March; November,July,31.4,14.0,0.6,0.0,173.4,17.2,4.1,,7.2,"PHOENIX SKY HARBOR INTL AP, AZ",USW00023183,5.0,1107
+Akron,OH,189691,seasonal,04-16,10-28,196,September,4.8,June; August; September,January,30.3,170.4,117.8,37.4,14.2,71.0,18.1,,32.5,"AKRON FULTON INTL AP, OH",USW00014813,4.2,1044
+Clarksville,TN,188829,seasonal,03-24,11-05,227,May,6.9,May; September; October,January,29.7,129.0,78.5,7.6,56.8,84.4,36.3,0.4,53.5,"CLARKSVILLE WWTP, TN",USC00401790,1.4,402
+Fort Lauderdale,FL,188677,year-round,,,365,December,1.8,February; March; December,August,26.3,2.2,0.0,0.0,74.6,94.2,40.7,0.0,68.8,"FT LAUDERDALE, FL",USC00083163,4.3,16
+Glendale,CA,187160,year-round,,,365,May,2.6,April; May; June,December,14.7,38.1,1.3,0.0,54.9,23.9,10.6,0.0,16.5,"BURBANK VALLEY PUMP PLT, CA",USC00041194,5.9,655
+Ontario,CA,187013,year-round,,,365,March,3.6,March; April; November,August,23.8,28.5,1.7,0.0,93.3,19.9,6.7,,11.6,"ONTARIO INTL AP, CA",USW00003102,1.4,949
+Elk Grove,CA,185007,seasonal,01-29,11-28,304,October,4.2,April; May; October,December,22.3,71.5,15.4,0.0,75.7,37.3,12.3,,18.1,"SACRAMENTO EXECUTIVE AP, CA",USW00023232,8.7,15
+Cary,NC,183582,seasonal,03-20,11-12,238,May,4.8,May; September; October,January,28.0,119.5,66.9,3.3,41.0,77.4,31.9,1.8,48.3,"APEX, NC",USC00310212,2.8,450
+Newport News,VA,183230,seasonal,03-24,11-15,237,May,5.9,May; September; October,January,27.4,116.1,63.7,2.8,42.7,72.9,28.6,,45.1,"NEWPORT NEWS INTL AP, VA",USW00093741,4.2,42
+Salem,OR,181779,seasonal,04-07,11-09,217,June,2.9,June; August; September,December,28.9,140.1,49.4,1.3,18.3,91.5,25.4,,40.1,"SALEM MCNARY FLD, OR",USW00024232,1.7,205
+Aurora,IL,181505,seasonal,04-18,10-24,190,September,5.4,June; August; September,December,31.8,183.1,134.2,42.9,16.3,73.9,24.7,10.8,39.5,"AURORA, IL",USC00110338,1.5,660
+Santa Rosa,CA,179437,seasonal,02-15,11-26,285,May,2.8,May; June; July,December,22.3,79.7,14.8,0.0,25.7,52.1,23.2,0.0,31.5,"SANTA ROSA, CA",USC00047965,0.8,166
+Eugene,OR,178618,seasonal,04-17,10-27,194,June,4.2,June; July; September,December,29.9,153.1,51.9,2.2,17.9,89.8,25.6,,40.8,"EUGENE MAHLON SWEET AP, OR",USW00024221,7.0,353
+Rancho Cucamonga,CA,177856,year-round,,,365,March,3.6,March; April; November,August,23.8,28.5,1.7,0.0,93.3,19.9,6.7,,11.6,"ONTARIO INTL AP, CA",USW00003102,5.5,949
+Pembroke Pines,FL,176714,year-round,,,365,December,1.4,February; November; December,August,32.3,1.6,0.0,0.0,105.1,87.7,38.1,,62.0,"HOLLYWOOD NORTH PERRY AP, FL",USW00092809,6.3,9
+Shreveport,LA,175902,seasonal,02-11,12-08,301,April,5.3,April; May; October,July,28.9,75.1,29.4,0.5,98.6,66.4,32.9,0.3,51.4,"SHREVEPORT, LA",USW00013957,3.1,273
+Surprise,AZ,175304,seasonal,01-01,12-12,346,March,4.3,February; March; November,August,31.6,36.5,3.9,0.0,175.5,18.2,5.8,0.0,8.3,"YOUNGTOWN, AZ",USC00029634,10.2,1135
+Fort Collins,CO,171500,seasonal,05-04,10-05,155,June,7.1,June; August; September,December,31.0,206.1,150.0,15.4,29.4,37.0,8.7,14.4,15.9,"FT COLLINS, CO",USC00053005,2.2,5004
+Murfreesboro,TN,171178,seasonal,03-28,11-03,221,May,6.1,May; June; September,January,30.3,139.2,89.1,6.8,47.8,86.7,38.4,1.0,55.9,"MURFREESBORO 5 N, TN",USC00406371,5.3,535
+Oceanside,CA,170483,year-round,,,365,June,0.8,May; June; July,December,8.0,21.9,1.2,0.0,18.7,24.8,9.1,,13.4,"VISTA, CA",USC00049378,4.4,430
+Garden Grove,CA,170455,year-round,,,365,June,1.3,April; May; June,September,7.1,7.3,0.0,0.0,30.1,22.2,9.1,0.0,12.5,"SANTA ANA FIRE STN, CA",USC00047888,5.9,135
+Lancaster,CA,170084,seasonal,03-17,10-31,229,May,8.3,April; May; October,August,28.7,131.4,68.0,0.0,108.9,15.3,3.9,,6.8,"LANCASTER WM J FOX FLD, CA",USW00003159,3.9,2338
+Springfield,MO,169847,seasonal,03-29,11-04,221,May,6.3,May; June; September,January,30.7,144.8,95.4,14.7,39.6,70.5,30.3,3.6,44.7,"SPRINGFIELD, MO",USW00013995,6.6,1278
+Denton,TX,169431,seasonal,02-27,11-28,275,April,5.7,April; May; October,July,29.5,88.0,37.9,2.4,95.2,51.7,25.0,,38.4,"DENTON 2 SE, TX",USC00412404,2.5,630
+Roseville,CA,167302,year-round,,,365,April,3.2,March; April; October,July,24.0,46.2,4.1,0.0,89.9,38.0,14.0,0.0,19.2,"SACRAMENTO 5 ESE, CA",USW00023271,15.7,38
+Killeen,TX,161883,seasonal,02-16,12-06,294,April,5.0,March; April; October,July,29.4,82.1,31.1,1.4,104.8,48.9,20.0,0.0,34.8,"KILLEEN, TX",USC00414792,2.5,815
+Palmdale,CA,161845,seasonal,03-03,11-13,256,October,8.0,April; May; October,August,29.5,107.8,37.7,0.0,118.1,15.1,4.3,0.0,7.3,"PALMDALE, CA",USC00046624,0.7,2612
+Paterson,NJ,161793,seasonal,04-13,10-30,201,September,4.2,May; June; September,January,31.9,162.5,108.1,20.1,21.2,76.8,29.3,,44.9,"CALDWELL ESSEX CO AP, NJ",USW00054743,6.8,173
+Corona,CA,161734,year-round,,,365,May,5.4,March; April; May,August,25.1,70.8,11.4,0.0,98.9,16.9,4.9,,10.0,"CHINO AP, CA",USW00003179,8.8,650
+Alexandria,VA,160662,seasonal,03-22,11-20,244,October,4.9,May; September; October,January,29.8,118.3,60.0,7.5,40.1,72.2,28.8,3.7,41.8,"WASHINGTON REAGAN AP, VA",USW00013743,3.3,10
+Charleston,SC,159423,year-round,,,365,April,2.2,April; May; October,July,12.7,29.3,6.2,0.0,24.5,65.1,27.2,,44.3,"CHARLESTON CITY, SC",USW00013782,4.1,10
+Salinas,CA,159134,year-round,,,365,July,0.2,June; July; August,December,16.7,54.4,5.5,0.0,6.4,30.5,7.2,,12.6,"SALINAS MUNICIPAL AP, CA",USW00023233,2.3,74
+Kansas City,KS,157805,seasonal,03-28,11-05,223,May,5.8,May; September; October,January,30.4,140.4,93.3,21.8,47.2,59.6,25.4,4.1,38.1,"KANSAS CITY DOWNTOWN AP, MO",USW00013988,7.8,742
+Macon,GA,157556,seasonal,02-20,11-27,281,October,6.1,April; May; October,July,27.4,89.4,43.7,0.1,85.3,69.4,29.9,,46.9,"MACON MIDDLE GA RGNL AP, GA",USW00003813,8.9,343
+Hayward,CA,157113,year-round,,,365,May,0.7,May; July; October,December,13.3,31.9,1.1,0.0,8.7,35.0,8.3,,16.0,"HAYWARD AIR TERMINAL, CA",USW00093228,2.0,43
+Hollywood,FL,157019,year-round,,,365,February,2.1,February; March; December,August,24.2,1.8,0.0,0.0,59.0,94.4,39.4,,65.0,"HOLLYWOOD, FL",USC00084050,1.9,9
+Lakewood,CO,156927,seasonal,05-09,09-28,143,June,9.5,June; August; September,December,31.2,221.4,167.7,16.7,39.5,43.4,8.7,21.4,17.1,"WHEAT RIDGE 2, CO",USC00058995,5.2,5398
+Sunnyvale,CA,156577,year-round,,,365,May,1.0,April; May; July,December,14.6,37.9,2.4,0.0,9.2,32.2,7.2,,13.4,"MOFFETT FEDERAL AIRFIELD, CA",USW00023244,1.8,39
+Springfield,MA,154702,seasonal,04-29,10-14,169,August,6.3,June; August; September,January,32.9,193.3,143.6,31.8,17.7,78.4,30.4,,45.2,"WESTFIELD BARNES MUNI AP, MA",USW00014775,9.5,271
+Bellevue,WA,154193,seasonal,03-23,11-20,243,June,0.9,June; July; September,December,25.7,107.7,24.9,0.8,2.1,94.5,21.0,1.5,37.8,"SEATTLE SAND PT WSFO, WA",USW00094290,7.7,60
+Naperville,IL,153114,seasonal,04-18,10-24,190,September,5.4,June; August; September,December,31.8,183.1,134.2,42.9,16.3,73.9,24.7,10.8,39.5,"AURORA, IL",USC00110338,7.9,660
+Bridgeport,CT,152273,seasonal,04-11,11-10,214,September,3.1,May; June; September,January,32.2,152.0,91.9,18.4,9.2,77.5,29.3,9.1,44.1,"BRIDGEPORT SIKORSKY MEM AP, CT",USW00094702,4.0,5
+Joliet,IL,152241,seasonal,04-19,10-25,190,September,4.7,June; August; September,January,31.7,175.4,125.8,42.7,14.9,70.3,24.5,6.7,38.0,"JOLIET BRANDON RD DAM, IL",USC00114530,2.5,543
+Mesquite,TX,150693,seasonal,02-06,12-13,311,April,4.1,March; April; October,July,29.6,65.2,23.1,1.3,107.6,52.3,24.7,0.5,38.3,"DALLAS LOVE FLD, TX",USW00013960,17.0,440
+McAllen,TX,150640,year-round,,,365,February,4.1,January; February; November,August,30.9,11.4,1.4,0.0,170.1,29.0,12.2,0.0,18.7,"MCALLEN, TX",USC00415701,2.3,100
+Olathe,KS,150025,seasonal,03-31,11-02,217,May,5.2,May; June; September,January,30.6,147.6,100.9,24.2,33.1,59.1,24.3,,37.7,"OLATHE JOHNSON CO EXEC AP, KS",USW00003967,4.9,1070
+Savannah,GA,149440,seasonal,01-24,12-31,342,October,3.7,April; October; November,July,28.9,59.6,21.5,0.1,80.5,70.4,30.9,0.0,48.1,"SAVANNAH INTL AP, GA",USW00003822,8.2,46
+Gainesville,FL,148671,year-round,,,365,October,3.9,April; October; November,July,27.4,45.5,14.9,0.0,90.4,73.2,30.9,0.0,48.3,"GAINESVILLE RGNL AP, FL",USW00012816,4.4,123
+Pasadena,TX,148539,year-round,,,365,April,3.0,March; April; November,July,29.1,27.0,4.2,0.0,100.5,65.8,32.2,,55.6,"HOUSTON HOBBY AP, TX",USW00012918,8.0,44
+Palm Bay,FL,148092,year-round,,,365,November,1.7,March; April; November,July,26.2,12.8,2.2,0.0,76.1,79.2,34.7,0.0,55.3,"MELBOURNE WFO, FL",USC00085612,11.0,35
+Pomona,CA,147807,year-round,,,365,April,3.1,April; May; November,August,19.0,43.1,2.7,0.0,70.5,20.6,10.1,0.0,14.5,"POMONA/FAIRPLEX, CA",USC00047050,1.6,999
+Waco,TX,147788,seasonal,02-15,12-08,297,April,5.4,April; May; October,August,29.4,86.7,37.7,1.1,107.8,51.2,23.2,0.0,37.5,"WACO DAM, TX",USC00419417,3.3,495
+Thornton,CO,147766,seasonal,05-04,10-07,157,September,10.1,May; June; September,December,30.9,204.5,148.5,16.7,52.6,36.7,7.4,15.6,14.5,"NORTHGLENN, CO",USC00055984,4.1,5407
+Midland,TX,147615,seasonal,03-01,11-19,264,October,8.2,March; April; October,July,28.1,110.2,57.9,2.3,115.3,26.1,9.0,1.6,13.5,"MIDLAND ODESSA, TX",USW00023023,7.1,2868
+Rockford,IL,147384,seasonal,04-20,10-21,185,August,5.8,June; August; September,December,31.7,184.8,135.8,50.0,14.8,69.0,23.6,11.1,37.2,"ROCKFORD GTR ROCKFORD AP, IL",USW00094822,4.8,730
+Columbia,SC,147035,seasonal,03-07,11-25,264,October,5.0,April; May; October,July,27.1,100.4,46.8,0.4,72.6,75.3,31.9,0.0,46.3,"SANDHILL RSCH - ELGIN, SC",USC00387666,6.6,440
+Visalia,CA,146541,seasonal,02-04,11-28,298,April,2.9,March; April; October,July,26.7,64.9,9.0,0.0,94.7,25.7,6.1,0.0,10.3,"VISALIA, CA",USC00049367,1.5,303
+Escondido,CA,146030,year-round,,,365,April,2.9,April; May; June,August,15.2,30.9,1.9,0.0,53.9,26.1,9.1,0.0,14.5,"ESCONDIDO #2, CA",USC00042863,1.2,600
+Syracuse,NY,144896,seasonal,04-25,10-23,182,June,4.8,June; August; September,December,31.7,186.2,132.4,46.8,10.3,90.2,23.8,34.1,39.9,"SYRACUSE HANCOCK INTL AP, NY",USW00014771,5.2,413
+Meridian,ID,142988,seasonal,04-19,10-19,184,September,6.4,May; June; September,January,31.0,179.0,108.2,16.2,54.8,37.8,3.3,6.1,11.5,"BOISE AIR TERMINAL, ID",USW00024131,8.6,2814
+Miramar,FL,142570,year-round,,,365,December,1.4,January; February; December,August,31.0,0.9,0.0,0.0,100.3,83.9,36.4,,62.6,"MIAMI OPA LOCKA AP, FL",USW00012882,5.8,10
+Elizabeth,NJ,141675,seasonal,04-04,11-11,222,September,4.6,May; September; October,January,31.4,136.7,79.8,14.5,28.3,76.3,32.5,7.1,46.6,"NEWARK INTL AP, NJ",USW00014734,1.7,7
+Victorville,CA,141395,seasonal,03-14,11-07,239,May,10.9,April; May; October,August,29.4,128.1,53.5,0.0,118.8,13.0,3.1,0.0,5.6,"VICTORVILLE, CA",USC00049325,3.5,2880
+Round Rock,TX,141282,seasonal,02-15,12-06,295,April,5.6,March; April; October,August,29.6,76.8,28.0,1.1,111.9,53.8,23.2,0.0,37.1,"GEORGETOWN LAKE, TX",USC00413507,10.9,874
+Jackson,MS,141196,seasonal,02-12,12-11,303,April,4.2,April; May; October,August,26.2,74.4,31.5,0.9,83.0,73.9,34.1,,51.3,"JACKSON HAWKINS FLD, MS",USW00013927,1.5,342
+Stamford,CT,139535,seasonal,04-15,10-29,198,September,5.3,June; August; September,January,33.5,172.7,119.3,16.0,17.7,81.0,35.1,10.0,51.6,"STAMFORD 5 N, CT",USC00067970,3.1,190
+Lewisville,TX,139006,seasonal,02-15,12-06,295,April,4.6,March; April; October,July,30.1,74.2,29.2,1.7,106.3,52.2,25.2,0.6,37.0,"DALLAS FT WORTH AP, TX",USW00003927,10.8,560
+Coral Springs,FL,138783,year-round,,,365,February,1.7,February; November; December,August,29.5,1.6,0.0,0.0,93.1,78.1,33.0,,56.5,"FT LAUDERDALE EXECUTIVE AP, FL",USW00012885,7.5,14
+New Haven,CT,138774,seasonal,04-18,10-30,196,September,3.0,June; August; September,January,31.8,160.5,102.3,18.3,6.1,73.5,27.0,,41.8,"NEW HAVEN TWEED AP, CT",USW00014758,3.8,3
+Fullerton,CA,138675,year-round,,,365,April,2.6,April; May; June,August,11.3,7.4,0.0,0.0,47.2,22.5,9.3,0.0,13.5,"ANAHEIM, CA",USC00040192,5.1,235
+Torrance,CA,138391,year-round,,,365,July,0.3,May; June; July,January,5.4,10.8,0.5,0.0,5.8,21.6,9.0,0.0,13.6,"TORRANCE AP, CA",USW00003122,2.2,90
+Orange,CA,138365,year-round,,,365,June,1.3,April; May; June,September,7.1,7.3,0.0,0.0,30.1,22.2,9.1,0.0,12.5,"SANTA ANA FIRE STN, CA",USC00047888,3.0,135
+Cedar Rapids,IA,137935,seasonal,04-23,10-15,176,August,5.3,June; August; September,December,31.3,186.3,144.1,55.2,11.9,66.5,22.9,,35.9,"CEDAR RAPIDS MUNI AP, IA",USW00014990,5.9,868
+West Valley City,UT,137491,seasonal,04-08,10-25,201,May,6.4,May; June; September,January,31.4,174.3,111.7,20.6,62.3,45.4,6.9,16.1,15.5,"SALT LAKE CITY INTL AP, UT",USW00024127,6.6,4225
+Hampton,VA,137315,seasonal,03-18,11-22,250,May,3.3,May; September; October,January,28.5,112.9,52.2,3.3,29.9,70.7,29.7,1.2,47.8,"LANGLEY AFB, VA",USW00013702,3.8,10
+Warren,MI,137138,seasonal,04-20,10-29,193,September,3.8,June; August; September,January,31.0,169.7,112.4,41.0,13.4,67.1,19.0,,29.9,"DETROIT CITY AP, MI",USW00014822,5.8,626
+Dayton,OH,136688,seasonal,04-13,10-25,196,September,6.7,May; June; September,January,31.3,157.1,106.6,28.8,38.9,79.9,28.2,4.9,41.6,"DAYTON MCD, OH",USC00332067,1.5,720
+Fargo,ND,136275,seasonal,05-06,10-05,153,August,4.8,June; July; August,December,31.3,213.6,172.4,92.8,11.3,49.3,14.0,14.3,24.0,"FARGO HECTOR INTL AP, ND",USW00014914,4.3,900
+Pasadena,CA,135804,year-round,,,365,November,3.1,March; May; November,August,19.4,12.0,0.0,0.0,74.0,25.6,12.3,0.0,20.1,"PASADENA, CA",USC00046719,0.9,864
+Kent,WA,134871,seasonal,03-24,11-10,232,June,1.4,June; August; September,December,27.2,118.8,39.2,0.9,3.7,96.7,23.8,,40.1,"KENT, WA",USC00454169,2.3,30
+Carrollton,TX,134562,seasonal,02-15,12-06,295,April,4.6,March; April; October,July,30.1,74.2,29.2,1.7,106.3,52.2,25.2,0.6,37.0,"DALLAS FT WORTH AP, TX",USW00003927,9.4,560
+Sterling Heights,MI,133931,seasonal,04-27,10-23,180,September,4.5,June; August; September,January,31.8,185.5,129.4,44.7,11.0,74.0,22.2,9.6,35.0,"MT CLEMENS ANG BASE, MI",USW00014804,11.0,580
+Santa Clara,CA,133446,year-round,,,365,May,1.2,April; May; October,December,15.2,45.8,3.2,0.0,16.2,30.2,7.2,,13.5,"SAN JOSE, CA",USW00023293,2.5,51
+Abilene,TX,131588,seasonal,02-26,11-25,273,October,7.2,March; April; October,July,27.9,94.6,47.5,2.5,102.5,40.6,16.4,1.1,25.2,"ABILENE RGNL AP, TX",USW00013962,4.5,1790
+Norman,OK,130943,seasonal,03-17,11-11,240,May,7.0,April; May; October,January,29.5,125.1,76.4,7.4,69.2,53.7,24.3,1.6,37.6,"NORMAN 3SSE, OK",USC00346386,6.7,1128
+Columbia,MO,130851,seasonal,03-29,11-05,222,May,6.1,May; September; October,January,31.0,143.4,92.7,21.7,41.3,70.9,29.2,5.0,44.8,"COLUMBIA U OF M, MO",USC00231801,0.5,770
+Pearland,TX,129930,year-round,,,365,April,3.0,March; April; November,July,29.1,27.0,4.2,0.0,100.5,65.8,32.2,,55.6,"HOUSTON HOBBY AP, TX",USW00012918,6.2,44
+Clovis,CA,129347,seasonal,01-06,12-09,338,April,4.0,March; April; October,July,29.5,60.6,10.7,0.0,113.1,26.3,6.7,0.0,11.0,"FRESNO YOSEMITE INTL AP, CA",USW00093193,3.9,333
+North Charleston,SC,129245,seasonal,02-05,12-28,327,October,3.7,April; May; October,July,25.8,63.5,22.4,0.1,64.3,74.4,33.8,0.1,52.5,"CHARLESTON INTL AP, SC",USW00013880,2.0,40
+Athens,GA,128612,seasonal,03-02,11-21,265,October,5.5,April; May; October,January,26.1,98.3,46.3,0.6,62.2,73.8,32.9,,49.0,"ATHENS BEN EPPS AP, GA",USW00013873,2.4,785
+College Station,TX,127472,year-round,,,365,April,4.0,March; April; November,August,30.4,52.5,16.2,0.5,116.7,55.3,25.8,,41.8,"COLLEGE STN, TX",USW00003904,4.1,305
+West Palm Beach,FL,127189,year-round,,,365,November,2.1,February; November; December,August,27.2,2.6,0.0,0.0,74.1,86.1,37.2,,61.7,"WEST PALM BEACH INTL AP, FL",USW00012844,4.5,19
+Wilmington,NC,126809,seasonal,02-25,12-09,288,October,3.9,April; May; October,January,23.6,84.8,37.3,0.5,44.9,78.7,35.8,0.3,60.1,"WILMINGTON INTL AP, NC",USW00013748,4.1,33
+Allentown,PA,126044,seasonal,04-15,10-26,195,September,5.7,June; August; September,January,32.9,174.4,118.1,22.1,18.2,81.5,31.3,8.1,47.4,"ALLENTOWN INTL AP, PA",USW00014737,4.2,390
+Topeka,KS,125795,seasonal,04-04,10-28,208,May,6.7,May; June; September,January,31.1,159.6,113.8,21.7,49.6,59.7,23.4,5.0,36.5,"TOPEKA MUNI AP, KS",USW00013996,4.6,876
+Lakeland,FL,125520,year-round,,,365,November,2.6,February; March; November,August,32.1,16.1,2.6,0.0,118.7,82.8,36.1,0.0,56.8,"LAKELAND 2, FL",USC00084802,5.7,139
+Buckeye,AZ,125445,year-round,,,365,March,4.4,February; March; November,August,31.6,44.7,7.1,0.0,173.1,19.0,5.7,0.0,8.2,"LITCHFIELD PARK, AZ",USC00024977,16.7,1040
+Goodyear,AZ,125359,year-round,,,365,March,4.4,February; March; November,August,31.6,44.7,7.1,0.0,173.1,19.0,5.7,0.0,8.2,"LITCHFIELD PARK, AZ",USC00024977,16.9,1040
+Broken Arrow,OK,124991,seasonal,03-14,11-13,245,May,7.0,April; May; October,January,28.9,120.0,71.9,7.6,74.0,60.2,27.5,2.4,41.0,"TULSA INTL AP, OK",USW00013968,12.7,650
+Simi Valley,CA,124861,year-round,,,365,May,8.0,March; April; May,August,27.3,67.0,10.7,0.0,115.2,21.7,9.9,0.0,16.4,"WOODLAND HILLS PIERCE COLLEGE, CA",USC00049785,11.6,790
+Rochester,MN,124292,seasonal,04-29,10-10,165,August,3.3,June; July; August,December,31.4,198.1,155.9,78.0,5.0,64.9,21.5,15.6,34.7,"ROCHESTER INTL AP, MN",USW00014925,7.6,1304
+Vallejo,CA,123287,seasonal,02-14,11-17,277,July,2.1,June; July; August,December,23.9,119.9,33.9,0.0,16.0,37.1,12.1,,20.2,"NAPA CO AP, CA",USW00093227,7.2,14
+Concord,CA,123261,year-round,,,365,October,3.0,April; May; October,December,19.3,58.8,8.5,0.0,50.9,32.8,9.3,,16.0,"CONCORD BUCHANAN FLD, CA",USW00023254,3.2,18
+Arvada,CO,122901,seasonal,05-09,09-28,143,June,9.5,June; August; September,December,31.2,221.4,167.7,16.7,39.5,43.4,8.7,21.4,17.1,"WHEAT RIDGE 2, CO",USC00058995,4.4,5398
+Odessa,TX,122707,seasonal,03-02,11-18,262,October,6.0,March; April; October,July,26.6,95.8,43.6,2.2,106.4,25.5,8.2,0.1,12.3,"ODESSA, TX",USC00416502,0.8,2910
+Cambridge,MA,122588,seasonal,04-14,11-08,209,September,3.0,May; June; September,January,32.8,153.6,91.6,23.2,14.1,77.0,29.0,11.1,43.6,"BOSTON LOGAN INTL AP, MA",USW00014739,5.6,12
+New Braunfels,TX,122492,seasonal,02-15,12-16,305,April,6.7,March; April; October,August,29.8,76.4,31.9,0.5,117.0,45.9,21.3,0.0,33.6,"NEW BRAUNFELS, TX",USC00416276,4.0,720
+Fairfield,CA,122489,seasonal,01-11,12-14,338,May,4.1,April; May; October,December,21.7,62.4,8.0,0.0,59.6,41.8,17.3,0.0,24.5,"FAIRFIELD, CA",USC00042934,2.1,40
+Ann Arbor,MI,122233,seasonal,04-28,10-18,174,August,4.7,June; August; September,January,32.1,181.2,130.1,44.8,12.3,83.5,24.3,18.9,38.3,"ANN ARBOR U OF MICH, MI",USC00200230,3.8,813
+Thousand Oaks,CA,122230,year-round,,,365,June,0.3,June; July; August,December,11.9,34.2,1.1,0.0,8.8,18.6,7.1,,12.0,"CAMARILLO AP, CA",USW00023136,12.1,77
+Hartford,CT,121981,seasonal,04-16,10-29,197,September,4.6,June; August; September,January,32.6,174.6,120.8,24.2,17.0,76.1,29.1,,42.8,"HARTFORD BRAINARD FLD, CT",USW00014752,2.6,19
+Berkeley,CA,121911,year-round,,,365,July,0.3,June; July; August,December,7.3,11.2,0.1,0.0,4.7,41.8,15.5,0.0,22.6,"OAKLAND MUSEUM, CA",USC00046336,5.0,30
+Independence,MO,121675,seasonal,04-08,10-28,204,May,6.2,May; June; September,January,31.3,160.4,112.5,27.3,31.0,68.6,28.4,5.4,44.7,"INDEPENDENCE, MO",USC00234154,2.3,985
+Billings,MT,121239,seasonal,05-05,10-08,157,June,4.7,May; June; September,December,30.8,203.4,141.5,39.5,32.1,38.6,6.0,18.1,14.3,"BILLINGS LOGAN INTL AP, MT",USW00024033,1.4,3581
+High Point,NC,120571,seasonal,03-15,11-17,248,May,5.4,May; September; October,January,28.5,120.9,68.5,2.2,45.3,78.5,32.6,0.1,48.3,"HIGH PT, NC",USC00314063,2.0,900
+Nampa,ID,120384,seasonal,05-03,10-05,156,June,9.1,May; June; September,January,31.0,202.8,132.0,12.8,58.7,37.1,3.0,5.4,11.0,"NAMPA SUGAR FACTORY, ID",USC00106305,1.3,2470
+Lowell,MA,119971,seasonal,05-01,10-14,167,September,6.3,June; August; September,December,34.0,199.5,147.9,32.9,19.5,89.3,32.9,,48.5,"LOWELL, MA",USC00194313,2.2,110
+League City,TX,119905,year-round,,,365,April,3.0,March; April; October,August,26.0,39.4,9.3,0.0,75.8,68.6,34.2,0.1,60.2,"HOUSTON NWSO, TX",USC00414333,2.0,19
+Conroe,TX,119564,year-round,,,365,April,3.8,March; April; October,August,29.5,52.8,16.6,0.2,105.2,61.4,30.6,,51.0,"CONROE, TX",USC00411956,0.1,245
+Antioch,CA,118958,seasonal,01-15,12-18,338,April,1.7,April; May; October,July,19.6,52.4,6.8,0.0,64.3,30.4,8.5,0.0,12.6,"ANTIOCH PUMPING PLT #3, CA",USC00040232,2.4,60
+Menifee,CA,118592,seasonal,01-01,12-12,346,April,6.8,March; April; May,August,29.0,62.1,9.0,0.0,123.0,21.7,6.9,0.0,11.6,"ELSINORE, CA",USC00042805,9.3,1268
+Richardson,TX,118542,seasonal,02-18,12-06,292,April,4.9,April; May; October,July,28.3,80.4,34.8,2.3,93.4,57.1,27.5,,41.9,"RICHARDSON, TX",USC00417588,2.6,678
+Pompano Beach,FL,117211,year-round,,,365,December,1.5,January; February; December,August,23.1,1.4,0.0,0.0,59.3,77.5,31.6,,55.6,"POMPANO BEACH AIRPARK, FL",USW00092805,1.7,21
+Las Cruces,NM,116978,seasonal,03-20,11-05,231,October,6.7,April; May; October,January,30.1,132.9,69.1,0.3,108.6,22.3,5.0,0.3,9.1,"STATE UNIV, NM",USC00298535,3.5,3886
+Manchester,NH,116818,seasonal,04-29,10-13,168,August,5.2,June; July; August,December,33.8,207.9,161.0,38.5,10.1,80.5,28.8,12.2,42.5,"MASSABESIC LAKE, NH",USC00275211,2.6,253
+West Jordan,UT,116812,seasonal,04-19,10-24,189,September,4.5,May; June; September,January,32.0,171.4,111.6,20.8,47.9,54.6,16.0,18.9,24.3,"COTTONWOOD WEIR, UT",USC00421759,11.5,4986
+Westminster,CO,116182,seasonal,05-04,10-07,157,September,10.1,May; June; September,December,30.9,204.5,148.5,16.7,52.6,36.7,7.4,15.6,14.5,"NORTHGLENN, CO",USC00055984,2.9,5407
+Evansville,IN,116176,seasonal,03-29,11-04,221,May,5.6,May; September; October,January,30.9,141.9,90.3,15.7,40.9,76.4,32.2,3.2,47.9,"EVANSVILLE REGIONAL AP, IN",USW00093817,4.0,400
+Waterbury,CT,115771,seasonal,04-23,10-20,181,September,5.0,June; August; September,December,32.7,181.6,129.1,23.2,14.8,74.4,29.4,,44.9,"MERIDEN MARKHAM MUNI AP, CT",USW00054788,11.3,103
+Elgin,IL,115476,seasonal,04-24,10-18,178,September,5.8,June; August; September,January,31.9,188.0,139.4,49.5,15.0,74.2,25.6,10.5,39.8,"ELGIN, IL",USC00112736,2.6,763
+Greeley,CO,115073,seasonal,05-04,10-07,157,September,11.4,May; June; September,December,31.1,204.7,152.6,19.1,58.3,36.0,7.8,11.6,14.7,"GREELEY UNC, CO",USC00053553,3.9,4715
+Temecula,CA,114865,year-round,,,365,May,2.1,March; April; May,August,14.4,13.4,0.3,0.0,60.5,23.3,8.5,,15.3,"FALLBROOK 5 NE, CA",USW00053151,5.0,1140
+Richmond,CA,114861,year-round,,,365,July,0.2,May; July; August,December,10.3,18.9,0.3,0.0,5.2,42.2,17.7,0.0,24.4,"RICHMOND, CA",USC00047414,2.5,20
+Concord,NC,114598,seasonal,03-24,11-05,227,May,7.0,May; September; October,January,29.0,127.7,74.1,1.6,60.5,75.9,32.2,1.1,47.9,"CONCORD, NC",USC00311975,3.2,700
+Provo,UT,114527,seasonal,04-18,10-18,184,May,7.9,May; June; September,January,31.9,180.8,111.2,12.5,73.6,49.0,8.8,16.4,17.2,"PROVO BYU, UT",USC00427064,0.3,4570
+Rio Rancho,NM,114419,seasonal,04-11,10-24,197,May,8.5,May; September; October,December,31.2,170.3,116.0,1.7,95.0,22.5,3.4,,9.5,"RIO RANCHO #2, NM",USC00297481,4.3,5290
+Clearwater,FL,114364,year-round,,,365,November,0.8,March; November; December,August,29.7,4.3,0.4,0.0,94.0,72.0,33.4,,53.6,"ST PETERSBURG INTL AP, FL",USW00012873,7.0,11
+Tuscaloosa,AL,114316,seasonal,02-20,11-29,283,April,6.9,April; May; October,July,27.0,92.9,48.2,0.7,84.9,76.4,35.4,,53.5,"TUSCALOOSA MUNI AP, AL",USW00093806,5.3,150
+Murrieta,CA,114124,year-round,,,365,May,2.1,March; April; May,August,14.4,13.4,0.3,0.0,60.5,23.3,8.5,,15.3,"FALLBROOK 5 NE, CA",USW00053151,9.2,1140
+Lansing,MI,113884,seasonal,04-25,10-20,179,August,4.1,June; August; September,January,31.8,195.0,142.5,52.6,8.9,70.6,20.4,15.3,33.3,"LANSING CAPITAL CITY AP, MI",USW00014836,4.6,841
+Tyler,TX,113723,seasonal,02-03,12-16,317,April,5.1,April; May; October,July,28.5,70.9,28.4,0.8,96.3,63.7,30.7,,47.7,"TYLER, TX",USC00419207,0.9,550
+Miami Gardens,FL,113579,year-round,,,365,March,1.6,February; March; December,August,29.8,1.2,0.0,0.0,78.2,108.7,44.4,,68.3,"N MIAMI BEACH #2, FL",USC00086315,1.7,10
+Everett,WA,113567,seasonal,03-25,11-15,236,July,0.5,June; July; August,December,26.3,115.4,28.7,2.1,0.5,92.0,16.2,,33.4,"EVERETT SNOHOMISH AP, WA",USW00024222,5.8,606
+Allen,TX,113447,seasonal,02-23,11-27,278,April,5.6,April; May; October,July,28.6,92.8,47.7,2.2,97.3,53.6,24.3,,38.3,"MCKINNEY MUNI AP, TX",USW00053914,7.0,580
+Springfield,IL,112989,seasonal,04-07,10-30,207,May,6.2,May; August; September,January,31.5,161.6,110.9,29.5,28.2,68.2,25.0,6.2,38.0,"SPRINGFIELD CAPITAL AP, IL",USW00093822,4.3,594
+Beaumont,TX,112967,year-round,,,365,April,3.0,March; April; October,August,29.4,41.9,9.0,0.2,95.3,77.0,38.8,0.0,65.1,"BEAUMONT CITY, TX",USC00410611,2.9,20
+South Fulton,GA,112820,seasonal,02-20,12-05,289,October,3.8,April; May; October,January,24.7,82.7,35.8,1.2,47.2,76.5,33.7,0.8,50.4,"ATLANTA HARTSFIELD INTL AP, GA",USW00013874,8.2,1010
+Carlsbad,CA,112260,year-round,,,365,June,0.0,May; June; July,December,3.1,4.1,0.0,0.0,2.9,20.8,6.1,,11.4,"CARLSBAD PALOMAR AP, CA",USW00003177,0.3,328
+Sparks,NV,111902,seasonal,05-03,10-04,155,June,12.6,May; June; September,January,31.1,214.0,140.6,3.1,59.5,22.7,3.6,2.6,8.4,"SPARKS, NV",USC00267697,1.6,4357
+Gresham,OR,111513,seasonal,03-16,11-25,255,June,3.4,May; June; September,December,27.2,118.6,28.2,2.4,16.4,100.8,22.0,,40.7,"PORTLAND TROUTDALE AP, OR",USW00024242,3.7,29
+Santa Maria,CA,111390,seasonal,01-01,12-12,346,July,0.2,June; July; August,December,19.5,72.0,9.2,0.0,5.7,26.1,8.5,,13.3,"SANTA MARIA PUBLIC AP, CA",USW00023273,2.3,242
+Hillsboro,OR,111126,seasonal,04-23,10-19,180,June,3.6,June; August; September,December,30.1,166.2,64.2,1.9,17.2,87.9,17.9,,35.9,"PORTLAND-HILLSBORO AP, OR",USW00094261,1.1,204
+Peoria,IL,110920,seasonal,04-10,10-28,202,May,5.9,May; June; September,January,31.7,165.1,117.6,36.6,23.1,70.6,24.9,8.1,37.6,"PEORIA GTR PEORIA AP, IL",USW00014842,6.8,650
+Davie,FL,110851,year-round,,,365,December,1.8,February; March; December,August,26.3,2.2,0.0,0.0,74.6,94.2,40.7,0.0,68.8,"FT LAUDERDALE, FL",USC00083163,5.3,16
+Edinburg,TX,110700,year-round,,,365,February,4.1,January; February; November,August,30.9,11.4,1.4,0.0,170.1,29.0,12.2,0.0,18.7,"MCALLEN, TX",USC00415701,10.6,100
+Pueblo,CO,110404,seasonal,04-30,10-09,163,May,12.0,May; June; September,January,30.8,202.7,153.7,13.5,70.8,32.4,6.2,5.2,12.6,"PUEBLO RSVR, CO",USC00056765,5.9,4861
+Ventura,CA,109914,year-round,,,365,June,0.0,June; July; August,January,5.2,12.0,0.3,0.0,2.4,19.2,7.0,,12.9,"OXNARD VENTURA CO AP, CA",USW00093110,5.4,36
+Palm Coast,FL,109886,year-round,,,365,April,2.6,April; October; November,July,18.5,23.5,4.6,0.0,45.7,76.8,31.8,,51.4,"PALM COAST 6NE, FL",USC00086767,6.9,5
+Costa Mesa,CA,108881,year-round,,,365,June,0.5,May; June; July,September,3.6,4.5,0.0,0.0,12.7,19.0,5.9,,11.2,"SANTA ANA JOHN WAYNE AP, CA",USW00093184,2.8,54
+St. George,UT,108713,seasonal,03-21,11-01,226,April,6.3,April; May; October,July,30.8,124.9,62.5,0.0,128.0,21.8,4.3,0.4,9.3,"ST GEORGE, UT",USC00427516,3.3,2857
+Centennial,CO,108658,seasonal,05-09,10-05,150,September,6.2,June; August; September,December,30.9,210.7,154.7,20.7,31.8,37.3,7.4,,15.0,"DENVER CENTENNIAL AP, CO",USW00093067,1.6,5883
+Downey,CA,108468,year-round,,,365,May,1.3,April; May; June,August,6.3,2.3,0.0,0.0,25.5,21.4,9.6,,14.2,"LOS ANGELES DWTNC CAMPUS, CA",USW00093134,9.8,230
+Spokane Valley,WA,108405,seasonal,05-03,10-09,160,June,3.3,June; August; September,December,31.0,200.7,123.3,21.1,28.7,55.9,5.0,,17.4,"SPOKANE FELTS FLD, WA",USW00094176,4.4,1953
+Sugar Land,TX,107726,year-round,,,365,April,3.3,March; April; November,August,30.4,39.5,7.0,0.1,115.9,55.9,30.2,0.0,51.1,"SUGAR LAND, TX",USC00418728,2.4,84
+Lee's Summit,MO,107514,seasonal,03-30,11-05,221,May,5.6,May; September; October,December,30.2,144.0,96.3,24.4,37.8,60.0,25.4,,38.3,"LEES SUMMIT MUNI AP, MO",USW00053879,2.7,997
+Bend,OR,107342,seasonal,06-01,09-21,113,July,9.9,June; July; August,December,31.8,255.4,167.9,13.5,15.7,29.7,4.3,8.2,10.6,"BEND, OR",USC00350694,1.1,3660
+Jurupa Valley,CA,107311,year-round,,,365,April,4.7,March; April; May,August,25.2,39.5,3.5,0.0,100.5,17.0,4.9,,9.4,"RIVERSIDE MUNI AP, CA",USW00003171,3.9,805
+Georgetown,TX,106907,seasonal,02-15,12-06,295,April,5.6,March; April; October,August,29.6,76.8,28.0,1.1,111.9,53.8,23.2,0.0,37.1,"GEORGETOWN LAKE, TX",USC00413507,1.4,874
+Green Bay,WI,106675,seasonal,05-01,10-14,167,August,3.2,June; July; August,December,31.5,204.0,152.3,66.2,5.6,68.3,19.6,16.7,31.6,"GREEN BAY, WI",USW00014898,6.4,682
+Fayetteville,AR,106623,seasonal,03-31,10-31,215,May,6.6,May; June; September,January,29.7,141.5,93.6,7.2,40.5,68.2,31.3,1.6,47.0,"FAYETTEVILLE DRAKE FLD, AR",USW00093993,4.3,1251
+Rialto,CA,106554,year-round,,,365,April,3.9,April; May; November,August,26.8,39.2,1.7,0.0,102.9,20.7,6.8,0.0,9.9,"RIVERSIDE CITRUS EXP, CA",USC00047473,10.5,986
+Brockton,MA,106134,seasonal,04-22,10-25,187,September,5.5,June; August; September,January,33.3,183.5,128.8,20.2,15.5,83.1,33.3,6.8,50.2,"BROCKTON, MA",USC00190860,2.6,75
+Boulder,CO,105689,seasonal,05-08,10-07,153,June,7.7,June; August; September,December,30.4,198.5,138.2,12.9,33.1,48.7,11.8,22.0,21.2,"BOULDER, CO",USC00050848,2.4,5484
+Carmel,IN,105634,seasonal,04-14,10-23,193,September,5.4,May; June; September,January,32.1,169.5,122.3,33.3,18.1,79.1,30.9,,44.4,"CARMEL 3 E, IN",USC00121303,4.8,752
+Dearborn,MI,105611,seasonal,04-24,10-20,180,August,5.2,June; August; September,January,32.1,188.5,136.0,37.7,16.3,77.9,22.8,12.0,35.0,"DEARBORN, MI",USC00202015,1.4,605
+West Covina,CA,105301,year-round,,,365,April,3.1,April; May; November,August,19.0,43.1,2.7,0.0,70.5,20.6,10.1,0.0,14.5,"POMONA/FAIRPLEX, CA",USC00047050,8.5,999
+Yuma,AZ,105227,year-round,,,365,February,1.8,January; February; November,July,31.1,6.9,0.1,0.0,180.7,7.9,1.4,0.0,3.3,"YUMA MCAS, AZ",USW00003145,10.7,213
+Chico,CA,105081,seasonal,01-03,12-09,341,October,3.8,April; May; October,December,22.7,64.9,6.9,0.0,65.3,59.7,33.7,0.0,56.3,"PARADISE, CA",USC00046685,10.3,1750
+El Monte,CA,105075,year-round,,,365,May,3.9,April; May; November,August,17.2,28.0,1.1,0.0,64.4,21.7,10.8,0.0,15.7,"SAN GABRIEL FIRE DEPT, CA",USC00047785,4.1,363
+Sandy Springs,GA,105013,seasonal,03-06,11-17,257,May,5.0,April; May; October,January,26.9,99.0,48.7,1.5,53.2,77.1,33.1,,51.4,"ATLANTA PEACHTREE AP, GA",USW00053863,5.5,1002
+Renton,WA,104975,seasonal,03-20,11-15,241,September,1.0,June; July; September,December,24.8,107.7,30.4,0.8,3.8,87.3,17.9,,34.7,"RENTON MUNI AP, WA",USW00094248,1.3,29
+Fishers,IN,104812,seasonal,04-14,10-23,193,September,5.4,May; June; September,January,32.1,169.5,122.3,33.3,18.1,79.1,30.9,,44.4,"CARMEL 3 E, IN",USC00121303,4.8,752
+Suffolk,VA,104699,seasonal,03-21,11-17,242,May,3.9,May; September; October,January,28.3,112.8,56.2,2.8,27.2,79.7,33.8,1.7,51.8,"SUFFOLK LAKE KILBY, VA",USC00448192,2.9,22
+Lynn,MA,104236,seasonal,04-29,10-22,177,September,3.6,June; August; September,January,32.5,166.4,107.6,23.2,8.8,84.2,31.5,11.2,48.0,"MARBLEHEAD, MA",USC00194502,5.3,84
+Vacaville,CA,103850,seasonal,02-12,11-22,284,October,5.8,April; May; October,July,23.5,80.2,20.8,0.0,87.5,37.0,14.7,,24.8,"VACAVILLE NUT TREE AP, CA",USW00093241,1.4,109
+San Mateo,CA,103337,year-round,,,365,July,0.3,May; July; August,December,8.4,15.2,0.1,0.0,4.2,39.4,12.8,,19.6,"SAN FRANCISCO INTL AP, CA",USW00023234,5.1,8
+South Bend,IN,103201,seasonal,04-24,10-22,182,September,5.0,June; August; September,January,31.7,179.1,126.4,44.7,13.5,80.0,24.6,20.3,39.2,"SOUTH BEND MICHIANA RGNL AP, IN",USW00014848,3.2,773
+Quincy,MA,103173,seasonal,04-21,10-29,192,September,4.1,June; August; September,January,33.4,172.2,115.3,21.5,13.4,83.6,34.3,12.0,52.3,"HINGHAM, MA",USC00193624,5.5,35
+Burbank,CA,102988,year-round,,,365,May,2.6,April; May; June,December,14.7,38.1,1.3,0.0,54.9,23.9,10.6,0.0,16.5,"BURBANK VALLEY PUMP PLT, CA",USC00041194,1.3,655
+Hesperia,CA,102605,seasonal,03-14,11-07,239,May,10.9,April; May; October,August,29.4,128.1,53.5,0.0,118.8,13.0,3.1,0.0,5.6,"VICTORVILLE, CA",USC00049325,9.2,2880
+Wichita Falls,TX,101951,seasonal,03-10,11-15,251,April,7.4,April; May; October,July,29.1,109.5,58.5,3.7,104.9,43.6,18.5,1.0,27.9,"WICHITA FALLS MUNI AP, TX",USW00013966,5.3,1017
+Tracy,CA,101901,seasonal,01-10,12-16,341,April,2.2,March; April; October,July,22.2,52.4,9.5,0.0,82.1,31.4,7.0,0.0,12.4,"TRACY PUMPING PLT, CA",USC00049001,8.6,61
+New Bedford,MA,101834,seasonal,04-27,10-21,178,June,3.8,June; August; September,January,32.6,179.6,123.0,18.9,7.0,77.9,29.8,,45.9,"NEW BEDFORD MUNI AP, MA",USW00094726,1.5,80
+El Cajon,CA,101755,year-round,,,365,May,2.6,April; May; June,December,15.5,40.8,2.5,0.0,56.9,22.9,7.8,0.0,11.6,"EL CAJON, CA",USC00042706,1.9,495
+Albany,NY,101698,seasonal,04-24,10-19,179,August,4.1,June; August; September,January,32.4,187.1,135.6,41.0,9.6,80.7,27.5,14.6,40.7,"ALBANY AP, NY",USW00014735,5.4,312
+Inglewood,CA,101662,year-round,,,365,June,0.1,May; June; July,January,2.7,1.6,0.0,0.0,4.7,21.2,8.4,,12.2,"LOS ANGELES INTL AP, CA",USW00023174,2.8,97
+Boca Raton,FL,101582,year-round,,,365,December,1.5,January; February; December,August,23.1,1.4,0.0,0.0,59.3,77.5,31.6,,55.6,"POMPANO BEACH AIRPARK, FL",USW00092805,8.5,21
+Fort Myers,FL,101581,year-round,,,365,November,1.4,February; March; November,August,32.8,3.4,0.1,0.0,120.2,77.3,37.2,,57.4,"FT MYERS PAGE FLD AP, FL",USW00012835,2.9,15
+Daly City,CA,101261,year-round,,,365,July,0.1,June; July; August,December,4.7,3.8,0.0,0.0,3.3,44.7,15.3,,22.9,"SAN FRANCISCO DWTN, CA",USW00023272,5.2,150
+Avondale,AZ,100983,year-round,,,365,March,4.4,February; March; November,August,31.6,44.7,7.1,0.0,173.1,19.0,5.7,0.0,8.2,"LITCHFIELD PARK, AZ",USC00024977,13.0,1040
+San Angelo,TX,100640,seasonal,02-25,11-23,272,October,9.2,March; April; October,July,28.7,95.9,48.7,1.5,118.9,34.4,13.8,,20.9,"SAN ANGELO, TX",USW00023034,5.4,1890
+Edmond,OK,100479,seasonal,03-26,11-06,226,May,8.5,May; September; October,December,29.5,136.7,87.0,8.5,74.7,52.1,25.9,2.1,38.2,"GUTHRIE 5S, OK",USC00343821,9.9,1110
+Davenport,IA,100358,seasonal,04-18,10-23,189,September,4.5,May; August; September,January,31.8,163.2,117.9,41.7,18.0,67.1,25.9,,38.8,"ROCK ISLAND L&D 15, IL",USC00117391,3.4,568
+Deltona,FL,100267,year-round,,,365,November,2.1,March; November; December,July,31.2,13.9,2.6,0.0,108.7,81.7,34.7,0.0,54.0,"SANFORD, FL",USC00087982,7.4,12
+Longmont,CO,100109,seasonal,05-12,09-28,140,June,11.7,May; June; September,January,31.1,226.0,177.7,18.6,48.8,40.3,7.8,,15.2,"LONGMONT 2 ESE, CO",USC00055116,1.2,4950
+Federal Way,WA,99729,seasonal,03-15,11-18,249,July,0.6,June; July; August,December,25.7,101.9,27.3,0.7,0.6,96.0,24.4,,40.8,"TACOMA #1, WA",USC00458278,5.7,25
+Merced,CA,99724,seasonal,02-22,11-18,270,October,6.6,April; May; October,July,28.1,87.4,24.3,0.0,106.4,31.5,8.1,0.0,12.5,"MERCED, CA",USC00045532,2.9,154
+Kenosha,WI,99239,seasonal,04-24,10-28,188,September,3.5,June; August; September,January,31.9,180.2,121.9,45.1,6.6,71.0,24.4,12.1,37.6,"KENOSHA, WI",USC00474174,3.8,600
+Plantation,FL,99183,year-round,,,365,December,1.8,February; March; December,August,26.3,2.2,0.0,0.0,74.6,94.2,40.7,0.0,68.8,"FT LAUDERDALE, FL",USC00083163,4.1,16
+Roanoke,VA,99111,seasonal,03-25,11-06,227,May,5.1,May; June; September,January,30.4,135.5,76.7,6.1,30.5,74.2,28.9,3.8,42.8,"ROANOKE RGNL AP, VA",USW00013741,2.8,1175
+Sunrise,FL,98846,year-round,,,365,December,1.8,February; March; December,August,26.3,2.2,0.0,0.0,74.6,94.2,40.7,0.0,68.8,"FT LAUDERDALE, FL",USC00083163,6.1,16
+Temple,TX,98412,seasonal,02-19,12-06,291,April,5.9,April; October; November,July,30.1,80.8,32.9,0.5,117.6,52.8,23.5,0.0,37.0,"STILLHOUSE HOLLOW DAM, TX",USC00418646,9.5,706
+Vista,CA,98274,year-round,,,365,June,0.8,May; June; July,December,8.0,21.9,1.2,0.0,18.7,24.8,9.1,,13.4,"VISTA, CA",USC00049378,3.2,430
+Beaverton,OR,97842,seasonal,01-01,12-03,337,May,1.8,May; June; September,December,23.0,82.3,9.5,0.2,15.4,95.9,22.4,,39.2,"NATURE PARK-BEAVERTON, OR",USC00355945,1.8,185
+Yakima,WA,97458,seasonal,05-04,10-01,151,June,8.1,May; June; September,December,31.4,215.7,147.3,18.9,40.2,26.3,2.0,6.5,8.0,"YAKIMA AIR TERMINAL, WA",USW00024243,1.6,1064
+Kirkland,WA,97410,seasonal,03-23,11-20,243,June,0.9,June; July; September,December,25.7,107.7,24.9,0.8,2.1,94.5,21.0,1.5,37.8,"SEATTLE SAND PT WSFO, WA",USW00094290,2.5,60
+Norwalk,CA,97104,year-round,,,365,May,1.9,April; May; June,August,9.4,12.6,0.2,0.0,39.4,19.3,6.9,,11.9,"FULLERTON MUNI AP, CA",USW00003166,6.5,96
+Chino,CA,96957,year-round,,,365,May,5.4,March; April; May,August,25.1,70.8,11.4,0.0,98.9,16.9,4.9,,10.0,"CHINO AP, CA",USW00003179,1.8,650
+Portsmouth,VA,96777,seasonal,03-11,12-04,269,October,2.5,April; May; October,January,25.6,85.6,32.4,2.6,41.5,72.9,27.8,1.1,45.7,"NORFOLK NAS, VA",USW00013750,7.5,17
+Manteca,CA,96693,seasonal,01-30,11-28,303,April,4.6,April; May; October,July,23.8,74.8,19.1,0.0,88.1,32.2,8.8,,13.4,"STOCKTON METRO AP, CA",USW00023237,6.6,26
+North Port,FL,96551,year-round,,,365,November,2.7,February; March; November,August,34.4,17.1,3.1,0.0,141.4,82.6,38.3,0.0,61.1,"MYAKKA RVR SP, FL",USC00086065,14.5,19
+Greenville,NC,96443,seasonal,03-13,11-19,252,October,5.8,April; May; October,January,26.9,107.7,54.4,1.6,52.9,81.7,35.2,1.2,53.4,"GREENVILLE, NC",USC00313638,3.3,32
+Bellingham,WA,96395,seasonal,03-31,11-08,223,July,0.5,June; July; August,December,25.3,120.1,43.2,2.2,0.1,95.3,19.4,1.1,35.9,"BELLINGHAM 3 SSW, WA",USC00450587,3.1,15
+Lawrence,KS,96367,seasonal,04-05,10-31,210,May,5.7,May; September; October,December,30.7,150.8,103.4,23.6,42.0,61.5,26.1,4.0,39.4,"LAWRENCE, KS",USC00144559,0.8,1050
+O'Fallon,MO,96101,seasonal,04-06,11-01,210,May,5.9,May; June; September,January,31.5,155.2,105.2,21.7,35.8,69.9,29.6,4.8,44.4,"WELDON SPRING NWS, MO",USC00238805,5.9,610
+Reading,PA,95832,seasonal,04-11,10-30,203,September,5.3,May; June; September,January,31.9,161.8,107.3,19.8,23.8,79.6,30.1,,45.2,"READING SPAATZ FLD, PA",USW00014712,2.9,341
+Mount Pleasant,SC,95469,year-round,,,365,April,2.2,April; May; October,July,12.7,29.3,6.2,0.0,24.5,65.1,27.2,,44.3,"CHARLESTON CITY, SC",USW00013782,4.4,10
+Lehi,UT,95313,seasonal,05-01,10-11,164,September,6.0,June; August; September,January,32.2,200.0,132.6,18.4,35.6,55.4,11.8,24.4,21.1,"ALPINE, UT",USC00420061,6.2,5100
+Fall River,MA,95298,seasonal,04-24,10-27,187,September,3.7,June; August; September,January,33.1,170.6,115.3,21.1,9.7,84.6,35.8,8.0,53.4,"ROCHESTER, MA",USC00196938,10.0,65
+Orem,UT,95214,seasonal,04-18,10-18,184,May,7.9,May; June; September,January,31.9,180.8,111.2,12.5,73.6,49.0,8.8,16.4,17.2,"PROVO BYU, UT",USC00427064,4.4,4570
+San Marcos,CA,94908,year-round,,,365,April,2.9,April; May; June,August,15.2,30.9,1.9,0.0,53.9,26.1,9.1,0.0,14.5,"ESCONDIDO #2, CA",USC00042863,4.7,600
+Norwalk,CT,94508,seasonal,04-15,10-29,198,September,5.3,June; August; September,January,33.5,172.7,119.3,16.0,17.7,81.0,35.1,10.0,51.6,"STAMFORD 5 N, CT",USC00067970,7.0,190
+Indio,CA,94269,year-round,,,365,February,3.0,January; February; November,August,31.0,19.0,1.0,0.0,184.4,6.0,1.4,0.0,2.9,"INDIO FIRE STN, CA",USC00044259,2.0,-21
+Redding,CA,94092,seasonal,02-14,11-21,281,April,7.5,April; May; October,July,28.6,88.8,26.9,0.0,105.9,53.8,24.0,0.5,33.5,"REDDING MUNI AP, CA",USW00024257,5.1,497
+Hemet,CA,93649,seasonal,01-11,12-03,327,April,7.2,March; April; May,August,29.0,73.9,14.9,0.0,119.9,22.7,8.0,0.0,12.2,"SAN JACINTO, CA",USC00047813,4.5,1525
+Hoover,AL,93550,seasonal,02-24,11-22,272,April,7.2,April; May; October,July,27.2,93.1,51.2,1.1,86.8,78.7,37.6,,55.6,"HELENA, AL",USC00013781,7.2,480
+Asheville,NC,93523,seasonal,03-26,11-03,223,September,3.7,May; June; September,January,28.5,131.0,76.9,6.8,15.7,78.1,26.1,3.1,40.6,"ASHEVILLE, NC",USW00013872,1.7,2238
+Livonia,MI,92603,seasonal,05-02,10-15,167,August,4.2,June; August; September,January,32.0,195.1,146.1,53.5,11.1,78.2,21.3,13.4,33.0,"FARMINGTON, MI",USC00202691,4.8,720
+Nashua,NH,92435,seasonal,04-30,10-12,166,June,5.8,June; August; September,December,34.5,202.5,154.9,33.5,15.0,88.7,34.8,14.4,48.2,"NASHUA 2 NNW, NH",USC00275712,3.0,135
+Sandy,UT,92386,seasonal,04-19,10-24,189,September,4.5,May; June; September,January,32.0,171.4,111.6,20.8,47.9,54.6,16.0,18.9,24.3,"COTTONWOOD WEIR, UT",USC00421759,4.8,4986
+Frederick,MD,92059,seasonal,04-02,11-07,220,September,6.2,May; September; October,January,31.8,143.6,83.6,8.8,36.4,76.1,29.8,,43.5,"FREDERICK POLICE BRKS, MD",USC00183348,2.0,380
+Bryan,TX,91996,year-round,,,365,April,4.0,March; April; November,August,30.4,52.5,16.2,0.5,116.7,55.3,25.8,,41.8,"COLLEGE STN, TX",USW00003904,5.4,305
+Folsom,CA,91983,year-round,,,365,April,3.2,March; April; October,July,24.0,46.2,4.1,0.0,89.9,38.0,14.0,0.0,19.2,"SACRAMENTO 5 ESE, CA",USW00023271,16.7,38
+Erie,PA,91838,seasonal,04-21,11-04,198,August,3.2,June; August; September,December,31.4,167.8,111.5,41.6,4.8,99.0,25.5,28.2,43.0,"ERIE INTL AP, PA",USW00014860,6.1,730
+Trenton,NJ,91506,seasonal,04-14,10-29,199,September,5.1,May; June; September,January,32.4,168.8,108.8,14.9,23.9,75.8,31.2,,47.3,"TRENTON STATE COLLEGE, NJ",USC00288880,3.6,100
+Roswell,GA,91505,seasonal,03-06,11-17,257,May,5.0,April; May; October,January,26.9,99.0,48.7,1.5,53.2,77.1,33.1,,51.4,"ATLANTA PEACHTREE AP, GA",USW00053863,11.7,1002
+Champaign,IL,91195,seasonal,04-12,10-26,198,September,6.5,May; August; September,January,31.8,168.0,119.8,36.0,22.9,74.0,27.5,6.7,40.9,"CHAMPAIGN 3S, IL",USC00118740,2.8,721
+Leander,TX,91132,seasonal,02-15,12-06,295,April,5.6,March; April; October,August,29.6,76.8,28.0,1.1,111.9,53.8,23.2,0.0,37.1,"GEORGETOWN LAKE, TX",USC00413507,11.0,874
+Clifton,NJ,91127,seasonal,04-05,11-08,218,September,5.1,May; June; September,January,31.7,148.2,89.0,15.3,28.8,76.2,31.3,,46.3,"TETERBORO AP, NJ",USW00094741,5.3,9
+Fort Smith,AR,90855,seasonal,03-11,11-15,250,April,7.3,April; May; October,January,28.8,111.5,62.7,3.8,77.8,65.7,31.4,0.9,47.3,"FT SMITH RGNL AP, AR",USW00013964,1.2,449
+Carson,CA,90808,year-round,,,365,July,0.3,May; June; July,January,5.4,10.8,0.5,0.0,5.8,21.6,9.0,0.0,13.6,"TORRANCE AP, CA",USW00003122,5.9,90
+Newton,MA,90741,seasonal,04-21,10-27,190,September,3.4,June; August; September,January,33.8,174.6,121.0,34.8,9.1,87.2,35.0,15.3,53.9,"BLUE HILL COOP, MA",USC00190736,9.6,625
+Springdale,AR,90685,seasonal,03-23,11-08,231,May,5.9,May; June; September,January,29.7,131.1,82.9,10.4,38.0,61.7,30.2,,46.3,"FAYETTEVILLE EXP STN, AR",USC00032444,6.3,1270
+Lawton,OK,90503,seasonal,03-12,11-14,248,April,7.1,April; May; October,January,29.8,123.5,70.2,6.0,83.1,48.5,22.0,,34.2,"LAWTON, OK",USC00345063,2.1,1150
+Compton,CA,90500,year-round,,,365,June,0.2,May; June; July,October,3.6,1.9,0.0,0.0,9.3,18.6,7.1,,11.8,"HAWTHORNE MUNI AP, CA",USW00003167,6.4,63
+Mission Viejo,CA,90484,year-round,,,365,May,0.3,May; June; July,December,10.9,29.8,1.0,0.0,4.3,22.6,9.4,0.0,12.7,"LAGUNA BEACH, CA",USC00044647,8.5,44
+Franklin,TN,90226,seasonal,03-25,11-04,225,May,6.0,May; June; September,January,29.4,136.6,83.7,7.6,45.1,85.0,37.2,0.7,53.8,"FRANKLIN SEWAGE PLT, TN",USC00403280,2.1,655
+Santa Monica,CA,90082,year-round,,,365,July,0.0,July; August; September,February,3.0,0.3,0.0,0.0,0.6,21.2,9.9,0.0,12.2,"SANTA MONICA PIER, CA",USC00047953,0.2,14
+South Gate,CA,90071,year-round,,,365,May,1.3,April; May; June,August,6.3,2.3,0.0,0.0,25.5,21.4,9.6,,14.2,"LOS ANGELES DWTNC CAMPUS, CA",USW00093134,7.8,230
+Santa Fe,NM,89837,seasonal,05-14,10-04,144,September,5.5,June; August; September,December,31.4,220.6,168.5,8.0,23.7,35.5,6.9,6.0,12.8,"SANTA FE 2, NM",USC00298085,3.0,6756
+Queen Creek,AZ,89770,seasonal,01-01,12-11,345,March,6.5,March; April; November,August,31.4,50.7,11.0,0.0,176.4,20.0,5.8,,10.8,"E MESA, AZ",USC00022782,12.5,1518
+Ogden,UT,89510,seasonal,04-24,10-19,179,September,5.2,May; June; September,January,32.4,180.3,116.9,19.1,51.0,50.9,14.5,,21.6,"OGDEN PIONEER PH, UT",USC00426404,1.5,4350
+Deerfield Beach,FL,89339,year-round,,,365,December,1.5,January; February; December,August,23.1,1.4,0.0,0.0,59.3,77.5,31.6,,55.6,"POMPANO BEACH AIRPARK, FL",USW00092805,4.4,21
+Lawrence,MA,89320,seasonal,04-23,10-24,185,September,4.2,June; August; September,January,32.1,177.9,122.7,30.0,15.0,74.7,27.3,,40.9,"LAWRENCE MUNI AP, MA",USW00094723,2.2,149
+Bloomington,MN,89034,seasonal,04-22,10-18,180,September,4.8,June; August; September,December,31.3,188.1,147.2,72.4,12.6,61.8,19.7,14.6,31.6,"MINNEAPOLIS/ST PAUL AP, MN",USW00014922,5.6,872
+Danbury,CT,89033,seasonal,04-17,10-25,192,September,5.5,June; August; September,January,33.1,179.7,125.9,25.8,20.2,85.6,34.5,12.2,53.0,"DANBURY, CT",USC00061762,3.0,405
+Mission,TX,88992,year-round,,,365,February,4.3,February; November; December,August,31.0,10.3,0.8,0.0,177.0,32.3,12.3,,22.2,"MCALLEN MILLER INTL AP, TX",USW00012959,4.6,100
+Westminster,CA,88966,year-round,,,365,June,1.3,April; May; June,September,7.1,7.3,0.0,0.0,30.1,22.2,9.1,0.0,12.5,"SANTA ANA FIRE STN, CA",USC00047888,7.3,135
+Troy,MI,88733,seasonal,04-25,10-22,181,June,4.0,June; August; September,January,32.0,187.0,135.1,47.4,9.9,71.3,20.5,11.3,33.9,"PONTIAC WWTP, MI",USC00206658,6.8,890
+Daytona Beach,FL,88471,year-round,,,365,November,2.0,April; October; November,July,23.7,17.9,3.0,0.0,65.3,74.0,32.7,,51.2,"DAYTONA BEACH INTL AP, FL",USW00012834,3.0,31
+Kennewick,WA,88366,seasonal,04-04,10-25,205,September,4.0,May; June; September,January,29.0,151.7,75.7,14.5,47.6,26.6,1.5,,7.9,"KENNEWICK, WA",USC00454154,3.7,390
+Duluth,MN,88330,seasonal,05-13,10-12,153,August,3.8,June; July; August,March,31.8,217.6,160.7,84.3,3.2,64.9,19.4,18.2,31.4,"SUPERIOR, WI",USC00478349,4.4,607
+Waukegan,IL,87940,seasonal,04-28,10-24,180,September,4.4,June; August; September,December,31.8,186.5,132.1,49.4,8.9,67.4,23.4,,35.3,"CHICAGO WAUKEGAN RGNL AP, IL",USW00014880,3.3,727
+Warner Robins,GA,87761,seasonal,02-17,12-04,291,October,5.2,April; May; October,July,26.9,86.4,39.8,0.1,75.5,73.9,34.5,0.0,51.8,"WARNER ROBINS, GA",USC00099124,2.3,420
+South Jordan,UT,87614,seasonal,04-19,10-24,189,September,4.5,May; June; September,January,32.0,171.4,111.6,20.8,47.9,54.6,16.0,18.9,24.3,"COTTONWOOD WEIR, UT",USC00421759,11.8,4986
+Rancho Cordova,CA,87554,year-round,,,365,April,3.2,March; April; October,July,24.0,46.2,4.1,0.0,89.9,38.0,14.0,0.0,19.2,"SACRAMENTO 5 ESE, CA",USW00023271,9.9,38
+Melbourne,FL,87097,year-round,,,365,November,1.7,March; April; November,July,26.2,12.8,2.2,0.0,76.1,79.2,34.7,0.0,55.3,"MELBOURNE WFO, FL",USC00085612,0.6,35
+Gastonia,NC,87067,seasonal,03-16,11-14,244,May,4.8,April; May; October,January,28.4,113.4,60.8,1.2,49.1,69.8,29.5,0.4,44.0,"GASTONIA, NC",USC00313356,2.6,700
+Baytown,TX,86561,year-round,,,365,April,3.2,March; April; October,August,28.5,41.2,9.4,0.1,84.3,73.2,36.2,0.0,64.7,"BAYTOWN, TX",USC00410586,10.4,26
+Medford,OR,86494,seasonal,04-10,10-23,197,June,7.9,May; June; September,December,29.6,158.2,63.9,1.0,61.3,51.0,8.6,1.1,18.4,"MEDFORD ROGUE VLY AP, OR",USW00024225,3.3,1297
+Santa Barbara,CA,86422,year-round,,,365,June,0.3,June; July; August,January,6.1,11.1,0.3,0.0,5.2,25.0,12.2,0.0,19.0,"SANTA BARBARA, CA",USC00047902,1.9,16
+Sioux City,IA,86356,seasonal,04-25,10-11,170,August,7.5,June; August; September,December,31.4,194.3,154.0,51.4,24.7,54.9,18.3,11.2,29.3,"SIOUX CITY GATEWAY AP, IA",USW00014943,7.2,1095
+Citrus Heights,CA,86348,year-round,,,365,April,3.2,March; April; October,July,24.0,46.2,4.1,0.0,89.9,38.0,14.0,0.0,19.2,"SACRAMENTO 5 ESE, CA",USW00023271,11.9,38
+Lake Forest,CA,86333,year-round,,,365,November,3.3,April; May; November,August,15.5,15.8,0.7,0.0,61.7,21.2,7.6,,13.1,"IRVINE RCH, CA",USC00044303,5.2,540
+Auburn,WA,86301,seasonal,03-24,11-10,232,June,1.4,June; August; September,December,27.2,118.8,39.2,0.9,3.7,96.7,23.8,,40.1,"KENT, WA",USC00454169,7.9,30
+Homestead,FL,86242,year-round,,,365,November,1.8,February; November; December,August,30.8,3.9,0.2,0.0,102.3,87.8,37.2,0.0,59.9,"HOMESTEAD GEN AVIATION AP, FL",USC00084095,6.9,9
+San Ramon,CA,86209,seasonal,02-02,12-01,303,October,3.7,April; May; October,December,19.9,70.7,13.0,0.0,57.1,35.3,8.5,0.0,14.6,"LIVERMORE, CA",USC00044997,8.2,393
+New Rochelle,NY,85864,seasonal,04-16,10-31,199,September,5.0,May; June; September,January,32.9,165.5,108.9,13.8,18.6,80.0,33.9,9.1,51.2,"DOBBS FERRY-ARDSLEY, NY",USC00302129,6.5,200
+Whittier,CA,85815,year-round,,,365,May,1.9,April; May; June,August,9.4,12.6,0.2,0.0,39.4,19.3,6.9,,11.9,"FULLERTON MUNI AP, CA",USW00003166,7.0,96
+Kissimmee,FL,85591,year-round,,,365,November,2.2,March; April; November,August,30.3,18.0,3.2,0.0,108.5,80.9,35.6,0.0,52.6,"KISSIMMEE 2, FL",USC00084625,1.9,60
+Mountain View,CA,85438,year-round,,,365,May,1.0,April; May; July,December,14.6,37.9,2.4,0.0,9.2,32.2,7.2,,13.4,"MOFFETT FEDERAL AIRFIELD, CA",USW00023244,1.8,39
+San Leandro,CA,85353,year-round,,,365,July,0.3,May; June; July,December,15.8,41.3,2.5,0.0,5.5,36.9,11.6,,18.7,"OAKLAND METRO INTL AP, CA",USW00023230,3.4,6
+Layton,UT,85308,seasonal,04-28,10-17,173,September,5.3,May; June; September,January,32.8,192.1,132.1,21.5,41.0,62.0,17.4,9.0,26.2,"WEBER BASIN PUMP PLT 3, UT",USC00429346,3.3,4900
+Auburn,AL,85113,seasonal,02-20,11-30,284,October,4.3,April; May; October,January,25.5,88.1,43.8,0.3,49.4,80.1,36.5,0.4,56.5,"AUBURN NO.2, AL",USC00010425,1.6,545
+Cranston,RI,84647,seasonal,04-17,10-31,198,September,3.6,May; June; September,January,33.3,165.7,109.0,20.0,11.9,78.9,31.4,9.8,47.5,"PROVIDENCE T F GREEN AP, RI",USW00014765,4.3,60
+Mansfield,TX,84444,seasonal,02-14,12-08,298,April,4.9,March; April; October,July,29.4,80.1,35.5,1.2,105.6,49.0,22.9,,36.2,"ARLINGTON MUNI AP, TX",USW00053907,6.7,630
+Somerville,MA,84211,seasonal,04-14,11-08,209,September,3.0,May; June; September,January,32.8,153.6,91.6,23.2,14.1,77.0,29.0,11.1,43.6,"BOSTON LOGAN INTL AP, MA",USW00014739,5.1,12
+Warwick,RI,84187,seasonal,04-17,10-31,198,September,3.6,May; June; September,January,33.3,165.7,109.0,20.0,11.9,78.9,31.4,9.8,47.5,"PROVIDENCE T F GREEN AP, RI",USW00014765,1.4,60
+Castle Rock,CO,83815,seasonal,05-11,10-01,144,June,7.7,June; August; September,January,31.1,220.3,166.7,17.1,23.1,42.3,10.0,17.0,17.6,"CASTLE ROCK, CO",USC00051401,3.7,6185
+Brooklyn Park,MN,83543,seasonal,04-27,10-13,170,August,4.6,June; August; September,December,31.7,196.1,156.1,71.8,8.6,65.3,21.6,16.0,34.7,"NEW HOPE, MN",USC00215838,7.1,910
+Livermore,CA,83457,seasonal,02-02,12-01,303,October,3.7,April; May; October,December,19.9,70.7,13.0,0.0,57.1,35.3,8.5,0.0,14.6,"LIVERMORE, CA",USC00044997,3.0,393
+Bloomington,IN,83307,seasonal,04-10,10-29,203,September,6.1,May; June; September,January,31.9,157.7,108.5,26.7,20.8,81.4,34.1,5.4,49.4,"BLOOMINGTON INDIANA UNIV, IN",USC00120784,0.7,830
+Jonesboro,AR,83296,seasonal,03-23,11-06,229,May,6.6,April; May; October,January,30.3,124.2,74.6,7.4,60.2,74.6,36.1,1.5,52.0,"JONESBORO 2 NE, AR",USC00033734,2.3,310
+Farmington Hills,MI,83291,seasonal,05-02,10-15,167,August,4.2,June; August; September,January,32.0,195.1,146.1,53.5,11.1,78.2,21.3,13.4,33.0,"FARMINGTON, MI",USC00202691,1.5,720
+Perris,CA,83237,seasonal,01-01,12-12,346,April,6.8,March; April; May,August,29.0,62.1,9.0,0.0,123.0,21.7,6.9,0.0,11.6,"ELSINORE, CA",USC00042805,10.1,1268
+Longview,TX,83236,seasonal,02-17,12-04,291,April,6.2,April; May; October,July,29.8,87.8,38.4,1.0,111.5,60.3,30.3,0.5,50.5,"LONGVIEW #2, TX",USC00415344,2.5,504
+Pasco,WA,82848,seasonal,04-26,10-10,168,June,7.2,May; June; September,December,29.7,183.5,112.4,13.5,54.7,24.9,0.9,,7.6,"PASCO TRI CITIES AP, WA",USW00024163,0.2,407
+Hawthorne,CA,82741,year-round,,,365,June,0.1,May; June; July,January,2.7,1.6,0.0,0.0,4.7,21.2,8.4,,12.2,"LOS ANGELES INTL AP, CA",USW00023174,2.8,97
+Lake Charles,LA,82676,year-round,,,365,April,3.2,March; April; October,August,28.6,44.7,10.9,0.1,88.4,71.2,36.0,,59.7,"LAKE CHARLES, LA",USW00003937,5.1,13
+Redmond,WA,82506,seasonal,03-23,11-20,243,June,0.9,June; July; September,December,25.7,107.7,24.9,0.8,2.1,94.5,21.0,1.5,37.8,"SEATTLE SAND PT WSFO, WA",USW00094290,6.6,60
+Boynton Beach,FL,82396,year-round,,,365,November,2.1,February; November; December,August,27.2,2.6,0.0,0.0,74.1,86.1,37.2,,61.7,"WEST PALM BEACH INTL AP, FL",USW00012844,10.8,19
+Westland,MI,82333,seasonal,04-18,10-27,193,September,4.1,June; August; September,January,31.6,173.7,119.6,41.8,12.9,73.5,21.3,13.6,34.3,"DETROIT METRO AP, MI",USW00094847,6.6,631
+Redwood City,CA,82178,seasonal,01-06,12-16,345,May,1.4,April; May; October,December,20.2,60.1,6.2,0.0,18.2,36.3,11.3,0.0,19.0,"REDWOOD CITY, CA",USC00047339,3.0,31
+Newport Beach,CA,81977,year-round,,,365,May,0.0,May; June; July,February,1.8,1.2,0.0,0.0,0.6,18.9,5.4,0.0,9.4,"NEWPORT BEACH HARBOR, CA",USC00046175,1.9,10
+Cicero,IL,81858,seasonal,04-12,11-02,205,September,3.9,May; August; September,January,31.6,158.6,106.3,39.2,19.8,67.5,22.3,,34.4,"CHICAGO MIDWAY AP, IL",USW00014819,4.0,612
+Buena Park,CA,81741,year-round,,,365,May,1.9,April; May; June,August,9.4,12.6,0.2,0.0,39.4,19.3,6.9,,11.9,"FULLERTON MUNI AP, CA",USW00003166,1.9,96
+Doral,FL,81634,year-round,,,365,December,1.3,January; February; December,August,31.4,0.6,0.0,0.0,91.5,89.6,41.2,0.0,67.4,"MIAMI INTL AP, FL",USW00012839,3.1,29
+Miami Beach,FL,81594,year-round,,,365,December,1.5,February; March; December,August,15.2,0.6,0.0,0.0,29.6,81.0,34.9,0.0,57.2,"MIAMI BEACH, FL",USW00092811,1.0,1
+Woodbury,MN,81558,seasonal,04-23,10-15,176,September,4.7,June; August; September,December,31.2,187.7,145.5,70.1,11.5,54.0,18.9,,29.2,"ST PAUL DOWNTOWN AP, MN",USW00014927,6.7,700
+Loveland,CO,81387,seasonal,05-17,09-27,134,June,9.1,June; August; September,December,31.1,223.5,173.8,19.8,37.8,38.1,7.4,14.2,15.6,"LOVELAND 2N, CO",USC00055236,1.7,5080
+Lynchburg,VA,81347,seasonal,04-12,10-23,195,September,5.6,May; June; September,December,31.8,167.2,119.0,5.4,20.4,71.5,27.2,3.8,43.6,"LYNCHBURG #2, VA",USC00445117,2.4,736
+Pharr,TX,80830,year-round,,,365,February,4.3,February; November; December,August,31.0,10.3,0.8,0.0,177.0,32.3,12.3,,22.2,"MCALLEN MILLER INTL AP, TX",USW00012959,4.0,100
+Largo,FL,80690,year-round,,,365,November,0.8,March; November; December,August,29.7,4.3,0.4,0.0,94.0,72.0,33.4,,53.6,"ST PETERSBURG INTL AP, FL",USW00012873,5.3,11
+Rapid City,SD,80589,seasonal,05-04,10-10,160,June,5.4,June; August; September,December,30.6,198.2,144.2,44.0,23.5,45.6,10.7,15.7,20.0,"RAPID CITY WFO, SD",USC00396948,0.4,3379
+Apex,NC,80419,seasonal,03-20,11-12,238,May,4.8,May; September; October,January,28.0,119.5,66.9,3.3,41.0,77.4,31.9,1.8,48.3,"APEX, NC",USC00310212,2.7,450
+Johns Creek,GA,80401,seasonal,03-06,11-17,257,May,5.0,April; May; October,January,26.9,99.0,48.7,1.5,53.2,77.1,33.1,,51.4,"ATLANTA PEACHTREE AP, GA",USW00053863,12.3,1002
+Alhambra,CA,79820,year-round,,,365,November,3.1,March; May; November,August,19.4,12.0,0.0,0.0,74.0,25.6,12.3,0.0,20.1,"PASADENA, CA",USC00046719,4.5,864
+Bethlehem,PA,79644,seasonal,04-15,10-26,195,September,5.7,June; August; September,January,32.9,174.4,118.1,22.1,18.2,81.5,31.3,8.1,47.4,"ALLENTOWN INTL AP, PA",USW00014737,4.6,390
+Flower Mound,TX,79540,seasonal,02-24,12-01,281,April,5.9,April; May; October,July,29.6,94.4,44.3,1.7,104.4,54.7,26.0,0.1,38.9,"GRAPEVINE DAM, TX",USC00413691,6.9,585
+Upland,CA,79446,year-round,,,365,March,3.6,March; April; November,August,23.8,28.5,1.7,0.0,93.3,19.9,6.7,,11.6,"ONTARIO INTL AP, CA",USW00003102,5.4,949
+Flint,MI,79306,seasonal,04-29,10-17,172,August,3.9,June; August; September,January,31.6,194.1,141.0,50.8,10.8,70.0,19.1,16.0,32.0,"FLINT BISHOP INTL AP, MI",USW00014826,4.9,770
+Lakeville,MN,79270,seasonal,04-25,10-14,173,August,4.6,June; July; August,January,31.4,193.4,149.9,72.8,7.2,58.6,19.1,13.4,32.3,"FARMINGTON 3 NW, MN",USC00212737,4.1,980
+Broomfield,CO,79174,seasonal,05-04,10-07,157,September,10.1,May; June; September,December,30.9,204.5,148.5,16.7,52.6,36.7,7.4,15.6,14.5,"NORTHGLENN, CO",USC00055984,4.3,5407
+Cedar Park,TX,79032,seasonal,02-10,12-07,301,April,5.8,March; April; October,July,30.7,70.4,27.2,0.7,114.3,48.5,22.0,,37.1,"AUSTIN GREAT HILLS, TX",USC00410433,7.3,880
+Plymouth,MN,78942,seasonal,04-27,10-13,170,August,4.6,June; August; September,December,31.7,196.1,156.1,71.8,8.6,65.3,21.6,16.0,34.7,"NEW HOPE, MN",USC00215838,4.2,910
+Missoula,MT,78903,seasonal,05-13,09-27,138,June,7.9,June; August; September,January,31.3,234.1,163.1,33.9,22.2,53.0,6.3,17.5,17.4,"MISSOULA 2 NE, MT",USC00245735,3.2,3420
+Mableton,GA,78820,seasonal,03-16,11-13,243,September,2.9,May; June; September,January,28.6,112.6,63.4,1.1,10.2,81.7,36.4,0.4,56.2,"MABLETON 1 N, GA",USC00095404,2.8,980
+Bloomington,IL,78804,seasonal,04-21,10-21,184,September,7.1,May; August; September,January,31.9,178.3,133.4,37.8,26.2,76.0,26.9,7.9,39.4,"NORMAL 4NE, IL",USC00116200,5.2,790
+Milpitas,CA,78596,year-round,,,365,May,1.2,April; May; October,December,15.2,45.8,3.2,0.0,16.2,30.2,7.2,,13.5,"SAN JOSE, CA",USW00023293,5.4,51
+Wyoming,MI,78588,seasonal,04-23,10-23,184,August,4.5,June; August; September,January,31.9,187.1,133.2,50.5,10.0,81.1,23.5,23.5,39.4,"GRAND RAPIDS, MI",USW00094860,8.2,778
+Parma,OH,78581,seasonal,04-14,11-05,206,September,4.5,June; August; September,January,31.1,165.5,110.8,37.2,12.4,89.2,24.2,19.5,41.0,"CLEVELAND, OH",USW00014820,7.1,763
+St. George,LA,78536,seasonal,01-20,12-31,346,April,4.2,March; April; October,August,26.8,60.7,20.0,0.1,88.1,78.1,37.5,,60.5,"LSU BEN-HUR FARM, LA",USC00165620,8.4,21
+Bowling Green,KY,78505,seasonal,03-23,11-06,229,May,5.0,May; September; October,January,29.5,132.9,81.4,9.7,47.4,81.6,33.7,2.9,50.1,"BOWLING GREEN WARREN CO AP, KY",USW00093808,1.0,523
+Maricopa,AZ,78362,seasonal,02-17,11-22,279,March,12.3,March; April; November,August,31.3,90.8,31.9,0.0,183.5,17.5,3.6,0.0,7.1,"MARICOPA 4 N, AZ",USC00025270,5.3,1160
+Lakewood,CA,78010,year-round,,,365,June,1.0,April; May; June,September,5.9,8.8,0.1,0.0,23.3,20.2,7.7,,12.0,"LONG BEACH DAUGHERTY FLD, CA",USW00023129,2.8,31
+Bismarck,ND,77963,seasonal,05-11,09-30,143,June,5.8,June; July; August,March,31.2,225.4,184.3,76.9,20.5,41.6,10.2,14.0,19.0,"BISMARCK, ND",USW00024011,3.0,1658
+Racine,WI,77908,seasonal,04-27,10-24,181,September,3.2,June; August; September,January,32.2,179.1,119.3,51.3,5.6,70.7,23.8,13.7,37.0,"RACINE, WI",USC00476922,2.2,595
+Tustin,CA,77843,year-round,,,365,June,1.3,April; May; June,September,7.1,7.3,0.0,0.0,30.1,22.2,9.1,0.0,12.5,"SANTA ANA FIRE STN, CA",USC00047888,3.4,135
+Ankeny,IA,77833,seasonal,04-21,10-17,180,June,8.2,June; August; September,December,31.3,191.4,149.7,50.7,22.7,64.0,23.7,9.0,37.1,"ANKENY, IA",USC00130241,2.5,975
+San Marcos,TX,77830,seasonal,02-01,12-19,322,April,5.0,March; April; October,July,30.1,61.4,19.8,0.3,116.7,48.4,22.1,0.0,36.6,"SAN MARCOS, TX",USC00417983,1.0,665
+Marysville,WA,77686,seasonal,03-25,11-15,236,July,0.5,June; July; August,December,26.3,115.4,28.7,2.1,0.5,92.0,16.2,,33.4,"EVERETT SNOHOMISH AP, WA",USW00024222,13.3,606
+Pittsburg,CA,77542,seasonal,01-15,12-18,338,April,1.7,April; May; October,July,19.6,52.4,6.8,0.0,64.3,30.4,8.5,0.0,12.6,"ANTIOCH PUMPING PLT #3, CA",USC00040232,8.4,60
+Rochester Hills,MI,77539,seasonal,04-25,10-22,181,June,4.0,June; August; September,January,32.0,187.0,135.1,47.4,9.9,71.3,20.5,11.3,33.9,"PONTIAC WWTP, MI",USC00206658,5.2,890
+Chino Hills,CA,77519,year-round,,,365,May,5.4,March; April; May,August,25.1,70.8,11.4,0.0,98.9,16.9,4.9,,10.0,"CHINO AP, CA",USW00003179,5.6,650
+Missouri City,TX,77327,year-round,,,365,April,4.6,March; April; November,August,31.3,39.0,8.4,0.0,122.2,64.5,31.5,0.1,50.2,"THOMPSONS 3 WSW, TX",USC00418996,8.0,70
+Flagstaff,AZ,77260,seasonal,06-09,09-22,106,August,3.0,July; August; September,January,32.3,258.9,202.3,11.5,3.4,45.6,11.8,18.7,20.5,"FLAGSTAFF PULLIAM AP, AZ",USW00003103,3.8,7003
+Schaumburg,IL,77249,seasonal,04-28,10-14,170,September,7.9,June; August; September,January,31.7,199.9,152.6,41.4,28.4,70.6,22.3,11.9,38.0,"STREAMWOOD, IL",USC00118324,4.9,819
+Pawtucket,RI,77065,seasonal,04-17,10-31,198,September,3.6,May; June; September,January,33.3,165.7,109.0,20.0,11.9,78.9,31.4,9.8,47.5,"PROVIDENCE T F GREEN AP, RI",USW00014765,11.0,60
+Rogers,AR,76956,seasonal,04-03,11-04,216,May,6.8,May; June; September,January,30.5,151.0,100.7,10.1,45.8,69.6,32.2,2.7,47.3,"BENTONVILLE 4 S, AR",USC00030586,3.5,1220
+Alameda,CA,76876,year-round,,,365,July,0.3,June; July; August,December,7.3,11.2,0.1,0.0,4.7,41.8,15.5,0.0,22.6,"OAKLAND MUSEUM, CA",USC00046336,3.9,30
+Rocklin,CA,76821,seasonal,02-15,11-27,286,October,4.1,April; May; October,December,26.8,89.7,19.6,0.0,62.9,47.9,24.6,,36.1,"AUBURN, CA",USC00040383,11.3,1292
+Caldwell,ID,76629,seasonal,05-03,10-05,156,June,9.1,May; June; September,January,31.0,202.8,132.0,12.8,58.7,37.1,3.0,5.4,11.0,"NAMPA SUGAR FACTORY, ID",USC00106305,5.1,2470
+Blaine,MN,76603,seasonal,04-23,10-19,180,August,5.6,June; August; September,January,31.2,197.6,156.9,64.3,11.5,60.5,20.5,,33.1,"VADNAIS LAKE, MN",USC00218477,10.0,890
+Napa,CA,76562,seasonal,01-15,12-09,329,May,3.9,May; July; October,December,22.0,76.0,12.3,0.0,32.5,45.8,19.5,0.0,26.7,"NAPA STATE HOSPITAL, CA",USC00046074,2.4,35
+Gulfport,MS,76506,year-round,,,365,April,3.7,April; May; October,August,25.1,52.2,15.9,0.0,69.2,73.8,36.3,,62.8,"GULFPORT - BILOXI AP, MS",USW00093874,0.9,42
+Evanston,IL,76380,seasonal,04-23,10-24,185,September,5.2,June; August; September,January,31.9,182.1,127.6,41.2,17.0,74.4,24.9,11.6,39.5,"CHICAGO BOTANIC GARDEN, IL",USC00111497,8.0,630
+New Britain,CT,76286,seasonal,04-16,10-29,197,September,4.6,June; August; September,January,32.6,174.6,120.8,24.2,17.0,76.1,29.1,,42.8,"HARTFORD BRAINARD FLD, CT",USW00014752,8.1,19
+Iowa City,IA,76229,seasonal,04-16,10-21,189,September,6.4,May; August; September,January,31.4,179.1,135.4,45.6,19.1,63.0,22.6,,35.7,"IOWA CITY MUNI AP, IA",USW00014937,1.7,650
+Arlington Heights,IL,76216,seasonal,04-18,10-28,194,September,4.0,June; August; September,January,31.4,175.8,121.8,42.5,17.1,63.4,20.3,,32.3,"CHICAGO PALWAUKEE AP, IL",USW00004838,4.3,636
+Noblesville,IN,76111,seasonal,04-14,10-23,193,September,5.4,May; June; September,January,32.1,169.5,122.3,33.3,18.1,79.1,30.9,,44.4,"CARMEL 3 E, IN",USC00121303,5.9,752
+Southfield,MI,76111,seasonal,05-02,10-15,167,August,4.2,June; August; September,January,32.0,195.1,146.1,53.5,11.1,78.2,21.3,13.4,33.0,"FARMINGTON, MI",USC00202691,5.3,720
+Rock Hill,SC,75911,seasonal,03-10,11-18,254,May,5.3,April; May; October,January,26.0,101.8,51.3,0.7,56.3,69.9,28.5,,42.6,"WINTHROP UNIV, SC",USC00389350,0.8,650
+Hammond,IN,75712,seasonal,04-20,10-22,186,September,5.2,June; August; September,January,32.1,176.9,125.5,45.7,15.8,76.5,28.1,12.6,42.1,"PARK FOREST, IL",USC00116616,12.9,710
+Lauderhill,FL,75668,year-round,,,365,December,1.8,February; March; December,August,26.3,2.2,0.0,0.0,74.6,94.2,40.7,0.0,68.8,"FT LAUDERDALE, FL",USC00083163,4.4,16
+Scranton,PA,75514,seasonal,04-18,10-26,192,June,4.2,June; August; September,January,31.9,177.4,121.8,34.9,11.7,79.5,23.3,13.5,38.7,"WILKES-BARRE INTL AP, PA",USW00014777,5.8,930
+Appleton,WI,75452,seasonal,05-01,10-14,167,August,3.5,June; July; August,December,31.6,202.7,156.8,68.5,6.5,70.0,19.8,15.6,33.2,"APPLETON, WI",USC00470265,2.5,792
+Greenville,SC,75310,seasonal,03-22,11-11,235,May,3.3,May; September; October,December,29.4,127.0,72.7,1.4,24.1,74.0,32.4,,50.7,"GREENVILLE, SC",USC00383735,1.0,960
+Apple Valley,CA,75247,seasonal,03-14,11-07,239,May,10.9,April; May; October,August,29.4,128.1,53.5,0.0,118.8,13.0,3.1,0.0,5.6,"VICTORVILLE, CA",USC00049325,4.7,2880
+Lake Elsinore,CA,75067,seasonal,01-01,12-12,346,April,6.8,March; April; May,August,29.0,62.1,9.0,0.0,123.0,21.7,6.9,0.0,11.6,"ELSINORE, CA",USC00042805,0.6,1268
+St. Cloud,FL,74960,year-round,,,365,November,2.2,March; April; November,August,30.3,18.0,3.2,0.0,108.5,80.9,35.6,0.0,52.6,"KISSIMMEE 2, FL",USC00084625,9.2,60
+Johnson City,TN,74943,seasonal,04-10,10-25,199,September,5.7,May; June; September,January,29.4,147.2,94.3,8.7,17.4,93.5,33.9,2.3,48.0,"ELIZABETHTON, TN",USC00402806,7.4,1487
+Bolingbrook,IL,74803,seasonal,04-17,10-25,192,September,4.8,June; August; September,January,32.1,171.5,123.2,42.6,16.0,76.4,27.6,10.4,41.1,"ROMEOVILLE WFO, IL",USC00117457,5.9,660
+Bayonne,NJ,74744,seasonal,04-04,11-11,222,September,4.6,May; September; October,January,31.4,136.7,79.8,14.5,28.3,76.3,32.5,7.1,46.6,"NEWARK INTL AP, NJ",USW00014734,3.4,7
+Bellflower,CA,74719,year-round,,,365,June,1.0,April; May; June,September,5.9,8.8,0.1,0.0,23.3,20.2,7.7,,12.0,"LONG BEACH DAUGHERTY FLD, CA",USW00023129,5.4,31
+Pleasanton,CA,74556,seasonal,02-02,12-01,303,October,3.7,April; May; October,December,19.9,70.7,13.0,0.0,57.1,35.3,8.5,0.0,14.6,"LIVERMORE, CA",USC00044997,4.1,393
+West Des Moines,IA,74224,seasonal,04-14,10-23,193,September,5.5,May; June; September,December,31.4,171.0,127.8,45.5,22.0,65.6,23.9,11.0,36.6,"DES MOINES INTL AP, IA",USW00014933,6.7,957
+Tamarac,FL,74134,year-round,,,365,December,1.8,February; March; December,August,26.3,2.2,0.0,0.0,74.6,94.2,40.7,0.0,68.8,"FT LAUDERDALE, FL",USC00083163,7.8,16
+Redlands,CA,74128,seasonal,01-01,12-10,344,April,5.0,March; April; May,August,26.4,46.9,3.2,0.0,104.2,23.8,7.9,0.0,12.9,"REDLANDS, CA",USC00047306,1.8,1410
+Tulare,CA,73907,seasonal,02-04,11-28,298,April,2.9,March; April; October,July,26.7,64.9,9.0,0.0,94.7,25.7,6.1,0.0,10.3,"VISALIA, CA",USC00049367,9.1,303
+Maple Grove,MN,73893,seasonal,04-27,10-13,170,August,4.6,June; August; September,December,31.7,196.1,156.1,71.8,8.6,65.3,21.6,16.0,34.7,"NEW HOPE, MN",USC00215838,8.2,910
+Wilmington,DE,73512,seasonal,04-09,11-05,211,May,4.2,May; June; September,January,31.7,143.9,87.0,16.9,17.3,80.8,33.9,4.4,50.3,"WILMINGTON PORTER RSCH, DE",USC00079605,2.7,270
+Framingham,MA,73021,seasonal,05-01,10-14,167,August,4.2,June; July; August,December,33.5,190.7,143.1,31.2,7.1,81.7,32.1,13.6,47.3,"NATICK, MA",USC00195175,5.0,180
+Turlock,CA,72864,year-round,,,365,April,1.8,March; April; October,July,23.7,51.2,7.0,0.0,80.1,30.7,7.9,0.0,12.4,"TURLOCK #2, CA",USC00049073,0.8,103
+Jacksonville,NC,72732,seasonal,03-02,12-05,279,October,4.6,April; May; October,January,24.6,90.9,42.8,0.9,43.6,81.3,35.0,0.4,56.5,"NEW RIVER MCAF, NC",USW00093727,2.1,26
+Kalamazoo,MI,72683,seasonal,04-22,10-22,184,September,4.7,June; August; September,January,31.6,181.0,128.5,47.3,12.6,69.2,21.4,,33.2,"KALAMAZOO BATTLE CK INTL AP, MI",USW00094815,3.4,868
+St. Cloud,MN,72647,seasonal,05-05,10-04,153,August,4.6,June; July; August,December,31.3,213.6,172.4,83.6,8.8,56.9,17.5,14.8,28.5,"ST CLOUD RGNL AP, MN",USW00014926,5.9,1018
+St. Charles,MO,72561,seasonal,04-05,11-01,211,May,5.7,May; June; September,January,31.6,156.0,104.6,22.0,34.1,76.2,30.6,3.2,45.7,"ST CHARLES ELM PT, MO",USC00237397,1.3,472
+Harlingen,TX,72467,year-round,,,365,November,2.8,February; March; November,August,31.0,12.6,1.2,0.0,151.0,39.1,14.8,0.0,28.2,"HARLINGEN, TX",USC00413943,1.7,38
+Eau Claire,WI,72465,seasonal,05-03,10-07,158,August,4.9,June; July; August,December,31.5,206.2,162.9,73.4,10.2,68.3,20.5,16.1,33.0,"EAU CLAIRE RGNL AP, WI",USW00014991,3.3,885
+Commerce City,CO,72345,seasonal,05-08,10-03,149,June,10.3,May; June; September,December,31.0,214.6,163.4,21.9,48.7,34.3,7.0,12.2,14.1,"BRIGHTON 3 SE, CO",USC00050950,4.7,5016
+Conway,AR,72328,seasonal,03-19,11-08,235,May,6.1,April; May; October,January,29.3,114.9,66.1,3.9,70.1,71.0,35.7,0.9,51.2,"CONWAY, AR",USC00031596,2.4,312
+Mount Vernon,NY,72304,seasonal,04-04,11-20,231,May,3.6,May; September; October,January,30.9,124.1,66.7,15.3,22.5,80.8,35.6,,49.8,"BRONX, NY",USC00300961,5.4,39
+East Orange,NJ,72159,seasonal,04-04,11-11,222,September,4.6,May; September; October,January,31.4,136.7,79.8,14.5,28.3,76.3,32.5,7.1,46.6,"NEWARK INTL AP, NJ",USW00014734,6.1,7
+Dothan,AL,72060,seasonal,01-27,12-31,339,April,4.5,March; April; October,July,27.2,61.3,20.9,0.1,89.4,72.0,32.8,,53.8,"DOTHAN RGNL AP, AL",USW00013839,6.6,370
+Grand Junction,CO,71827,seasonal,04-24,10-14,174,September,6.3,May; September; October,December,31.0,188.0,137.1,18.0,67.8,29.3,2.4,6.0,9.1,"GRAND JUNCTION WALKER FLD, CO",USW00023066,3.4,4858
+Idaho Falls,ID,71785,seasonal,05-08,10-01,147,June,7.6,June; August; September,December,31.0,226.8,165.6,45.3,28.1,41.2,4.4,,13.5,"IDAHO FALLS - KIFI, ID",USC00104455,2.0,4742
+Ocala,FL,71753,year-round,,,365,November,4.2,April; October; November,July,29.7,32.3,8.0,0.0,110.4,79.1,33.8,,51.6,"OCALA, FL",USC00086414,4.5,75
+Dublin,CA,71602,seasonal,02-02,12-01,303,October,3.7,April; May; October,December,19.9,70.7,13.0,0.0,57.1,35.3,8.5,0.0,14.6,"LIVERMORE, CA",USC00044997,4.8,393
+Camden,NJ,71430,seasonal,03-29,11-20,237,October,4.6,May; September; October,January,30.7,120.3,62.3,12.3,39.8,82.1,35.3,4.4,50.7,"PHILA FRANKLIN INST, PA",USC00366886,3.8,60
+Passaic,NJ,71337,seasonal,04-05,11-08,218,September,5.1,May; June; September,January,31.7,148.2,89.0,15.3,28.8,76.2,31.3,,46.3,"TETERBORO AP, NJ",USW00094741,3.6,9
+Lafayette,IN,71238,seasonal,04-15,10-25,194,September,5.4,May; August; September,January,31.4,165.7,116.0,33.7,20.4,72.0,24.7,,37.0,"LAFAYETTE PURDUE UNIV AP, IN",USW00014835,4.0,599
+Gaithersburg,MD,71113,seasonal,03-30,11-09,225,September,3.7,May; June; September,January,30.7,144.7,85.7,13.5,22.8,71.6,27.8,,41.3,"ROCKVILLE 1 NE, MD",USC00187705,4.1,440
+St. Joseph,MO,71001,seasonal,04-11,10-23,196,May,7.5,May; June; September,January,31.1,169.0,126.0,27.7,39.3,56.0,21.3,,34.8,"ST JOSEPH ROSECRANS AP, MO",USW00013993,5.5,818
+Waukesha,WI,70872,seasonal,04-29,10-15,170,August,5.5,June; August; September,January,31.8,193.7,143.3,57.9,10.6,71.0,22.7,13.3,36.0,"WAUKESHA WWTP, WI",USC00478937,0.3,789
+North Richland Hills,TX,70843,seasonal,02-19,12-02,287,April,4.8,April; May; October,July,29.1,76.9,31.7,2.2,97.5,52.2,25.1,0.5,38.0,"FT WORTH WSFO, TX",USC00413285,4.9,644
+Eastvale,CA,70594,year-round,,,365,May,5.4,March; April; May,August,25.1,70.8,11.4,0.0,98.9,16.9,4.9,,10.0,"CHINO AP, CA",USW00003179,3.2,650
+Walnut Creek,CA,70012,year-round,,,365,April,2.2,April; May; October,December,18.6,45.9,4.3,0.0,46.7,39.2,12.4,0.0,17.7,"CONCORD WWTP, CA",USC00041967,5.8,40
+Kyle,TX,69917,seasonal,02-01,12-19,322,April,5.0,March; April; October,July,30.1,61.4,19.8,0.3,116.7,48.4,22.1,0.0,36.6,"SAN MARCOS, TX",USC00417983,8.6,665
+Portland,ME,69911,seasonal,04-29,10-18,173,August,3.2,June; July; August,December,33.4,196.2,143.9,40.6,5.1,80.0,30.9,16.4,48.1,"PORTLAND INTL JETPORT, ME",USW00014764,5.9,45
+Shawnee,KS,69848,seasonal,04-10,10-24,198,September,6.6,May; June; September,December,31.7,171.5,127.5,24.9,34.1,64.9,26.6,6.1,40.5,"BONNER SPRINGS, KS",USC00140957,5.8,850
+Delray Beach,FL,69809,year-round,,,365,December,2.0,February; November; December,August,23.1,2.7,0.0,0.0,66.0,86.7,39.1,0.0,63.6,"LOXAHATCHEE NWR, FL",USC00085184,8.3,21
+Casa Grande,AZ,69753,seasonal,02-02,12-02,304,March,9.1,February; March; November,August,31.9,68.0,16.7,0.0,183.8,18.0,5.2,0.0,7.9,"CASA GRANDE, AZ",USC00021306,3.1,1400
+Weston,FL,69588,year-round,,,365,December,1.8,February; March; December,August,26.3,2.2,0.0,0.0,74.6,94.2,40.7,0.0,68.8,"FT LAUDERDALE, FL",USC00083163,12.5,16
+Yuba City,CA,69485,seasonal,02-06,11-20,288,October,5.0,April; May; October,July,27.7,84.5,22.9,0.0,98.9,38.4,12.5,,20.1,"MARYSVILLE YUBA CO AP, CA",USW00093205,4.4,62
+Schenectady,NY,69471,seasonal,04-24,10-19,179,August,4.1,June; August; September,January,32.4,187.1,135.6,41.0,9.6,80.7,27.5,14.6,40.7,"ALBANY AP, NY",USW00014735,7.3,312
+Greenwood,IN,69349,seasonal,04-13,10-25,196,September,4.7,June; August; September,January,32.0,167.6,119.9,35.3,13.5,78.8,31.1,,44.6,"INDIANAPOLIS SE SIDE, IN",USC00124272,8.0,845
+Jackson,TN,69339,seasonal,03-20,11-05,231,May,5.6,April; May; October,January,29.5,122.4,71.3,6.1,55.5,81.7,38.4,1.2,56.9,"JACKSON EXP STN, TN",USC00404561,2.6,400
+Lodi,CA,69100,seasonal,01-23,12-01,313,October,4.3,April; May; October,December,23.7,81.7,19.7,0.0,77.5,41.1,12.8,0.0,18.4,"LODI, CA",USC00045032,1.1,40
+Madera,CA,69017,seasonal,02-16,11-19,277,April,5.2,April; May; October,July,28.4,87.1,26.3,0.0,100.5,25.9,7.1,0.0,11.3,"MADERA, CA",USC00045233,2.8,270
+Canton,OH,69001,seasonal,04-16,10-27,195,September,4.6,June; August; September,January,31.1,172.2,120.3,39.6,10.7,88.8,25.5,16.4,41.6,"AKRON CANTON RGNL AP, OH",USW00014895,8.3,1208
+Baldwin Park,CA,68880,year-round,,,365,May,3.9,April; May; November,August,17.2,28.0,1.1,0.0,64.4,21.7,10.8,0.0,15.7,"SAN GABRIEL FIRE DEPT, CA",USC00047785,7.4,363
+Camarillo,CA,68652,year-round,,,365,June,0.3,June; July; August,December,11.9,34.2,1.1,0.0,8.8,18.6,7.1,,12.0,"CAMARILLO AP, CA",USW00023136,2.9,77
+Huntersville,NC,68535,seasonal,03-11,11-13,248,May,4.8,May; September; October,January,27.1,110.6,58.4,1.1,49.3,72.8,30.0,1.0,43.6,"CHARLOTTE DOUGLAS AP, NC",USW00013881,13.5,728
+Haverhill,MA,68361,seasonal,05-01,10-14,167,June,5.5,June; August; September,December,33.5,197.4,143.5,29.2,13.4,83.8,32.4,15.2,49.6,"HAVERHILL, MA",USC00193505,2.1,20
+Pflugerville,TX,68316,year-round,,,365,April,4.7,March; April; November,August,30.6,47.1,11.9,0.5,122.9,49.7,22.1,0.0,36.2,"AUSTIN-CAMP MABRY, TX",USW00013958,12.9,670
+Ames,IA,68220,seasonal,04-23,10-13,174,August,5.9,June; August; September,December,31.2,188.4,146.9,53.3,16.7,61.5,22.8,,35.9,"AMES MUNI AP, IA",USW00094989,2.4,930
+Madison,AL,67968,seasonal,03-03,11-19,262,May,7.3,April; May; October,January,27.2,104.2,55.6,2.8,61.8,78.6,37.1,0.7,54.3,"HUNTSVILLE INTL AP, AL",USW00003856,4.8,624
+Rowlett,TX,67890,seasonal,02-23,11-29,280,April,5.5,April; May; October,July,28.0,93.5,44.5,1.7,94.9,56.8,26.1,0.1,39.8,"LAVON DAM, TX",USC00415094,9.0,510
+Decatur,IL,67884,seasonal,04-07,10-31,208,September,6.1,May; August; September,January,31.6,158.1,109.7,28.7,26.1,69.7,26.3,5.6,40.4,"DECATUR WTP, IL",USC00112193,2.1,639
+Palo Alto,CA,67609,seasonal,02-01,11-29,302,May,1.5,May; July; October,December,22.9,79.9,14.0,0.0,12.0,36.8,10.0,0.0,15.1,"PALO ALTO, CA",USC00046646,3.3,25
+Rockville,MD,67563,seasonal,03-30,11-09,225,September,3.7,May; June; September,January,30.7,144.7,85.7,13.5,22.8,71.6,27.8,,41.3,"ROCKVILLE 1 NE, MD",USC00187705,1.2,440
+Sanford,FL,67483,year-round,,,365,November,2.1,March; November; December,July,31.2,13.9,2.6,0.0,108.7,81.7,34.7,0.0,54.0,"SANFORD, FL",USC00087982,1.8,12
+Oshkosh,WI,67460,seasonal,04-26,10-18,176,August,4.1,June; August; September,January,31.6,191.2,143.3,64.8,7.6,69.2,20.2,14.4,33.3,"OSHKOSH, WI",USC00476330,0.3,750
+Novi,MI,67319,seasonal,05-02,10-15,167,August,4.2,June; August; September,January,32.0,195.1,146.1,53.5,11.1,78.2,21.3,13.4,33.0,"FARMINGTON, MI",USC00202691,6.4,720
+Gary,IN,67289,seasonal,04-17,10-30,197,September,4.1,June; August; September,January,32.2,173.0,116.8,44.5,10.5,75.5,23.9,13.1,39.2,"INDIANA DUNES NL, IN",USC00124244,13.7,680
+Redondo Beach,CA,67281,year-round,,,365,June,0.1,May; June; July,January,2.7,1.6,0.0,0.0,4.7,21.2,8.4,,12.2,"LOS ANGELES INTL AP, CA",USW00023174,6.1,97
+Eagan,MN,67109,seasonal,04-22,10-18,180,September,4.8,June; August; September,December,31.3,188.1,147.2,72.4,12.6,61.8,19.7,14.6,31.6,"MINNEAPOLIS/ST PAUL AP, MN",USW00014922,5.7,872
+Janesville,WI,66929,seasonal,04-26,10-14,172,August,6.3,June; July; August,January,31.8,196.0,148.1,54.8,13.1,70.3,23.9,12.7,37.4,"AFTON - JANESVILLE WWTP, WI",USC00470045,4.2,762
+Alpharetta,GA,66921,seasonal,03-06,11-17,257,May,5.0,April; May; October,January,26.9,99.0,48.7,1.5,53.2,77.1,33.1,,51.4,"ATLANTA PEACHTREE AP, GA",USW00053863,13.6,1002
+Waterloo,IA,66919,seasonal,04-22,10-16,178,August,5.9,June; August; September,December,31.5,193.2,150.4,57.7,15.2,64.5,23.0,12.1,36.3,"WATERLOO MUNI AP, IA",USW00094910,5.0,868
+Albany,GA,66907,seasonal,02-12,12-17,309,October,4.7,April; May; October,July,28.6,80.2,36.2,0.1,88.1,74.3,34.4,0.0,52.6,"ALBANY 3 SE, GA",USC00090140,3.4,180
+Union City,NJ,66656,seasonal,03-31,11-22,237,May,3.8,May; September; October,January,30.8,126.3,67.2,16.0,17.4,78.8,33.3,7.0,49.5,"NEW YORK CNTRL PK TWR, NY",USW00094728,3.4,130
+Brentwood,CA,66607,seasonal,01-15,12-18,338,April,1.7,April; May; October,July,19.6,52.4,6.8,0.0,64.3,30.4,8.5,0.0,12.6,"ANTIOCH PUMPING PLT #3, CA",USC00040232,3.8,60
+Eagle Mountain,UT,66557,seasonal,05-31,09-16,109,June,17.0,June; August; September,December,31.5,255.4,196.9,17.9,42.5,36.0,4.4,12.0,12.5,"FAIRFIELD, UT",USC00422696,5.5,4880
+Skokie,IL,66544,seasonal,04-23,10-24,185,September,5.2,June; August; September,January,31.9,182.1,127.6,41.2,17.0,74.4,24.9,11.6,39.5,"CHICAGO BOTANIC GARDEN, IL",USC00111497,7.5,630
+Shoreline,WA,66542,seasonal,03-23,11-20,243,June,0.9,June; July; September,December,25.7,107.7,24.9,0.8,2.1,94.5,21.0,1.5,37.8,"SEATTLE SAND PT WSFO, WA",USW00094290,6.4,60
+Cheyenne,WY,66507,seasonal,05-15,09-30,139,August,5.2,June; August; September,December,30.9,226.1,170.4,32.7,14.9,40.2,7.7,19.5,15.4,"CHEYENNE, WY",USW00024018,1.7,6128
+Victoria,TX,66500,year-round,,,365,April,3.6,March; April; November,August,31.0,39.9,9.2,0.0,120.1,53.9,25.1,,40.4,"VICTORIA RGNL AP, TX",USW00012912,4.1,115
+Port Orange,FL,66395,year-round,,,365,November,2.0,April; October; November,July,23.7,17.9,3.0,0.0,65.3,74.0,32.7,,51.2,"DAYTONA BEACH INTL AP, FL",USW00012834,5.2,31
+Malden,MA,66370,seasonal,04-14,11-08,209,September,3.0,May; June; September,January,32.8,153.6,91.6,23.2,14.1,77.0,29.0,11.1,43.6,"BOSTON LOGAN INTL AP, MA",USW00014739,5.3,12
+Westfield,IN,66258,seasonal,04-14,10-23,193,September,5.4,May; June; September,January,32.1,169.5,122.3,33.3,18.1,79.1,30.9,,44.4,"CARMEL 3 E, IN",USC00121303,7.1,752
+Sammamish,WA,66110,seasonal,03-23,11-20,243,June,0.9,June; July; September,December,25.7,107.7,24.9,0.8,2.1,94.5,21.0,1.5,37.8,"SEATTLE SAND PT WSFO, WA",USW00094290,12.0,60
+Davis,CA,66110,seasonal,02-04,11-27,297,April,5.8,April; May; October,December,23.0,80.2,17.7,0.0,87.7,36.8,12.8,0.0,19.2,"DAVIS 2 WSW EXP FARM, CA",USC00042294,2.5,60
+Parker,CO,65985,seasonal,05-09,10-05,150,September,6.2,June; August; September,December,30.9,210.7,154.7,20.7,31.8,37.3,7.4,,15.0,"DENVER CENTENNIAL AP, CO",USW00093067,5.9,5883
+Palatine,IL,65842,seasonal,04-18,10-28,194,September,4.0,June; August; September,January,31.4,175.8,121.8,42.5,17.1,63.4,20.3,,32.3,"CHICAGO PALWAUKEE AP, IL",USW00004838,7.2,636
+Yorba Linda,CA,65632,year-round,,,365,April,2.6,April; May; June,August,11.3,7.4,0.0,0.0,47.2,22.5,9.3,0.0,13.5,"ANAHEIM, CA",USC00040192,4.4,235
+Apopka,FL,65552,year-round,,,365,November,2.1,March; November; December,July,31.2,13.9,2.6,0.0,108.7,81.7,34.7,0.0,54.0,"SANFORD, FL",USC00087982,17.3,12
+Marana,AZ,65523,seasonal,01-29,12-05,311,March,6.8,March; April; November,August,31.0,56.8,10.9,0.0,160.5,26.5,6.9,0.0,11.1,"TUCSON 17 NW, AZ",USC00028795,15.0,2561
+Muncie,IN,65466,seasonal,04-08,11-02,209,September,6.1,May; August; September,January,31.2,169.0,118.8,35.5,17.5,78.3,27.4,,40.3,"MUNCIE DELAWARE CO AP, IN",USW00094895,2.4,937
+Lorain,OH,65366,seasonal,04-16,11-02,201,September,4.9,June; August; September,January,31.5,169.5,115.1,30.9,19.1,88.2,25.9,15.7,42.0,"ELYRIA 3 E, OH",USC00332599,7.6,730
+Union City,CA,65282,year-round,,,365,May,0.7,April; May; October,December,13.2,32.1,2.1,0.0,9.5,36.2,8.2,0.0,14.4,"NEWARK, CA",USC00046144,6.1,10
+Richland,WA,65258,seasonal,04-11,10-21,194,September,3.5,May; June; September,January,29.9,165.2,90.9,18.1,39.4,25.4,1.1,,7.3,"RICHLAND, WA",USC00457015,2.3,373
+Burnsville,MN,65244,seasonal,04-22,10-18,180,September,4.8,June; August; September,December,31.3,188.1,147.2,72.4,12.6,61.8,19.7,14.6,31.6,"MINNEAPOLIS/ST PAUL AP, MN",USW00014922,8.6,872
+Kenner,LA,65136,year-round,,,365,April,3.2,March; April; October,July,27.4,30.3,5.4,0.0,85.2,77.4,38.3,0.0,63.4,"NEW ORLEANS INTL AP, LA",USW00012916,1.2,4
+North Little Rock,AR,65120,seasonal,03-10,11-15,251,October,6.6,April; May; October,January,27.9,100.5,50.0,3.2,76.4,71.3,34.2,1.1,50.4,"LITTLE ROCK AP ADAMS FLD, AR",USW00013963,3.8,258
+Waltham,MA,65037,seasonal,04-25,10-18,177,June,6.0,June; August; September,January,32.7,191.9,138.5,28.8,15.2,78.2,27.6,,42.6,"BEDFORD HANSCOM FLD, MA",USW00014702,6.1,133
+South San Francisco,CA,64941,year-round,,,365,July,0.3,May; July; August,December,8.4,15.2,0.1,0.0,4.2,39.4,12.8,,19.6,"SAN FRANCISCO INTL AP, CA",USW00023234,2.5,8
+Bellevue,NE,64863,seasonal,04-13,10-23,194,September,7.4,May; June; September,December,31.5,176.3,134.4,40.2,33.1,56.6,20.3,8.4,31.9,"OMAHA EPPLEY AIRFIELD, NE",USW00014942,11.6,982
+Hamilton,OH,64644,seasonal,04-14,10-23,193,September,7.3,May; June; September,January,31.5,165.2,113.6,22.1,36.3,79.6,31.6,,45.0,"FAIRFIELD, OH",USC00332651,3.5,575
+Fulshear,TX,64630,year-round,,,365,April,3.3,March; April; November,August,30.4,39.5,7.0,0.1,115.9,55.9,30.2,0.0,51.1,"SUGAR LAND, TX",USC00418728,14.7,84
+Celina,TX,64427,seasonal,02-23,11-27,278,April,5.6,April; May; October,July,28.6,92.8,47.7,2.2,97.3,53.6,24.3,,38.3,"MCKINNEY MUNI AP, TX",USW00053914,15.4,580
+Hendersonville,TN,64266,seasonal,03-24,11-08,230,May,4.7,May; September; October,January,29.5,120.8,68.6,8.2,42.1,86.6,37.1,1.3,54.8,"OLD HICKORY WFO, TN",USC00406806,4.6,590
+Coon Rapids,MN,64193,seasonal,05-05,10-07,156,August,4.7,June; July; August,December,31.7,210.9,171.6,79.2,10.0,59.4,19.3,15.5,28.8,"ANDOVER 1N, MN",USC00210190,5.4,899
+Laguna Niguel,CA,64107,year-round,,,365,May,0.3,May; June; July,December,10.9,29.8,1.0,0.0,4.3,22.6,9.4,0.0,12.7,"LAGUNA BEACH, CA",USC00044647,4.8,44
+Millcreek,UT,63926,seasonal,04-19,10-24,189,September,4.5,May; June; September,January,32.0,171.4,111.6,20.8,47.9,54.6,16.0,18.9,24.3,"COTTONWOOD WEIR, UT",USC00421759,5.4,4986
+Palm Beach Gardens,FL,63883,year-round,,,365,November,2.1,February; March; November,August,23.2,4.3,0.5,0.0,55.3,93.4,40.8,,66.0,"PALM BEACH GARDENS, FL",USC00086764,1.9,20
+Wylie,TX,63842,seasonal,02-23,11-29,280,April,5.5,April; May; October,July,28.0,93.5,44.5,1.7,94.9,56.8,26.1,0.1,39.8,"LAVON DAM, TX",USC00415094,2.4,510
+Moore,OK,63609,seasonal,03-17,11-08,237,May,6.5,April; May; October,January,29.2,122.6,72.1,7.3,73.5,52.5,24.0,2.1,36.4,"OKLAHOMA CITY WILL ROGERS AP, OK",USW00013967,8.2,1285
+Marietta,GA,63574,seasonal,03-16,11-13,243,September,2.9,May; June; September,January,28.6,112.6,63.4,1.1,10.2,81.7,36.4,0.4,56.2,"MABLETON 1 N, GA",USC00095404,7.2,980
+Chapel Hill,NC,63565,seasonal,03-24,11-06,228,May,5.4,May; September; October,January,29.2,130.5,77.1,2.9,44.3,79.2,32.2,0.8,48.9,"CHAPEL HILL 2 W, NC",USC00311677,2.5,500
+Lynwood,CA,63512,year-round,,,365,May,1.3,April; May; June,August,6.3,2.3,0.0,0.0,25.5,21.4,9.6,,14.2,"LOS ANGELES DWTNC CAMPUS, CA",USW00093134,9.0,230
+Smyrna,TN,63321,seasonal,03-28,11-03,221,May,6.1,May; June; September,January,30.3,139.2,89.1,6.8,47.8,86.7,38.4,1.0,55.9,"MURFREESBORO 5 N, TN",USC00406371,9.4,535
+Herriman,UT,63282,seasonal,05-01,10-11,164,September,6.0,June; August; September,January,32.2,200.0,132.6,18.4,35.6,55.4,11.8,24.4,21.1,"ALPINE, UT",USC00420061,13.3,5100
+Bossier City,LA,63259,seasonal,02-18,12-04,290,April,5.8,April; May; October,July,28.8,81.6,35.0,0.6,97.3,66.6,33.2,0.2,52.4,"RED RIVER RSCH STN, LA",USC00167738,7.1,155
+Porterville,CA,63088,seasonal,01-19,12-04,320,April,5.5,March; April; October,July,29.5,68.2,15.3,0.0,122.0,29.2,7.3,,11.0,"PORTERVILLE, CA",USC00047077,0.8,393
+Eden Prairie,MN,63075,seasonal,04-23,10-16,177,September,4.9,June; August; September,December,31.3,185.8,145.0,71.6,13.7,54.8,18.9,,30.6,"MPLS FLYING CLOUD AP, MN",USW00094963,1.3,907
+Bentonville,AR,63057,seasonal,04-03,11-04,216,May,6.8,May; June; September,January,30.5,151.0,100.7,10.1,45.8,69.6,32.2,2.7,47.3,"BENTONVILLE 4 S, AR",USC00030586,2.3,1220
+Utica,NY,62978,seasonal,04-29,10-18,173,June,4.2,June; July; August,January,32.1,197.1,140.2,53.1,5.0,95.2,25.8,,44.0,"UTICA ONEIDA CO AP, NY",USW00094794,8.7,711
+White Plains,NY,62871,seasonal,04-16,11-02,201,September,3.9,May; August; September,January,32.4,161.4,104.7,23.0,9.7,76.5,30.4,,47.8,"WESTCHESTER CO AP, NY",USW00094745,3.7,379
+Lakewood,WA,62755,seasonal,03-15,11-18,249,July,0.6,June; July; August,December,25.7,101.9,27.3,0.7,0.6,96.0,24.4,,40.8,"TACOMA #1, WA",USC00458278,7.9,25
+Little Elm,TX,62727,seasonal,02-27,11-28,275,April,5.7,April; May; October,July,29.5,88.0,37.9,2.4,95.2,51.7,25.0,,38.4,"DENTON 2 SE, TX",USC00412404,10.7,630
+Vineland,NJ,62703,seasonal,04-14,10-29,199,September,4.0,May; June; September,January,30.9,159.8,108.2,11.8,22.3,71.7,27.9,,43.4,"MILLVILLE MUNI AP, NJ",USW00013735,7.7,70
+Council Bluffs,IA,62680,seasonal,04-13,10-23,194,September,7.4,May; June; September,December,31.5,176.3,134.4,40.2,33.1,56.6,20.3,8.4,31.9,"OMAHA EPPLEY AIRFIELD, NE",USW00014942,5.6,982
+Wellington,FL,62662,year-round,,,365,November,2.1,February; November; December,August,27.2,2.6,0.0,0.0,74.1,86.1,37.2,,61.7,"WEST PALM BEACH INTL AP, FL",USW00012844,10.7,19
+Taunton,MA,62522,seasonal,04-23,10-25,186,September,4.4,June; August; September,January,33.3,181.9,127.9,21.4,11.3,79.9,31.0,7.5,48.8,"TAUNTON, MA",USC00198367,1.5,20
+Woodland,CA,62513,seasonal,02-09,11-26,291,April,3.9,April; May; October,July,25.2,60.3,9.4,0.0,95.3,36.7,14.3,0.0,20.5,"WOODLAND 1 WNW, CA",USC00049781,2.6,67
+Jupiter,FL,62350,year-round,,,365,December,2.4,February; November; December,August,31.6,3.6,0.4,0.0,89.6,97.6,41.6,,72.2,"JUNO BEACH, FL",USC00084461,5.5,5
+Bristol,CT,62341,seasonal,04-26,10-17,175,June,5.6,June; August; September,December,33.5,194.3,141.7,27.0,13.2,84.7,34.7,10.1,53.5,"BURLINGTON, CT",USC00060973,7.8,505
+Winter Haven,FL,62313,year-round,,,365,November,1.6,February; March; November,August,30.2,8.7,1.3,0.0,121.3,71.6,28.8,,46.1,"WINTER HAVEN GILBERT AP, FL",USW00012876,1.7,146
+Hanford,CA,62229,seasonal,02-14,11-21,281,April,4.3,April; May; October,July,28.8,82.1,23.6,0.0,108.1,23.9,3.8,0.0,8.5,"HANFORD 1 S, CA",USC00043747,1.3,237
+San Clemente,CA,62226,year-round,,,365,May,0.3,May; June; July,December,10.9,29.8,1.0,0.0,4.3,22.6,9.4,0.0,12.7,"LAGUNA BEACH, CA",USC00044647,11.8,44
+Pontiac,MI,62077,seasonal,04-25,10-22,181,June,4.0,June; August; September,January,32.0,187.0,135.1,47.4,9.9,71.3,20.5,11.3,33.9,"PONTIAC WWTP, MI",USC00206658,1.8,890
+Santa Cruz,CA,61797,year-round,,,365,July,0.3,June; July; August,December,19.5,57.6,5.7,0.0,5.8,44.9,21.0,0.0,30.6,"SANTA CRUZ, CA",USC00047916,2.2,70
+Kannapolis,NC,61708,seasonal,03-24,11-05,227,May,7.0,May; September; October,January,29.0,127.7,74.1,1.6,60.5,75.9,32.2,1.1,47.9,"CONCORD, NC",USC00311975,6.0,700
+Blue Springs,MO,61632,seasonal,04-08,10-28,204,May,6.2,May; June; September,January,31.3,160.4,112.5,27.3,31.0,68.6,28.4,5.4,44.7,"INDEPENDENCE, MO",USC00234154,7.3,985
+Corvallis,OR,61499,seasonal,04-21,10-28,191,June,3.4,June; July; September,December,31.8,154.9,54.1,1.3,17.9,95.4,27.2,1.1,43.0,"CORVALLIS STATE UNIV, OR",USC00351862,6.2,225
+Burlington,NC,61496,seasonal,03-19,11-06,233,May,5.0,May; September; October,January,28.4,127.7,77.8,2.7,47.6,72.4,28.4,,43.3,"BURLINGTON ALAMANCE AP, NC",USW00093783,2.1,617
+St. Peters,MO,61479,seasonal,04-06,10-30,208,September,7.1,May; June; September,January,31.5,153.7,102.6,22.3,39.3,71.2,29.0,4.8,42.3,"ST PETERS 2 SE, MO",USC00237475,1.2,575
+Springfield,OR,61431,seasonal,04-17,10-27,194,June,4.2,June; July; September,December,29.9,153.1,51.9,2.2,17.9,89.8,25.6,,40.8,"EUGENE MAHLON SWEET AP, OR",USW00024221,13.0,353
+Saratoga Springs,UT,61397,seasonal,05-02,10-04,156,September,9.2,May; June; September,January,31.4,214.7,148.6,12.4,50.3,38.7,4.4,12.4,13.1,"UTAH LAKE LEHI, UT",USC00428973,1.5,4505
+Stonecrest,GA,61337,seasonal,02-20,12-05,289,October,3.8,April; May; October,January,24.7,82.7,35.8,1.2,47.2,76.5,33.7,0.8,50.4,"ATLANTA HARTSFIELD INTL AP, GA",USW00013874,17.4,1010
+Spring Hill,TN,61336,seasonal,03-19,11-06,233,May,8.0,April; May; September,January,30.1,142.6,91.3,5.9,61.3,84.6,38.5,1.3,55.6,"NEAPOLIS RES & EDU STN, TN",USC00406435,3.3,700
+Taylor,MI,61279,seasonal,04-18,10-27,193,September,4.1,June; August; September,January,31.6,173.7,119.6,41.8,12.9,73.5,21.3,13.6,34.3,"DETROIT METRO AP, MI",USW00094847,3.3,631
+La Habra,CA,60908,year-round,,,365,May,1.9,April; May; June,August,9.4,12.6,0.2,0.0,39.4,19.3,6.9,,11.9,"FULLERTON MUNI AP, CA",USW00003166,4.2,96
+Owensboro,KY,60892,seasonal,03-27,11-03,222,May,4.7,May; June; September,January,30.5,133.9,83.2,14.2,34.2,74.6,31.6,1.2,45.6,"CALHOUN LOCK 2, KY",USC00151227,17.6,402
+North Miami,FL,60884,year-round,,,365,December,1.5,February; March; December,August,15.2,0.6,0.0,0.0,29.6,81.0,34.9,0.0,57.2,"MIAMI BEACH, FL",USW00092811,6.9,1
+Beaumont,CA,60835,seasonal,01-11,12-03,327,April,7.2,March; April; May,August,29.0,73.9,14.9,0.0,119.9,22.7,8.0,0.0,12.2,"SAN JACINTO, CA",USC00047813,5.7,1525
+Meriden,CT,60810,seasonal,04-23,10-20,181,September,5.0,June; August; September,December,32.7,181.6,129.1,23.2,14.8,74.4,29.4,,44.9,"MERIDEN MARKHAM MUNI AP, CT",USW00054788,2.5,103
+Gilroy,CA,60764,seasonal,02-10,11-22,286,May,3.9,April; May; October,December,22.2,72.2,16.1,0.0,48.3,34.7,14.0,0.0,19.8,"GILROY, CA",USC00043417,1.4,194
+Encinitas,CA,60736,year-round,,,365,June,0.0,May; June; July,December,3.1,4.1,0.0,0.0,2.9,20.8,6.1,,11.4,"CARLSBAD PALOMAR AP, CA",USW00003177,5.4,328
+Montebello,CA,60693,year-round,,,365,May,1.3,April; May; June,August,6.3,2.3,0.0,0.0,25.5,21.4,9.6,,14.2,"LOS ANGELES DWTNC CAMPUS, CA",USW00093134,7.5,230
+Dearborn Heights,MI,60664,seasonal,04-24,10-20,180,August,5.2,June; August; September,January,32.1,188.5,136.0,37.7,16.3,77.9,22.8,12.0,35.0,"DEARBORN, MI",USC00202015,2.8,605
+Lenexa,KS,60506,seasonal,03-31,11-02,217,May,5.2,May; June; September,January,30.6,147.6,100.9,24.2,33.1,59.1,24.3,,37.7,"OLATHE JOHNSON CO EXEC AP, KS",USW00003967,8.7,1070
+Grand Forks,ND,60365,seasonal,05-08,10-03,149,August,4.0,June; July; August,December,31.2,218.6,179.1,101.3,6.9,47.1,13.2,14.8,22.8,"GRAND FORKS UNIV (NWS), ND",USC00323621,0.5,830
+Great Falls,MT,60208,seasonal,05-21,09-25,128,June,7.6,June; July; August,December,30.5,232.1,167.8,42.4,21.7,39.8,6.8,20.3,14.8,"GREAT FALLS INTL AP, MT",USW00024143,4.3,3664
+Revere,MA,60141,seasonal,04-14,11-08,209,September,3.0,May; June; September,January,32.8,153.6,91.6,23.2,14.1,77.0,29.0,11.1,43.6,"BOSTON LOGAN INTL AP, MA",USW00014739,4.3,12
+West Allis,WI,60119,seasonal,04-25,10-20,179,September,5.3,June; August; September,January,31.6,188.1,134.4,45.7,16.4,65.5,21.1,12.9,33.8,"MT MARY COLLEGE, WI",USC00475474,4.5,715
+Margate,FL,60070,year-round,,,365,February,1.7,February; November; December,August,29.5,1.6,0.0,0.0,93.1,78.1,33.0,,56.5,"FT LAUDERDALE EXECUTIVE AP, FL",USW00012885,4.3,14
+Euless,TX,60008,seasonal,02-15,12-06,295,April,4.6,March; April; October,July,30.1,74.2,29.2,1.7,106.3,52.2,25.2,0.6,37.0,"DALLAS FT WORTH AP, TX",USW00003927,4.8,560
+Kokomo,IN,59999,seasonal,04-20,10-21,185,August,5.3,June; August; September,January,32.0,180.4,130.8,40.8,11.8,83.2,28.8,11.4,44.4,"KOKOMO 3 WSW, IN",USC00124662,2.6,822
+La Mesa,CA,59914,year-round,,,365,May,2.6,April; May; June,December,15.5,40.8,2.5,0.0,56.9,22.9,7.8,0.0,11.6,"EL CAJON, CA",USC00042706,5.9,495
+Medford,MA,59834,seasonal,04-14,11-08,209,September,3.0,May; June; September,January,32.8,153.6,91.6,23.2,14.1,77.0,29.0,11.1,43.6,"BOSTON LOGAN INTL AP, MA",USW00014739,6.7,12
+Hempstead,NY,59819,seasonal,04-05,11-14,224,September,3.7,May; June; September,January,31.5,145.6,82.9,11.8,16.2,74.4,30.7,5.7,45.3,"MINEOLA, NY",USC00305377,2.0,96
+Weymouth Town,MA,59759,seasonal,04-21,10-29,192,September,4.1,June; August; September,January,33.4,172.2,115.3,21.5,13.4,83.6,34.3,12.0,52.3,"HINGHAM, MA",USC00193624,2.1,35
+Texas City,TX,59733,year-round,,,365,April,1.7,March; April; May,August,26.5,11.3,1.7,0.0,65.6,56.3,26.9,0.1,47.2,"GALVESTON SCHOLES FLD, TX",USW00012923,11.2,5
+Petaluma,CA,59688,seasonal,02-05,11-28,297,May,2.7,May; June; July,December,22.7,88.7,21.0,0.0,20.6,46.7,17.3,0.0,25.6,"PETALUMA AP, CA",USC00046826,1.6,20
+Brookhaven,GA,59643,seasonal,03-06,11-17,257,May,5.0,April; May; October,January,26.9,99.0,48.7,1.5,53.2,77.1,33.1,,51.4,"ATLANTA PEACHTREE AP, GA",USW00053863,2.2,1002
+San Rafael,CA,59410,year-round,,,365,May,2.3,April; May; October,December,16.8,40.4,3.0,0.0,19.8,45.5,22.2,0.0,34.4,"SAN RAFAEL CIVIC CTR, CA",USC00047880,2.0,120
+Lake Havasu City,AZ,59358,year-round,,,365,November,1.8,February; March; November,July,31.1,22.6,0.6,0.0,178.2,9.2,2.0,0.0,4.2,"LAKE HAVASU CITY, AZ",USC00024761,2.8,449
+Dubuque,IA,59148,seasonal,04-22,10-20,182,September,4.6,May; August; September,January,31.7,178.9,133.5,54.5,18.0,72.5,24.6,12.4,38.8,"DUBUQUE L&D 11, IA",USC00132364,4.2,620
+Hoboken,NJ,59027,seasonal,03-31,11-22,237,May,3.8,May; September; October,January,30.8,126.3,67.2,16.0,17.4,78.8,33.3,7.0,49.5,"NEW YORK CNTRL PK TWR, NY",USW00094728,3.9,130
+Pico Rivera,CA,58915,year-round,,,365,May,1.3,April; May; June,August,6.3,2.3,0.0,0.0,25.5,21.4,9.6,,14.2,"LOS ANGELES DWTNC CAMPUS, CA",USW00093134,9.4,230
+Lacey,WA,58833,seasonal,05-02,10-18,170,July,3.1,June; July; August,December,31.4,177.9,77.1,1.4,6.5,105.0,31.7,1.3,50.6,"OLYMPIA AP, WA",USW00024227,6.9,188
+Youngstown,OH,58832,seasonal,04-22,10-23,185,June,4.5,June; August; September,January,31.3,181.7,126.9,41.3,8.1,91.6,24.6,22.1,41.2,"YOUNGSTOWN RGNL AP, OH",USW00014852,10.8,1180
+Bozeman,MT,58814,seasonal,05-19,09-24,129,July,6.8,June; July; August,December,31.2,240.6,177.7,38.5,11.6,58.3,8.8,28.6,20.0,"BOZEMAN MONTANA STATE UNIV, MT",USC00241044,1.5,4913
+Midwest City,OK,58799,seasonal,03-17,11-08,237,May,6.5,April; May; October,January,29.2,122.6,72.1,7.3,73.5,52.5,24.0,2.1,36.4,"OKLAHOMA CITY WILL ROGERS AP, OK",USW00013967,13.6,1285
+Des Plaines,IL,58772,seasonal,04-15,10-31,200,September,4.4,June; August; September,January,31.9,175.7,121.3,43.4,16.7,71.6,23.8,11.4,37.9,"CHICAGO OHARE INTL AP, IL",USW00094846,3.2,658
+Casper,WY,58771,seasonal,05-15,09-25,134,June,7.3,June; August; September,December,30.6,221.6,162.6,34.1,35.7,37.8,5.6,,13.4,"CASPER WWTP, WY",USC00481569,2.0,5097
+Pocatello,ID,58771,seasonal,05-08,10-07,153,September,8.2,May; June; September,January,31.0,213.1,150.1,29.9,40.8,41.8,4.6,24.2,13.5,"POCATELLO 2 NE, ID",USC00107208,3.0,4832
+Terre Haute,IN,58764,seasonal,04-08,10-25,201,May,6.3,May; August; September,January,31.3,159.6,110.2,26.1,23.6,71.7,28.8,,40.8,"TERRE HAUTE HULMAN RGNL AP, IN",USW00003868,3.7,575
+Coconut Creek,FL,58626,year-round,,,365,December,1.5,January; February; December,August,23.1,1.4,0.0,0.0,59.3,77.5,31.6,,55.6,"POMPANO BEACH AIRPARK, FL",USW00092805,5.2,21
+Carson City,NV,58571,seasonal,05-04,10-04,154,June,9.0,May; June; September,January,31.1,216.3,145.9,5.9,39.5,23.4,4.3,5.0,9.3,"CARSON CITY, NV",USC00261485,2.2,4761
+Gardena,CA,58460,year-round,,,365,June,0.2,May; June; July,October,3.6,1.9,0.0,0.0,9.3,18.6,7.1,,11.8,"HAWTHORNE MUNI AP, CA",USW00003167,2.5,63
+Sarasota,FL,58458,year-round,,,365,November,1.2,March; April; November,August,27.2,8.2,1.2,0.0,85.2,66.4,29.4,,49.0,"SARASOTA BRADENTON AP, FL",USW00012871,4.4,28
+Bowie,MD,58383,seasonal,04-06,10-30,208,May,5.8,May; June; September,January,31.2,155.5,103.0,9.3,31.8,74.4,29.0,4.3,45.0,"UPPER MARLBORO 3 NNW, MD",USC00189070,7.3,130
+Lancaster,PA,58366,seasonal,04-14,10-25,195,September,5.0,May; June; September,January,32.2,166.7,110.7,18.8,20.3,76.3,30.4,5.7,44.2,"LANCASTER 2NE FLTR PLT, PA",USC00364763,1.5,270
+Cupertino,CA,58333,year-round,,,365,May,1.0,April; May; July,December,14.6,37.9,2.4,0.0,9.2,32.2,7.2,,13.4,"MOFFETT FEDERAL AIRFIELD, CA",USW00023244,6.0,39
+Springfield,OH,58281,seasonal,04-21,10-19,182,August,5.2,June; August; September,January,31.3,179.5,126.4,32.6,11.7,78.5,26.5,,40.2,"SPRINGFIELD WTP, OH",USC00337935,3.2,951
+Santee,CA,58205,year-round,,,365,May,2.6,April; May; June,December,15.5,40.8,2.5,0.0,56.9,22.9,7.8,0.0,11.6,"EL CAJON, CA",USC00042706,5.0,495
+Coeur d'Alene,ID,58179,seasonal,04-30,10-11,165,June,2.2,June; August; September,December,33.0,199.8,120.5,20.9,18.3,76.7,13.2,,25.4,"COEUR D'ALENE, ID",USC00101956,1.4,2133
+Wake Forest,NC,58147,seasonal,03-31,11-02,217,September,4.9,May; September; October,December,28.5,131.6,82.1,2.9,36.2,80.3,33.1,,47.5,"FALLS LAKE, NC",USC00312993,8.0,280
+Decatur,AL,58056,seasonal,03-09,11-11,248,May,6.6,April; May; October,January,27.4,111.3,61.6,2.8,63.6,74.7,33.4,,49.5,"DECATUR PRYOR FLD, AL",USW00053852,6.0,592
+Bradenton,FL,58014,year-round,,,365,November,1.4,February; March; November,July,33.2,9.1,1.1,0.0,115.7,74.2,35.8,0.0,56.3,"BRADENTON 5 ESE, FL",USC00080945,5.5,20
+Orland Park,IL,57954,seasonal,04-11,11-03,207,September,4.3,May; August; September,January,32.1,161.4,107.7,39.3,20.9,76.5,26.5,11.3,40.9,"CHICAGO MIDWAY AP 3SW, IL",USC00111577,9.9,620
+Tigard,OR,57929,seasonal,03-05,11-25,266,June,1.9,May; June; September,December,26.7,94.9,17.6,1.9,11.1,102.0,28.5,1.0,44.1,"PORTLAND KGW-TV, OR",USC00356749,8.0,159
+St. Clair Shores,MI,57872,seasonal,04-26,10-22,180,September,4.0,June; August; September,January,31.8,178.8,124.0,44.4,10.7,79.0,22.5,11.3,35.8,"GROSSE POINTE FARMS, MI",USC00203477,5.9,613
+Southaven,MS,57819,seasonal,02-28,11-25,271,October,5.6,April; May; October,January,26.6,91.8,44.5,3.8,72.1,74.4,36.9,1.0,54.9,"MEMPHIS INTL AP, TN",USW00013893,7.3,254
+National City,CA,57807,year-round,,,365,June,0.0,May; June; July,December,5.5,12.0,0.0,0.0,4.8,19.5,6.3,0.0,9.2,"CHULA VISTA, CA",USC00041758,1.9,56
+Bonita Springs,FL,57634,year-round,,,365,February,1.6,February; March; November,August,31.6,5.1,0.4,0.0,119.1,74.4,32.7,,53.4,"FT MYERS SW FL RGNL AP, FL",USW00012894,12.6,31
+Highland,CA,57614,seasonal,01-01,12-10,344,April,5.0,March; April; May,August,26.4,46.9,3.2,0.0,104.2,23.8,7.9,0.0,12.9,"REDLANDS, CA",USC00047306,5.5,1410
+Royal Oak,MI,57583,seasonal,04-20,10-29,193,September,3.8,June; August; September,January,31.0,169.7,112.4,41.0,13.4,67.1,19.0,,29.9,"DETROIT CITY AP, MI",USW00014822,10.0,626
+Kingsport,TN,57530,seasonal,03-31,10-30,214,May,4.4,May; June; September,January,29.2,136.5,83.2,6.3,28.3,90.3,31.9,1.5,45.0,"KINGSPORT, TN",USC00404858,0.9,1284
+Smyrna,GA,57513,seasonal,03-16,11-13,243,September,2.9,May; June; September,January,28.6,112.6,63.4,1.1,10.2,81.7,36.4,0.4,56.2,"MABLETON 1 N, GA",USC00095404,3.6,980
+Taylorsville,UT,57484,seasonal,04-08,10-25,201,May,6.4,May; June; September,January,31.4,174.3,111.7,20.6,62.3,45.4,6.9,16.1,15.5,"SALT LAKE CITY INTL AP, UT",USW00024127,8.4,4225
+Monterey Park,CA,57457,year-round,,,365,May,1.3,April; May; June,August,6.3,2.3,0.0,0.0,25.5,21.4,9.6,,14.2,"LOS ANGELES DWTNC CAMPUS, CA",USW00093134,5.9,230
+Kettering,OH,57396,seasonal,04-13,10-25,196,September,6.7,May; June; September,January,31.3,157.1,106.6,28.8,38.9,79.9,28.2,4.9,41.6,"DAYTON MCD, OH",USC00332067,5.1,720
+Lincoln,CA,57367,seasonal,02-15,11-27,286,October,4.1,April; May; October,December,26.8,89.7,19.6,0.0,62.9,47.9,24.6,,36.1,"AUBURN, CA",USC00040383,11.5,1292
+Plainfield,NJ,57141,seasonal,04-11,10-31,204,September,5.8,May; June; September,January,32.6,161.0,103.0,12.9,29.1,78.0,33.1,4.9,48.7,"PLAINFIELD, NJ",USC00287079,1.1,90
+New Brunswick,NJ,57133,seasonal,04-13,10-27,198,September,5.2,May; June; September,January,32.5,167.1,110.5,15.6,23.7,81.6,33.9,7.2,49.5,"NEW BRUNSWICK 3 SE, NJ",USC00286055,1.5,111
+Burleson,TX,56907,seasonal,03-01,11-26,271,April,5.2,April; May; October,July,28.7,84.8,38.8,1.7,97.9,51.7,24.3,0.1,36.5,"BURLESON, TX",USC00411246,1.3,762
+Albany,OR,56894,seasonal,04-21,10-28,191,June,3.4,June; July; September,December,31.8,154.9,54.1,1.3,17.9,95.4,27.2,1.1,43.0,"CORVALLIS STATE UNIV, OR",USC00351862,4.6,225
+Perth Amboy,NJ,56739,seasonal,04-13,10-27,198,September,5.2,May; June; September,January,32.5,167.1,110.5,15.6,23.7,81.6,33.9,7.2,49.5,"NEW BRUNSWICK 3 SE, NJ",USC00286055,8.6,111
+Olympia,WA,56724,seasonal,05-02,10-18,170,July,3.1,June; July; August,December,31.4,177.9,77.1,1.4,6.5,105.0,31.7,1.3,50.6,"OLYMPIA AP, WA",USW00024227,4.7,188
+DeSoto,TX,56681,seasonal,02-10,12-10,304,April,3.7,April; May; October,July,29.3,70.9,27.2,1.6,103.7,51.0,23.2,,37.7,"DALLAS REDBIRD AP, TX",USW00003971,5.6,658
+Oak Lawn,IL,56450,seasonal,04-11,11-03,207,September,4.3,May; August; September,January,32.1,161.4,107.7,39.3,20.9,76.5,26.5,11.3,40.9,"CHICAGO MIDWAY AP 3SW, IL",USC00111577,2.1,620
+Bartlett,TN,56416,seasonal,03-16,11-11,241,May,7.1,April; May; October,January,29.2,114.4,68.4,4.9,68.9,78.6,37.7,0.8,57.2,"MEMPHIS WFO, TN",USC00405956,7.3,310
+West Sacramento,CA,56216,seasonal,01-29,11-28,304,October,4.2,April; May; October,December,22.3,71.5,15.4,0.0,75.7,37.3,12.3,,18.1,"SACRAMENTO EXECUTIVE AP, CA",USW00023232,4.4,15
+Twin Falls,ID,56216,seasonal,05-02,10-07,159,June,7.6,May; June; September,December,31.2,210.2,139.6,17.7,45.8,29.8,2.8,,9.2,"TWIN FALLS-KMVT, ID",USC00109293,1.2,3670
+Valdosta,GA,56186,seasonal,02-03,12-25,326,October,5.0,March; April; October,July,29.5,60.1,21.8,0.0,101.4,67.5,30.4,,48.4,"VALDOSTA RGNL AP, GA",USW00093845,4.7,198
+Anderson,IN,56153,seasonal,04-10,10-30,204,September,4.3,May; August; September,January,31.6,163.1,112.3,34.2,14.2,79.9,30.6,6.8,43.8,"ANDERSON SEWAGE PLT, IN",USC00120177,2.1,841
+San Jacinto,CA,56014,seasonal,01-11,12-03,327,April,7.2,March; April; May,August,29.0,73.9,14.9,0.0,119.9,22.7,8.0,0.0,12.2,"SAN JACINTO, CA",USC00047813,1.2,1525
+Peabody,MA,55953,seasonal,04-29,10-17,172,June,5.5,June; August; September,January,33.2,180.8,129.3,18.4,15.8,84.5,32.3,12.2,48.1,"MIDDLETON, MA",USC00194744,4.8,110
+Mooresville,NC,55842,seasonal,03-29,10-31,217,May,4.8,May; June; September,January,30.3,142.1,93.2,2.9,35.8,73.9,30.2,1.4,44.3,"SALISBURY 9 WNW, NC",USC00317618,13.9,725
+Port Arthur,TX,55804,year-round,,,365,April,2.8,March; April; October,July,29.6,39.4,8.5,0.0,93.0,70.8,35.1,,62.1,"PORT ARTHUR SE TX AP, TX",USW00012917,8.3,16
+Logan,UT,55576,seasonal,05-11,09-27,140,June,6.7,June; August; September,January,31.8,226.1,165.6,41.2,35.2,47.2,7.9,19.5,16.6,"LOGAN RADIO KVNU, UT",USC00425182,0.8,4475
+Fountain Valley,CA,55508,year-round,,,365,June,1.3,April; May; June,September,7.1,7.3,0.0,0.0,30.1,22.2,9.1,0.0,12.5,"SANTA ANA FIRE STN, CA",USC00047888,5.4,135
+Mount Prospect,IL,55395,seasonal,04-18,10-28,194,September,4.0,June; August; September,January,31.4,175.8,121.8,42.5,17.1,63.4,20.3,,32.3,"CHICAGO PALWAUKEE AP, IL",USW00004838,4.3,636
+West Haven,CT,55351,seasonal,04-18,10-30,196,September,3.0,June; August; September,January,31.8,160.5,102.3,18.3,6.1,73.5,27.0,,41.8,"NEW HAVEN TWEED AP, CT",USW00014758,4.2,3
+Chicopee,MA,55310,seasonal,04-29,10-14,169,August,6.3,June; August; September,January,32.9,193.3,143.6,31.8,17.7,78.4,30.4,,45.2,"WESTFIELD BARNES MUNI AP, MA",USW00014775,7.6,271
+Apple Valley,MN,55248,seasonal,04-25,10-14,173,August,4.6,June; July; August,January,31.4,193.4,149.9,72.8,7.2,58.6,19.1,13.4,32.3,"FARMINGTON 3 NW, MN",USC00212737,5.4,980
+Tinley Park,IL,55140,seasonal,04-20,10-22,186,September,5.2,June; August; September,January,32.1,176.9,125.5,45.7,15.8,76.5,28.1,12.6,42.1,"PARK FOREST, IL",USC00116616,8.2,710
+Rocky Mount,NC,55120,seasonal,03-24,11-10,232,May,5.1,May; September; October,January,27.9,118.7,70.4,3.6,37.0,69.1,32.2,0.8,48.6,"ROCKY MT 8 ESE, NC",USC00317400,8.8,110
+Berwyn,IL,55001,seasonal,04-11,11-03,207,September,4.3,May; August; September,January,32.1,161.4,107.7,39.3,20.9,76.5,26.5,11.3,40.9,"CHICAGO MIDWAY AP 3SW, IL",USC00111577,7.4,620
+Yucaipa,CA,54953,seasonal,01-01,12-10,344,April,5.0,March; April; May,August,26.4,46.9,3.2,0.0,104.2,23.8,7.9,0.0,12.9,"REDLANDS, CA",USC00047306,8.7,1410
+Placentia,CA,54911,year-round,,,365,April,2.6,April; May; June,August,11.3,7.4,0.0,0.0,47.2,22.5,9.3,0.0,13.5,"ANAHEIM, CA",USC00040192,1.3,235
+Kentwood,MI,54776,seasonal,04-23,10-23,184,August,4.5,June; August; September,January,31.9,187.1,133.2,50.5,10.0,81.1,23.5,23.5,39.4,"GRAND RAPIDS, MI",USW00094860,2.5,778
+Manhattan,KS,54673,seasonal,04-15,10-20,189,May,8.3,May; June; September,December,31.3,175.1,133.7,26.2,45.4,53.0,22.2,,33.8,"TUTTLE CREEK LAKE, KS",USC00148259,4.1,1058
+Gallatin,TN,54590,seasonal,03-24,11-08,230,May,4.7,May; September; October,January,29.5,120.8,68.6,8.2,42.1,86.6,37.1,1.3,54.8,"OLD HICKORY WFO, TN",USC00406806,10.7,590
+Methuen,MA,54584,seasonal,05-01,10-14,167,June,5.5,June; August; September,December,33.5,197.4,143.5,29.2,13.4,83.8,32.4,15.2,49.6,"HAVERHILL, MA",USC00193505,6.1,20
+Edina,MN,54356,seasonal,04-22,10-18,180,September,4.8,June; August; September,December,31.3,188.1,147.2,72.4,12.6,61.8,19.7,14.6,31.6,"MINNEAPOLIS/ST PAUL AP, MN",USW00014922,6.4,872
+Jeffersonville,IN,54134,seasonal,03-28,11-08,226,May,6.0,May; September; October,January,31.0,130.0,77.1,12.0,45.7,79.0,33.4,1.6,48.0,"LOUISVILLE MCALPINE, KY",USC00154955,6.4,440
+Arcadia,CA,54117,year-round,,,365,November,3.1,March; May; November,August,19.4,12.0,0.0,0.0,74.0,25.6,12.3,0.0,20.1,"PASADENA, CA",USC00046719,6.3,864
+Elkhart,IN,54092,seasonal,04-20,10-26,190,September,4.6,June; August; September,January,31.6,175.7,124.9,43.8,11.8,79.1,24.3,14.9,39.8,"GOSHEN 3SW, IN",USC00123418,10.2,875
+Wheaton,IL,54065,seasonal,04-20,10-25,189,September,6.9,May; August; September,January,31.9,182.6,128.2,31.5,29.3,69.2,24.2,8.5,39.9,"WHEATON 3 SE, IL",USC00119221,3.5,680
+Rockwall,TX,53980,seasonal,02-23,11-29,280,April,5.5,April; May; October,July,28.0,93.5,44.5,1.7,94.9,56.8,26.1,0.1,39.8,"LAVON DAM, TX",USC00415094,8.5,510
+Minnetonka,MN,53969,seasonal,04-27,10-13,170,August,4.6,June; August; September,December,31.7,196.1,156.1,71.8,8.6,65.3,21.6,16.0,34.7,"NEW HOPE, MN",USC00215838,6.6,910
+Grand Island,NE,53943,seasonal,04-21,10-17,180,September,7.7,May; August; September,December,31.3,188.3,144.7,39.6,35.7,49.4,16.5,8.5,26.6,"GRAND ISLAND AP, NE",USW00014935,3.6,1840
+Joplin,MO,53930,seasonal,03-25,11-07,228,May,6.4,May; September; October,January,29.5,134.6,86.8,12.5,52.7,67.1,29.5,,45.6,"JOPLIN REGIONAL  AIRPORT, MO",USW00013987,4.9,980
+Pensacola,FL,53817,year-round,,,365,April,3.4,April; May; October,July,25.2,41.3,11.2,0.0,67.7,79.1,40.0,,68.3,"PENSACOLA RGNL AP, FL",USW00013899,2.6,112
+Galveston,TX,53636,year-round,,,365,April,1.7,March; April; May,August,26.5,11.3,1.7,0.0,65.6,56.3,26.9,0.1,47.2,"GALVESTON SCHOLES FLD, TX",USW00012923,8.8,5
+Elyria,OH,53634,seasonal,04-16,11-02,201,September,4.9,June; August; September,January,31.5,169.5,115.1,30.9,19.1,88.2,25.9,15.7,42.0,"ELYRIA 3 E, OH",USC00332599,2.5,730
+Everett,MA,53572,seasonal,04-14,11-08,209,September,3.0,May; June; September,January,32.8,153.6,91.6,23.2,14.1,77.0,29.0,11.1,43.6,"BOSTON LOGAN INTL AP, MA",USW00014739,3.9,12
+Lebanon,TN,53412,seasonal,03-25,11-02,223,May,6.9,May; September; October,January,30.1,142.5,91.1,7.6,55.8,84.0,38.0,,54.4,"LEBANON, TN",USC00405108,2.5,525
+Colton,CA,53383,year-round,,,365,April,3.9,April; May; November,August,26.8,39.2,1.7,0.0,102.9,20.7,6.8,0.0,9.9,"RIVERSIDE CITRUS EXP, CA",USC00047473,6.4,986
+Murray,UT,53297,seasonal,04-19,10-24,189,September,4.5,May; June; September,January,32.0,171.4,111.6,20.8,47.9,54.6,16.0,18.9,24.3,"COTTONWOOD WEIR, UT",USC00421759,5.8,4986
+Normal,IL,53275,seasonal,04-21,10-21,184,September,7.1,May; August; September,January,31.9,178.3,133.4,37.8,26.2,76.0,26.9,7.9,39.4,"NORMAL 4NE, IL",USC00116200,3.0,790
+Palm Desert,CA,53259,year-round,,,365,February,3.0,January; February; November,August,31.0,19.0,1.0,0.0,184.4,6.0,1.4,0.0,2.9,"INDIO FIRE STN, CA",USC00044259,8.8,-21
+West New York,NJ,53192,seasonal,03-31,11-22,237,May,3.8,May; September; October,January,30.8,126.3,67.2,16.0,17.4,78.8,33.3,7.0,49.5,"NEW YORK CNTRL PK TWR, NY",USW00094728,2.2,130
+Summerville,SC,53177,seasonal,02-05,12-28,327,October,3.7,April; May; October,July,25.8,63.5,22.4,0.1,64.3,74.4,33.8,0.1,52.5,"CHARLESTON INTL AP, SC",USW00013880,10.9,40
+Oak Park,IL,52823,seasonal,04-12,11-02,205,September,3.9,May; August; September,January,31.6,158.6,106.3,39.2,19.8,67.5,22.3,,34.4,"CHICAGO MIDWAY AP, IL",USW00014819,7.2,612
+Clermont,FL,52812,year-round,,,365,November,2.5,February; March; November,July,30.2,18.0,3.3,0.0,113.1,75.6,33.0,0.0,50.6,"CLERMONT 9 S, FL",USC00081641,4.7,130
+Columbus,IN,52655,seasonal,04-10,10-26,200,May,5.9,May; June; September,January,31.7,161.4,108.0,23.7,21.9,80.0,32.4,5.9,47.3,"COLUMBUS, IN",USC00121747,2.8,609
+Prescott Valley,AZ,52423,seasonal,04-27,10-15,172,September,5.2,May; August; September,December,31.6,192.0,128.3,0.7,43.5,36.2,10.1,3.4,16.5,"PRESCOTT, AZ",USC00026796,6.8,5205
+Sherman,TX,52417,seasonal,02-27,11-28,275,April,5.5,April; May; October,January,26.1,91.7,43.4,3.0,73.0,59.9,29.7,,44.3,"SHERMAN, TX",USC00418274,5.2,760
+Cathedral City,CA,52375,year-round,,,365,February,3.4,January; February; November,July,31.2,12.6,0.3,0.0,176.6,8.3,3.0,,4.6,"PALM SPRINGS RGNL AP, CA",USW00093138,2.5,421
+Delano,CA,52334,seasonal,01-25,11-28,308,April,6.8,March; April; October,July,30.2,87.2,25.0,0.0,126.0,18.9,3.3,0.0,7.1,"WASCO, CA",USC00049452,13.2,291
+Pinellas Park,FL,52295,year-round,,,365,November,0.8,March; November; December,August,29.7,4.3,0.4,0.0,94.0,72.0,33.4,,53.6,"ST PETERSBURG INTL AP, FL",USW00012873,3.8,11
+Bothell,WA,52199,seasonal,03-23,11-20,243,June,0.9,June; July; September,December,25.7,107.7,24.9,0.8,2.1,94.5,21.0,1.5,37.8,"SEATTLE SAND PT WSFO, WA",USW00094290,6.4,60
+Middletown,OH,52146,seasonal,04-18,10-19,185,September,5.8,May; June; September,January,31.5,171.0,120.0,24.0,21.5,78.1,27.7,,42.3,"FRANKLIN, OH",USC00332928,4.3,679
+Battle Creek,MI,52021,seasonal,04-23,10-22,183,August,4.0,June; August; September,January,31.5,180.4,130.0,49.9,10.0,65.3,20.2,,31.5,"BATTLE CREEK KELLOGG AP, MI",USW00014815,1.3,928
+Goose Creek,SC,52010,seasonal,02-05,12-28,327,October,3.7,April; May; October,July,25.8,63.5,22.4,0.1,64.3,74.4,33.8,0.1,52.5,"CHARLESTON INTL AP, SC",USW00013880,6.9,40
+Novato,CA,51947,year-round,,,365,May,2.3,April; May; October,December,16.8,40.4,3.0,0.0,19.8,45.5,22.2,0.0,34.4,"SAN RAFAEL CIVIC CTR, CA",USC00047880,6.0,120
+Ocoee,FL,51932,year-round,,,365,November,2.5,February; March; November,July,30.2,18.0,3.3,0.0,113.1,75.6,33.0,0.0,50.6,"CLERMONT 9 S, FL",USC00081641,14.3,130
+Collierville,TN,51909,seasonal,03-14,11-09,241,May,5.7,May; September; October,January,30.1,121.9,74.4,5.5,63.4,73.8,37.0,0.7,57.0,"COLLIERVILLE, TN",USC00401950,2.7,300
+Diamond Bar,CA,51884,year-round,,,365,April,3.1,April; May; November,August,19.0,43.1,2.7,0.0,70.5,20.6,10.1,0.0,14.5,"POMONA/FAIRPLEX, CA",USC00047050,6.3,999
+Burien,WA,51859,seasonal,03-17,11-20,249,September,1.1,June; August; September,December,26.9,109.5,25.2,1.1,3.8,93.4,23.4,1.9,39.3,"SEATTLE TACOMA INTL AP, WA",USW00024233,2.6,370
+Dunwoody,GA,51792,seasonal,03-06,11-17,257,May,5.0,April; May; October,January,26.9,99.0,48.7,1.5,53.2,77.1,33.1,,51.4,"ATLANTA PEACHTREE AP, GA",USW00053863,4.6,1002
+Fort Pierce,FL,51737,year-round,,,365,November,2.3,March; November; December,August,25.7,9.4,1.3,0.0,70.2,79.8,36.1,0.0,55.9,"FT PIERCE, FL",USC00083207,1.2,25
+Huntington Park,CA,51544,year-round,,,365,May,1.3,April; May; June,August,6.3,2.3,0.0,0.0,25.5,21.4,9.6,,14.2,"LOS ANGELES DWTNC CAMPUS, CA",USW00093134,5.1,230
+Newark,OH,51473,seasonal,04-24,10-15,175,September,5.1,June; August; September,January,31.5,181.6,128.7,32.1,13.0,85.4,29.4,7.0,43.4,"NEWARK WTR WKS, OH",USC00335747,1.3,835
+Mishawaka,IN,51226,seasonal,04-24,10-22,182,September,5.0,June; August; September,January,31.7,179.1,126.4,44.7,13.5,80.0,24.6,20.3,39.2,"SOUTH BEND MICHIANA RGNL AP, IN",USW00014848,8.1,773
+Milford,CT,51215,seasonal,04-11,11-10,214,September,3.1,May; June; September,January,32.2,152.0,91.9,18.4,9.2,77.5,29.3,9.1,44.1,"BRIDGEPORT SIKORSKY MEM AP, CT",USW00094702,5.6,5
+Cleveland,TN,51172,seasonal,03-22,11-03,227,May,5.5,May; June; September,January,29.6,132.2,79.8,3.4,36.1,89.5,39.5,0.5,57.6,"CLEVELAND FLTR PLT, TN",USC00401808,5.3,842
+Florissant,MO,51124,seasonal,03-27,11-08,227,May,5.6,May; September; October,January,31.1,134.4,84.8,19.3,47.1,71.3,28.4,5.1,41.7,"ST LOUIS LAMBERT INTL AP, MO",USW00013994,4.1,531
+Cuyahoga Falls,OH,50975,seasonal,04-16,10-28,196,September,4.8,June; August; September,January,30.3,170.4,117.8,37.4,14.2,71.0,18.1,,32.5,"AKRON FULTON INTL AP, OH",USW00014813,11.1,1044
+Troy,NY,50912,seasonal,04-21,10-24,187,September,5.1,June; August; September,December,32.6,185.7,131.0,38.5,13.1,83.2,29.1,,42.1,"TROY L&D, NY",USC00308600,1.2,15
+Hoffman Estates,IL,50858,seasonal,04-28,10-14,170,September,7.9,June; August; September,January,31.7,199.9,152.6,41.4,28.4,70.6,22.3,11.9,38.0,"STREAMWOOD, IL",USC00118324,3.2,819
+Harrisonburg,VA,50839,seasonal,04-17,10-23,190,September,5.8,June; August; September,December,31.6,174.2,122.7,14.1,20.8,76.5,27.0,5.9,39.0,"DALE ENTERPRISE, VA",USC00442208,3.6,1358
+La Crosse,WI,50784,seasonal,04-20,10-21,185,September,5.7,June; August; September,January,31.4,186.6,140.8,59.3,17.4,67.7,23.1,13.3,35.2,"LA CROSSE MUNI AP, WI",USW00014920,4.0,652
+Paramount,CA,50755,year-round,,,365,June,1.0,April; May; June,September,5.9,8.8,0.1,0.0,23.3,20.2,7.7,,12.0,"LONG BEACH DAUGHERTY FLD, CA",USW00023129,6.1,31
+Watsonville,CA,50716,seasonal,01-17,12-05,323,July,0.3,June; July; August,December,22.3,71.9,8.1,0.0,6.6,38.6,15.7,0.0,22.7,"WATSONVILLE WTR WKS, CA",USC00049473,0.5,95
+Grapevine,TX,50714,seasonal,02-15,12-06,295,April,4.6,March; April; October,July,30.1,74.2,29.2,1.7,106.3,52.2,25.2,0.6,37.0,"DALLAS FT WORTH AP, TX",USW00003927,4.2,560
+Draper,UT,50652,seasonal,05-01,10-11,164,September,6.0,June; August; September,January,32.2,200.0,132.6,18.4,35.6,55.4,11.8,24.4,21.1,"ALPINE, UT",USC00420061,5.4,5100
+San Luis Obispo,CA,50636,year-round,,,365,June,1.8,May; June; July,December,13.7,42.9,2.6,0.0,18.6,33.2,15.0,0.0,22.4,"SAN LUIS OBISPO POLY, CA",USC00047851,2.7,308
+Harrisburg,PA,50522,seasonal,04-15,10-24,193,September,4.9,May; June; September,January,32.4,167.0,111.3,24.5,18.1,81.6,30.6,7.0,45.2,"HARRISBURG 1 NE, PA",USC00363698,0.9,420
+Lawrence,IN,50420,seasonal,04-09,10-27,202,September,4.8,May; August; September,January,32.2,158.1,112.9,30.6,19.2,80.9,32.1,8.1,47.2,"CASTLETON 2 S, IN",USC00121326,3.4,824
+Downers Grove,IL,50365,seasonal,04-20,10-25,189,September,6.9,May; August; September,January,31.9,182.6,128.2,31.5,29.3,69.2,24.2,8.5,39.9,"WHEATON 3 SE, IL",USC00119221,2.9,680
+Enid,OK,50297,seasonal,03-26,11-07,227,May,7.6,April; May; October,January,30.5,135.2,85.0,12.1,79.5,48.7,21.4,2.9,33.3,"ENID, OK",USC00342912,0.9,1245
+Holly Springs,NC,50288,seasonal,03-20,11-12,238,May,4.8,May; September; October,January,28.0,119.5,66.9,3.3,41.0,77.4,31.9,1.8,48.3,"APEX, NC",USC00310212,6.2,450
+Barnstable Town,MA,50101,seasonal,04-21,11-04,198,June,2.2,June; August; September,January,33.1,160.6,100.5,16.1,1.9,79.1,31.6,4.6,45.7,"HYANNIS, MA",USC00193821,2.8,60
+Waxahachie,TX,50090,seasonal,02-25,11-28,277,April,5.0,April; May; October,July,29.7,80.9,33.4,1.7,96.1,55.1,26.6,0.0,40.8,"WAXAHACHIE, TX",USC00419522,1.8,626
+Columbia,TN,50072,seasonal,04-01,10-29,212,May,6.5,May; June; September,January,30.1,143.5,93.0,7.6,41.4,85.7,38.6,0.4,56.8,"COLUMBIA 3 WNW, TN",USC00401957,2.5,650
+Stillwater,OK,50046,seasonal,03-18,11-09,237,May,8.5,April; May; October,January,29.6,134.2,87.0,7.7,83.4,51.1,21.2,,33.2,"STILLWATER RGNL AP, OK",USW00003965,2.3,984
+Plainfield,IL,50043,seasonal,04-19,10-25,190,September,4.7,June; August; September,January,31.7,175.4,125.8,42.7,14.9,70.3,24.5,6.7,38.0,"JOLIET BRANDON RD DAM, IL",USC00114530,10.3,543
+St. Louis Park,MN,50027,seasonal,04-27,10-13,170,August,4.6,June; August; September,December,31.7,196.1,156.1,71.8,8.6,65.3,21.6,16.0,34.7,"NEW HOPE, MN",USC00215838,4.3,910
+Greer,SC,50007,seasonal,03-11,11-16,251,May,5.1,May; September; October,January,27.4,105.6,54.4,1.1,47.5,76.7,32.5,1.2,49.7,"GREER, SC",USW00003870,3.4,940
