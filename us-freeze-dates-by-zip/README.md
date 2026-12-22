@@ -92,7 +92,7 @@ The date at the middle weather station in the state.
 |---|---|---|
 | zip_codes.csv | 33,543 | One row per ZIP code: early, usual and late dates for 32°F, days between, the weather station used and its distance |
 | stations.csv | 6,835 | One row per NOAA station: the same dates for 32°F, 28°F and 24°F |
-| states.csv | 50 | Middle, earliest and latest station in each state and DC |
+| states.csv | 50 | Middle, earliest and latest station in each state. DC has no station of its own; its ZIP codes use three in Maryland and Virginia |
 
 Dates are month-day. **Early** first freeze: 1 year in 10 the first freeze comes by this date. **Usual:** half of years. **Late** last freeze: 1 year in 10 a freeze still comes after this date. `pattern` is `dates`, `rare` or `any month`. Dates are blank for `rare` and `any month`.
 
