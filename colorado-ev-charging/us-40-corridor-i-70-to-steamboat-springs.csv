@@ -1,0 +1,8 @@
+driving_order,location_name,street_address,city,state,network,connector_types,dc_fast_ports,max_power_kw,latitude,longitude,highway,cdot_mile_point,miles_from_start,miles_from_previous_fast_charger,miles_off_highway,source,afdc_station_id,station_url
+1,ChargeLab EV Charging,420 E Park Ave,Empire,CO,CHARGELAB,J1772COMBO;TESLA,4,90,39.75971,-105.67781,US-40,256.5,1.6,,0.03,AFDC,466119,https://chargingnear.me/station/420-e-park-ave-empire-co-80438
+2,Town of Fraser Lions Ponds,575 Zerex St,Fraser,CO,ChargePoint Network,CHADEMO;J1772COMBO,1,40,39.94318,-105.80982,US-40,227.3,30.5,28.9,0.03,AFDC,169944,https://chargingnear.me/station/575-zerex-st-fraser-co-80442
+3,YMCA,Co Rd 5362,Granby,CO,ChargePoint Network,CHADEMO;J1772COMBO,1,63,39.98478,-105.92875,US-40,219.2,38.6,8.1,1.51,AFDC,320261,https://chargingnear.me/station/co-rd-5362-granby-co-80447
+4,Maverik Granby,308 West Agate Avenue,Granby,CO,ChargePoint Network,CHADEMO;J1772COMBO,2,200,40.08579,-105.94739,US-40,211.7,46.1,7.5,0.04,AFDC,259758,https://chargingnear.me/station/308-west-agate-avenue-granby-co-80446
+5,Tesla Supercharger,605 Park Avenue,Kremmling,CO,Tesla,J1772COMBO;TESLA,8,250,40.05963,-106.38791,US-40,184.5,73.2,27.1,0.06,AFDC,165579,https://chargingnear.me/station/605-park-avenue-kremmling-co-80459
+6,Maverik SB Steamboatsprings,80 Anglers Drive,Steamboat Springs,CO,ChargePoint Network,CHADEMO;J1772COMBO,2,200,40.46809,-106.82752,US-40,133.8,123.5,50.3,0.07,AFDC,261276,https://chargingnear.me/station/80-anglers-drive-steamboat-springs-co-80487
+7,Loop,911 Yampa St,Steamboat Springs,CO,LOOP,J1772COMBO,4,150,40.48644,-106.83766,US-40,132.1,125.1,1.6,0.08,AFDC,453140,https://chargingnear.me/station/911-yampa-st-steamboat-springs-co-80487

@@ -1,0 +1,5 @@
+jurisdiction_id,jurisdiction,state,amount_usd,fee_type,scope,source_ids,checked_date
+del-norte-co,Del Norte,CO,25,application,Amount printed in embedded form; not a complete cost quote.,"[""del-norte-co""]",2026-12-12
+del-norte-co,Del Norte,CO,175,permit,Amount printed in embedded form; conditional-use charges are additional and not stated. The 20 ft route is unresolved.,"[""del-norte-co""]",2026-12-12
+alamosa-co,Alamosa County,CO,50,placement,FAQ fee entry only; scenario applicability and total project cost unresolved.,"[""alamosa-co""]",2026-12-12
+monticello-ut,Monticello,UT,20,application,Nonrefundable application charge; not asserted to include other permits or project costs.,"[""monticello-ut"", ""monticello-fee""]",2026-12-12

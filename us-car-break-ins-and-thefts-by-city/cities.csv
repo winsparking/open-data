@@ -1,0 +1,16 @@
+city,state,population_2025,break_ins,break_ins_per_100k_people,break_ins_busiest_day,break_ins_busiest_hour_starts,break_ins_busiest_6_hours,break_ins_busiest_6_hours_share_pct,break_ins_logged_at_exactly_midnight_pct,stolen_vehicles,stolen_vehicles_per_100k_people,stolen_vehicles_busiest_day,stolen_vehicles_busiest_hour_starts,stolen_vehicles_busiest_6_hours,stolen_vehicles_busiest_6_hours_share_pct,stolen_vehicles_logged_at_exactly_midnight_pct
+Atlanta,GA,529110,6058,1144.9,Friday,10 PM,6 PM to 12 AM,37.6,3.8,2737,517.3,Saturday,8 PM,6 PM to 12 AM,36.7,2.8
+Austin,TX,1002632,6906,688.8,Friday,10 PM,6 PM to 12 AM,32.7,8.0,4268,425.7,Saturday,10 PM,6 PM to 12 AM,29.8,2.2
+Baltimore,MD,569997,4013,704.0,Wednesday,6 PM,6 PM to 12 AM,42.0,3.3,4448,780.4,Friday,8 PM,6 PM to 12 AM,42.2,3.2
+Charlotte,NC,964784,9034,936.4,Saturday,,,,,6119,634.2,Saturday,,,,
+Chicago,IL,2731585,9459,346.3,Friday,7 PM,6 PM to 12 AM,31.5,4.4,15137,554.1,Saturday,10 PM,6 PM to 12 AM,35.7,4.0
+Dallas,TX,1329491,10704,805.1,Saturday,10 PM,6 PM to 12 AM,37.7,3.8,9226,693.9,Saturday,10 PM,6 PM to 12 AM,41.6,3.8
+Denver,CO,740613,5500,742.6,Friday,6 PM,6 PM to 12 AM,38.4,4.8,5456,736.7,Thursday,8 PM,6 PM to 12 AM,38.7,2.9
+Detroit,MI,649095,3536,544.8,Saturday,10 PM,6 PM to 12 AM,35.5,3.8,6799,1047.5,Friday,10 PM,6 PM to 12 AM,43.1,3.4
+Kansas City,MO,521220,3255,624.5,Saturday,10 PM,6 PM to 12 AM,38.4,5.3,5784,1109.7,Friday,10 PM,6 PM to 12 AM,42.2,2.2
+Minneapolis,MN,430324,4167,968.3,Thursday,10 PM,6 PM to 12 AM,31.8,5.2,4974,1155.9,Saturday,10 PM,6 PM to 12 AM,37.1,3.5
+Nashville,TN,721074,7476,1036.8,Friday,10 PM,6 PM to 12 AM,40.8,6.5,4097,568.2,Sunday,10 PM,6 PM to 12 AM,39.7,5.1
+New York,NY,8584629,10710,124.8,Friday,8 PM,6 PM to 12 AM,37.9,2.0,12919,150.5,Wednesday,8 PM,6 PM to 12 AM,37.7,1.8
+San Francisco,CA,826079,5307,642.4,Sunday,7 PM,6 PM to 12 AM,37.3,6.6,3285,397.7,Friday,6 PM,6 PM to 12 AM,38.6,3.3
+Seattle,WA,784777,8451,1076.9,Friday,10 PM,6 PM to 12 AM,40.0,7.3,5803,739.4,Saturday,8 PM,6 PM to 12 AM,41.1,9.9
+Washington,DC,693645,5303,764.5,Friday,11 AM,12 PM to 6 PM,32.5,2.4,3918,564.8,Friday,5 PM,6 PM to 12 AM,32.1,1.3

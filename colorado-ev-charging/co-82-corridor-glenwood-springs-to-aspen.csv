@@ -1,0 +1,10 @@
+driving_order,location_name,street_address,city,state,network,connector_types,dc_fast_ports,max_power_kw,latitude,longitude,highway,cdot_mile_point,miles_from_start,miles_from_previous_fast_charger,miles_off_highway,source,afdc_station_id,station_url
+1,Volvo Car USA GW Springs,2115 Grand Avenue,Glenwood Springs,CO,ChargePoint Network,CHADEMO;J1772COMBO,3,200,39.53108,-107.32602,CO-82,1.3,1.4,,0.04,AFDC,259570,https://chargingnear.me/station/2115-grand-avenue-glenwood-springs-co-81601
+2,Cowen Drive DC,944 Cowen Dr,Carbondale,CO,ChargePoint Network,CHADEMO;J1772COMBO,1,63,39.41297,-107.22019,CO-82,11.8,11.9,10.4,0.17,AFDC,156482,https://chargingnear.me/station/944-cowen-dr-carbondale-co-81623
+3,City Market,905 CO-133,Carbondale,CO,Tesla,J1772;J1772COMBO;TESLA,8,325,39.40384,-107.2213,CO-82,11.9,11.9,0,0.79,AFDC,473158,https://chargingnear.me/station/905-co-133-carbondale-co-81623
+4,Pitkin County Pub Works,76 Service Center Rd,Aspen,CO,ChargePoint Network,J1772;J1772COMBO,2,400,39.22541,-106.86436,CO-82,37.2,37.1,25.2,0.12,AFDC,395672,https://chargingnear.me/station/76-service-center-rd-aspen-co-81611
+5,Tesla Supercharger,38750 Highway 82,Aspen,CO,Tesla,TESLA,8,72,39.20489,-106.85847,CO-82,38.7,38.6,1.5,0.07,AFDC,102078,https://chargingnear.me/station/38750-highway-82-aspen-co-81611
+6,City of Aspen Monarch ST,1 N Monarch St,Aspen,CO,ChargePoint Network,CHADEMO;J1772COMBO,1,63,39.19145,-106.82015,CO-82,41.1,41,2.4,0.04,AFDC,320249,https://chargingnear.me/station/1-n-monarch-st-aspen-co-81611
+7,City of Aspen City Hall,415 Rio Grande Pl,Aspen,CO,ChargePoint Network,CHADEMO;J1772COMBO,1,63,39.19185,-106.81851,CO-82,41.2,41,0.1,0.09,AFDC,201074,https://chargingnear.me/station/415-rio-grande-pl-aspen-co-81611
+8,City of Aspen RIO Grande,427 Rio Grande Pl,Aspen,CO,ChargePoint Network,CHADEMO;J1772;J1772COMBO,1,50,39.19138,-106.81777,CO-82,41.2,41.1,0,0.07,AFDC,99766,https://chargingnear.me/station/427-rio-grande-pl-aspen-co-81611
+9,City of Aspen S Galena,501 S Galena St,Aspen,CO,ChargePoint Network,CHADEMO;J1772COMBO,1,63,39.18696,-106.81934,CO-82,41.6,41.4,0.3,0.22,AFDC,225425,https://chargingnear.me/station/501-s-galena-st-aspen-co-81611

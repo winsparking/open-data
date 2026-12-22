@@ -1,0 +1,7 @@
+rule_id,jurisdiction_id,question,scenario_value,operator,threshold,unit,source_id,limitation
+jefferson_co_area,jefferson-co,Does the standard footprint exceed the published building-permit area trigger?,160,>,120,sq_ft_exterior,jefferson-co,This trigger does not resolve the construction-specific allowance or every other approval.
+monticello_area,monticello-ut,Does the standard footprint meet the separate building-permit area trigger?,160,>=,200,sq_ft,monticello-ut,A container permit remains required below this trigger; electricity changes the rule.
+woods_cross_area,woods-cross-ut,Does the standard footprint exceed the stated building-permit area trigger?,160,>,200,sq_ft,woods-cross-ut,Failure to meet this trigger is not an all-permit exemption; utilities independently trigger a permit.
+chaffee_height,chaffee-co,Does the standard height exceed the ordinary temporary-storage height limit?,8.5,>,8,ft,chaffee-co,This produces a Class B screening classification; an authority still determines the actual application.
+lamar_area,lamar-co,Does the standard footprint meet the published maximum storage-container footprint?,160,<=,160,sq_ft,lamar-co,Meeting the size cap does not establish zoning or permit approval.
+riverton_interior,riverton-wy,Does the actual interior floor area meet the maximum interior-area cap?,,<=,160,sq_ft_interior,riverton-wy,Actual interior measurement is unknown; exterior footprint is not substituted.
