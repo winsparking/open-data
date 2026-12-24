@@ -1,0 +1,554 @@
+epa_id,year,make,model,kwh_per_100_miles,us_cost_100_miles,us_cost_12000_miles
+49969,2026,Lucid,Air Pure RWD with 19 inch wheels,23,4.19,503
+50846,2027,Lucid,Air Pure RWD with 19 inch wheels,23,4.19,503
+50038,2026,Tesla,Model 3 Premium RWD,24,4.37,525
+50251,2026,Tesla,Model 3 Standard RWD,24,4.37,525
+50040,2026,Tesla,Model Y Standard RWD (18in Wheels),24,4.37,525
+49972,2026,Lucid,Air Touring AWD with 19 inch wheels,25,4.56,547
+50849,2027,Lucid,Air Touring AWD with 19 inch wheels,25,4.56,547
+51066,2027,Tesla,Model 3 Premium RWD,25,4.56,547
+51067,2027,Tesla,Model 3 RWD,25,4.56,547
+49743,2026,Tesla,Model Y Long Range RWD,25,4.56,547
+51072,2027,Tesla,Model Y RWD,25,4.56,547
+50369,2027,Audi,A6 e-tron ultra,26,4.74,568
+49966,2026,Lucid,Air G Touring XR AWD with19 inch wheels,26,4.74,568
+50843,2027,Lucid,Air G Touring XR AWD with19 inch wheels,26,4.74,568
+49970,2026,Lucid,Air Pure RWD with 20 inch wheels,26,4.74,568
+50847,2027,Lucid,Air Pure RWD with 20 inch wheels,26,4.74,568
+50031,2026,Mercedes-Benz,CLA250 Plus with EQ Tech (R22),26,4.74,568
+50365,2027,Mercedes-Benz,CLA250 Plus with EQ Tech (R22),26,4.74,568
+50301,2026,Subaru,Uncharted,26,4.74,568
+50693,2027,Subaru,Uncharted,26,4.74,568
+50037,2026,Tesla,Model 3 Premium AWD,26,4.74,568
+51065,2027,Tesla,Model 3 Premium AWD,26,4.74,568
+51071,2027,Tesla,Model Y Premium RWD,26,4.74,568
+50304,2026,Tesla,Model Y Standard AWD,26,4.74,568
+50041,2026,Tesla,Model Y Standard RWD (19in Wheels),26,4.74,568
+50042,2026,Toyota,bZ (energy capacity 191 Ah),26,4.74,568
+50864,2027,Toyota,bZ (energy capacity 191 Ah),26,4.74,568
+49983,2026,Toyota,bZ (energy capacity 200 Ah),26,4.74,568
+50863,2027,Toyota,bZ (energy capacity 200 Ah),26,4.74,568
+51013,2027,BMW,i3 50 xDrive Sedan (20 inch Summer Tires),27,4.92,590
+51014,2027,BMW,i3 50 xDrive Sedan (21 inch Summer Tires),27,4.92,590
+50450,2026,Lexus,ES 350e (19 inch Wheels),27,4.92,590
+51037,2027,Lexus,ES 350e (19 inch Wheels),27,4.92,590
+50291,2026,Lexus,RZ 350e FWD (18 inch wheels),27,4.92,590
+49973,2026,Lucid,Air Touring AWD with 20 inch wheels,27,4.92,590
+50850,2027,Lucid,Air Touring AWD with 20 inch wheels,27,4.92,590
+49741,2026,Tesla,Model S,27,4.92,590
+51068,2027,Tesla,Model Y AWD,27,4.92,590
+49744,2026,Tesla,Model Y Long Range AWD,27,4.92,590
+51070,2027,Tesla,Model Y Premium AWD,27,4.92,590
+50867,2027,Toyota,bZ LIMITED,27,4.92,590
+50043,2026,Toyota,bZ LIMITED (energy capacity 191 Ah),27,4.92,590
+49984,2026,Toyota,bZ LIMITED (energy capacity 200 Ah),27,4.92,590
+51011,2027,BMW,i3 50 xDrive Sedan (19 inch All-Season Tires),28,5.1,612
+51012,2027,BMW,i3 50 xDrive Sedan (20 inch All-Season Tires),28,5.1,612
+50188,2026,BMW,i4 eDrive40 Gran Coupe (18 inch wheels),28,5.1,612
+50372,2027,Chevrolet,BOLT,28,5.1,612
+50451,2026,Lexus,ES 350e (21 inch Wheels),28,5.1,612
+51038,2027,Lexus,ES 350e (21 inch Wheels),28,5.1,612
+50216,2026,Lexus,RZ 350e FWD (20 inch wheels),28,5.1,612
+49967,2026,Lucid,Air G Touring XR AWD with 20 inch wheels,28,5.1,612
+50844,2027,Lucid,Air G Touring XR AWD with 20 inch wheels,28,5.1,612
+50032,2026,Mercedes-Benz,CLA350 4matic with EQ Tech,28,5.1,612
+50660,2027,Mercedes-Benz,CLA350 4matic with EQ Tech,28,5.1,612
+50856,2027,Mercedes-Benz,GLC400 4matic electric (ST),28,5.1,612
+49975,2026,Nissan,LEAF 75kWh (18 inch steel Wheels),28,5.1,612
+49982,2026,Subaru,Solterra AWD,28,5.1,612
+50690,2027,Subaru,Solterra AWD,28,5.1,612
+49985,2026,Toyota,bZ AWD,28,5.1,612
+50865,2027,Toyota,bZ AWD,28,5.1,612
+50368,2027,Audi,A6 e-tron quattro ultra,29,5.28,634
+49612,2026,Audi,Q4 45 e-tron,29,5.28,634
+50360,2027,BMW,i5 eDrive40 Sedan (19 inch Wheels),29,5.28,634
+50385,2027,BMW,iX3 50 xDrive (20 inch Summer Tires),29,5.28,634
+51016,2027,BMW,iX4 50 xDrive (20 inch Summer Tires),29,5.28,634
+50649,2027,Kia,EV3 Long Range FWD,29,5.28,634
+50651,2027,Kia,EV3 Standard Range FWD,29,5.28,634
+50214,2026,Kia,EV6 Long Range RWD,29,5.28,634
+51031,2027,Kia,EV6 Long Range RWD,29,5.28,634
+50215,2026,Kia,EV6 Standard Range RWD,29,5.28,634
+51032,2027,Kia,EV6 Standard Range RWD,29,5.28,634
+50452,2026,Lexus,ES 500e AWD (19 inch Wheels),29,5.28,634
+51039,2027,Lexus,ES 500e AWD (19 inch Wheels),29,5.28,634
+49981,2026,Subaru,Solterra 20 AWD,29,5.28,634
+50689,2027,Subaru,Solterra 20 AWD,29,5.28,634
+50300,2026,Subaru,Trailseeker AWD,29,5.28,634
+50692,2027,Subaru,Trailseeker AWD,29,5.28,634
+50303,2026,Subaru,Uncharted AWD,29,5.28,634
+50695,2027,Subaru,Uncharted AWD,29,5.28,634
+50036,2026,Tesla,Model 3 Performance,29,5.28,634
+50307,2026,Toyota,C-HR AWD 18inch,29,5.28,634
+50870,2027,Toyota,C-HR AWD 18inch,29,5.28,634
+49986,2026,Toyota,bZ AWD LIMITED,29,5.28,634
+50866,2027,Toyota,bZ AWD LIMITED,29,5.28,634
+50305,2026,Toyota,bZ Woodland AWD 235/60R18,29,5.28,634
+50868,2027,Toyota,bZ Woodland AWD 235/60R18,29,5.28,634
+49989,2026,Volvo,EX30 Single motor extended range,29,5.28,634
+50874,2027,Volvo,EX60 P6 electric,29,5.28,634
+50366,2027,Audi,A6 e-tron,30,5.47,656
+50205,2026,Ford,Mustang Mach-E RWD Extended,30,5.47,656
+49652,2026,Genesis,GV60 RWD,30,5.47,656
+50638,2027,Genesis,GV60 RWD,30,5.47,656
+49960,2026,Hyundai,Ioniq 5 RWD,30,5.47,656
+50645,2027,Hyundai,Ioniq 5 RWD,30,5.47,656
+49961,2026,Hyundai,Ioniq 5 Standard range,30,5.47,656
+50646,2027,Hyundai,Ioniq 5 Standard range,30,5.47,656
+49664,2026,Kia,Niro Electric,30,5.47,656
+50453,2026,Lexus,ES 500e AWD (21 inch Wheels),30,5.47,656
+51040,2027,Lexus,ES 500e AWD (21 inch Wheels),30,5.47,656
+49968,2026,Lucid,Air G Touring XR AWD with 21 inch wheels,30,5.47,656
+50845,2027,Lucid,Air G Touring XR AWD with 21 inch wheels,30,5.47,656
+50221,2026,Lucid,Gravity Touring w/20F21R wheels,30,5.47,656
+50658,2027,Lucid,Gravity Touring w/20F21R wheels,30,5.47,656
+50852,2027,Mercedes-Benz,EQS 500 4matic,30,5.47,656
+50853,2027,Mercedes-Benz,EQS 580 4matic,30,5.47,656
+51048,2027,Mitsubishi,Eclipse Sportback,30,5.47,656
+49974,2026,Nissan,LEAF 75kWh (18 inch alloy Wheels),30,5.47,656
+50299,2026,Subaru,Trailseeker 20 inch AWD,30,5.47,656
+50691,2027,Subaru,Trailseeker 20 inch AWD,30,5.47,656
+50302,2026,Subaru,Uncharted 20 inch AWD,30,5.47,656
+50694,2027,Subaru,Uncharted 20 inch AWD,30,5.47,656
+50250,2026,Tesla,Model 3 Performance AWD,30,5.47,656
+50861,2027,Tesla,Model 3 Performance AWD,30,5.47,656
+49742,2026,Tesla,Model S Plaid,30,5.47,656
+50862,2027,Tesla,Model Y L (20in Wheels),30,5.47,656
+50308,2026,Toyota,C-HR AWD 20inch,30,5.47,656
+49987,2026,Volkswagen,ID.4,30,5.47,656
+50697,2027,Volvo,EX60 P6 electric (22 Inch Wheels),30,5.47,656
+50187,2026,BMW,i4 eDrive35 Gran Coupe (19 inch Wheels),31,5.65,678
+50189,2026,BMW,i4 eDrive40 Gran Coupe (19 inch Wheels),31,5.65,678
+49613,2026,BMW,i5 eDrive40 Sedan (19 inch Wheels),31,5.65,678
+51015,2027,BMW,iX4 50 xDrive (20 inch All-Season Tires),31,5.65,678
+51018,2027,BMW,iX4 50 xDrive (21 inch Summer Tires),31,5.65,678
+49953,2026,Chevrolet,Equinox EV FWD,31,5.65,678
+50841,2027,Chevrolet,Equinox EV FWD,31,5.65,678
+50204,2026,Ford,Mustang Mach-E RWD,31,5.65,678
+50217,2026,Lexus,RZ 450e AWD (18 inch wheels),31,5.65,678
+50218,2026,Lexus,RZ 450e AWD (20 inch wheels - 235/50R20),31,5.65,678
+51041,2027,Lexus,TZ 450e 11kW  (20 inch Wheels),31,5.65,678
+49670,2026,Lucid,Gravity GT w/20F21R wheels (2R),31,5.65,678
+50652,2027,Lucid,Gravity GT w/20F21R wheels (2R),31,5.65,678
+50030,2026,Mercedes-Benz,CLA250 Plus with EQ Tech,31,5.65,678
+50659,2027,Mercedes-Benz,CLA250 Plus with EQ Tech,31,5.65,678
+50306,2026,Toyota,bZ Woodland AWD 235/65R18,31,5.65,678
+50869,2027,Toyota,bZ Woodland AWD 235/65R18,31,5.65,678
+49992,2026,Volvo,EX30 Twin Performance,31,5.65,678
+50696,2027,Volvo,EX60 P10 AWD electric,31,5.65,678
+50367,2027,Audi,A6 e-tron quattro,32,5.83,700
+49614,2026,BMW,i5 eDrive40 Sedan (20 inch Wheels),32,5.83,700
+50361,2027,BMW,i5 eDrive40 Sedan (20 inch Wheels),32,5.83,700
+50386,2027,BMW,iX3 50 xDrive (21 inch All-Season Tires),32,5.83,700
+50611,2027,BMW,iX3 50 xDrive (21 inch Summer Tires),32,5.83,700
+50387,2027,BMW,iX3 50 xDrive (22 inch Summer Tires),32,5.83,700
+51019,2027,BMW,iX4 50 xDrive (22 inch Summer Tires),32,5.83,700
+49949,2026,Cadillac,OPTIQ RWD (11 kW Charger),32,5.83,700
+49950,2026,Cadillac,OPTIQ RWD (19 kW Charger),32,5.83,700
+50622,2027,Cadillac,OPTIQ RWD 11kW Charger,32,5.83,700
+50623,2027,Cadillac,OPTIQ RWD 19kW Charger,32,5.83,700
+50201,2026,Ford,Mustang Mach-E AWD Extended,32,5.83,700
+49962,2026,Hyundai,Ioniq 5 AWD (19inch Wheels),32,5.83,700
+50642,2027,Hyundai,Ioniq 5 AWD (19inch Wheels),32,5.83,700
+50212,2026,Kia,EV6 Long Range AWD (19 inch Wheels),32,5.83,700
+51029,2027,Kia,EV6 Long Range AWD (19 inch Wheels),32,5.83,700
+51042,2027,Lexus,TZ 450e 19kW (20 inch Wheels),32,5.83,700
+49971,2026,Lucid,Air Sapphire AWD,32,5.83,700
+50848,2027,Lucid,Air Sapphire AWD,32,5.83,700
+50029,2026,Lucid,Gravity GT w/20F21R wheels (3R),32,5.83,700
+50653,2027,Lucid,Gravity GT w/20F21R wheels (3R),32,5.83,700
+50458,2026,Porsche,Macan Electric 20in Wheels,32,5.83,700
+51053,2027,Porsche,Macan Electric 20in Wheels,32,5.83,700
+50391,2027,Rivian,R2 Performance AWD (21in),32,5.83,700
+49745,2026,Tesla,Model X,32,5.83,700
+50253,2026,Tesla,Model Y Performance AWD,32,5.83,700
+51069,2027,Tesla,Model Y Performance AWD,32,5.83,700
+49748,2026,Volvo,EC40,32,5.83,700
+49747,2026,Volvo,EX40,32,5.83,700
+50873,2027,Volvo,EX60 P10 AWD electric (22 Inch Wheels),32,5.83,700
+50379,2027,Audi,Q6 Sportback e-tron quattro,33,6.01,722
+50376,2027,Audi,Q6 e-tron quattro (19 inch Tires),33,6.01,722
+50370,2027,Audi,S6 e-tron (20 inch wheels),33,6.01,722
+50603,2027,BMW,i5 xDrive40 Sedan (19 inch Wheels),33,6.01,722
+50384,2027,BMW,iX3 50 xDrive (20 inch All-Season Tires),33,6.01,722
+49644,2026,Chevrolet,Blazer EV FWD,33,6.01,722
+50628,2027,Chevrolet,Blazer EV FWD,33,6.01,722
+50630,2027,Chevrolet,Equinox EV AWD,33,6.01,722
+49955,2026,Chevrolet,Equinox EV AWD (11 kW Charger),33,6.01,722
+50200,2026,Ford,Mustang Mach-E AWD,33,6.01,722
+49653,2026,Genesis,GV60 AWD (19 inch Wheels),33,6.01,722
+50636,2027,Genesis,GV60 AWD (19 inch Wheels),33,6.01,722
+50208,2026,Honda,Prologue FWD,33,6.01,722
+50648,2027,Kia,EV3 Long Range AWD,33,6.01,722
+50650,2027,Kia,EV3 Long Range GT AWD,33,6.01,722
+51046,2027,Mercedes-Benz,AMG GT 55 4dr Coupe,33,6.01,722
+51047,2027,Mercedes-Benz,AMG GT 63 4dr Coupe,33,6.01,722
+50855,2027,Mercedes-Benz,GLC400 4matic electric,33,6.01,722
+50226,2026,Nissan,ARIYA FWD 63kWh,33,6.01,722
+49976,2026,Nissan,LEAF 75kWh (19 inch Wheels),33,6.01,722
+50459,2026,Porsche,Macan 4 Electric 20in Wheels,33,6.01,722
+51050,2027,Porsche,Macan 4 Electric 20in Wheels,33,6.01,722
+49988,2026,Volkswagen,ID.4 AWD,33,6.01,722
+50371,2027,Audi,S6 e-tron (21 inch wheels),34,6.19,743
+50190,2026,BMW,i4 M60 xDrive Gran Coupe (19 inch Wheels),34,6.19,743
+50192,2026,BMW,i4 xDrive40 Gran Coupe (18 inch Wheels),34,6.19,743
+50194,2026,BMW,i5 M60 xDrive Sedan (19 inch Wheels),34,6.19,743
+50837,2027,BMW,i5 M60 xDrive Sedan (19 inch Wheels),34,6.19,743
+49615,2026,BMW,i5 eDrive40 Sedan (21 inch Wheels),34,6.19,743
+50362,2027,BMW,i5 eDrive40 Sedan (21 inch Wheels),34,6.19,743
+49616,2026,BMW,i5 xDrive40 Sedan (19 inch Wheels),34,6.19,743
+51017,2027,BMW,iX4 50 xDrive (21 inch All-Season Tires),34,6.19,743
+49951,2026,Cadillac,OPTIQ AWD (11 kW Charger),34,6.19,743
+49952,2026,Cadillac,OPTIQ AWD (19 kW Charger),34,6.19,743
+50618,2027,Cadillac,OPTIQ AWD 11kW Charger,34,6.19,743
+50619,2027,Cadillac,OPTIQ AWD 19kW Charger,34,6.19,743
+50206,2026,Honda,Prologue AWD,34,6.19,743
+49675,2026,Lucid,Gravity Dream w/20F21R wheels (3R),34,6.19,743
+49671,2026,Lucid,Gravity GT w/21F22R wheels (2R),34,6.19,743
+50654,2027,Lucid,Gravity GT w/21F22R wheels (2R),34,6.19,743
+49672,2026,Lucid,Gravity GT w/22F23R wheels (2R),34,6.19,743
+50656,2027,Lucid,Gravity GT w/22F23R wheels (2R),34,6.19,743
+50374,2027,MINI,Countryman SE ALL4 (18 inch Wheels),34,6.19,743
+49681,2026,Mercedes-Benz,EQS 450 Plus,34,6.19,743
+50227,2026,Nissan,ARIYA FWD 87kWh,34,6.19,743
+50390,2027,Rivian,R2 Performance AWD (20in AT),34,6.19,743
+49746,2026,Tesla,Model X Plaid,34,6.19,743
+49991,2026,Volvo,EX30 Cross Country (19 Inch Wheels),34,6.19,743
+50255,2026,Volvo,EX90 (21 Inch Wheels),34,6.19,743
+50875,2027,Volvo,EX90 (21 Inch Wheels),34,6.19,743
+50182,2026,Audi,Q4 55 e-tron quattro,35,6.38,765
+50183,2026,Audi,Q4 Sportback 55 e-tron quattro,35,6.38,765
+50378,2027,Audi,Q6 e-tron SB quattro (20 inch Tires),35,6.38,765
+50377,2027,Audi,Q6 e-tron quattro (20 inch Tires),35,6.38,765
+49617,2026,BMW,i5 xDrive40 Sedan (20 inch Wheels),35,6.38,765
+50363,2027,BMW,i5 xDrive40 Sedan (20 inch Wheels),35,6.38,765
+49623,2026,BMW,iX xDrive60 (20 inch Wheels),35,6.38,765
+49956,2026,Chevrolet,Equinox EV AWD (19 kW Charger),35,6.38,765
+49651,2026,Genesis,Electrified G80,35,6.38,765
+49656,2026,Genesis,Electrified GV70 AWD (19 inch Wheels),35,6.38,765
+49654,2026,Genesis,GV60 AWD Advanced (20 inch Wheels),35,6.38,765
+50635,2027,Genesis,GV60 AWD Prestige (20 inch Wheels),35,6.38,765
+49963,2026,Hyundai,Ioniq 5 AWD (20inch Wheels),35,6.38,765
+50643,2027,Hyundai,Ioniq 5 AWD (20inch Wheels),35,6.38,765
+50213,2026,Kia,EV6 Long Range AWD (20 inch Wheels),35,6.38,765
+51030,2027,Kia,EV6 Long Range AWD (20 inch Wheels),35,6.38,765
+50220,2026,Lexus,RZ 550e AWD,35,6.38,765
+50222,2026,MINI,Countryman SE ALL4 (18 inch Wheels),35,6.38,765
+50664,2027,MINI,Countryman SE ALL4 (19 inch Wheels),35,6.38,765
+50224,2026,Nissan,ARIYA e-4ORCE 63kWh,35,6.38,765
+51102,2026,Porsche,Cayenne Coupe Electric Range Setup,35,6.38,765
+51106,2026,Porsche,Cayenne S Coupe Electric Range Setup,35,6.38,765
+50296,2026,Porsche,Macan Electric,35,6.38,765
+51052,2027,Porsche,Macan Electric,35,6.38,765
+49750,2026,Volvo,EC40 Twin,35,6.38,765
+50193,2026,BMW,i4 xDrive40 Gran Coupe (19 inch Wheels),36,6.56,787
+50195,2026,BMW,i5 M60 xDrive Sedan (20 inch Wheels),36,6.56,787
+50838,2027,BMW,i5 M60 xDrive Sedan (20 inch Wheels),36,6.56,787
+50840,2027,BMW,i7 xDrive50 Sedan (20 inch Summer Tires),36,6.56,787
+49619,2026,BMW,iX xDrive45 (20 inch Wheels),36,6.56,787
+49646,2026,Chevrolet,Blazer EV AWD,36,6.56,787
+50626,2027,Chevrolet,Blazer EV AWD,36,6.56,787
+49645,2026,Chevrolet,Blazer EV FWD 22 inch tire,36,6.56,787
+50629,2027,Chevrolet,Blazer EV FWD 22 inch tire,36,6.56,787
+49958,2026,Dodge,Charger Daytona R/T AWD 255/45R20,36,6.56,787
+49964,2026,Hyundai,Ioniq 5 AWD XRT,36,6.56,787
+50644,2027,Hyundai,Ioniq 5 AWD XRT,36,6.56,787
+50209,2026,Jeep,Wagoneer S AWD (Falken tire),36,6.56,787
+50219,2026,Lexus,"RZ 450e AWD (20 inch wheels - 235/50R20,255/45R20)",36,6.56,787
+49673,2026,Lucid,Gravity GT w/21F22R wheels (3R),36,6.56,787
+50655,2027,Lucid,Gravity GT w/21F22R wheels (3R),36,6.56,787
+49674,2026,Lucid,Gravity GT w/22F23R wheels (3R),36,6.56,787
+50657,2027,Lucid,Gravity GT w/22F23R wheels (3R),36,6.56,787
+49679,2026,Mercedes-Benz,EQE 320 Plus,36,6.56,787
+49684,2026,Mercedes-Benz,EQE 320 Plus (SUV),36,6.56,787
+50661,2027,Mercedes-Benz,EQE 320 Plus (SUV),36,6.56,787
+49682,2026,Mercedes-Benz,EQS 580 4matic,36,6.56,787
+51104,2026,Porsche,Cayenne Electric Range Setup,36,6.56,787
+51108,2026,Porsche,Cayenne S Electric Range Setup,36,6.56,787
+50294,2026,Porsche,Macan 4 Electric,36,6.56,787
+51049,2027,Porsche,Macan 4 Electric,36,6.56,787
+51057,2027,Porsche,Taycan 4 Perf Battery Plus 19in All Season,36,6.56,787
+50456,2026,Porsche,Taycan 4 Perf Battery Plus 19in All-Season (M+S),36,6.56,787
+51060,2027,Porsche,Taycan 4S Perf Battery Plus 19in All Season,36,6.56,787
+50238,2026,Porsche,Taycan 4S Perf Battery Plus 19in All-Season (M+S),36,6.56,787
+50252,2026,Tesla,Model S Plaid (21in wheels),36,6.56,787
+49749,2026,Volvo,EX40 Twin,36,6.56,787
+50185,2026,Audi,S e-tron GT (20 inch wheels),37,6.74,809
+50601,2027,Audi,S e-tron GT (20 inch wheels),37,6.74,809
+50382,2027,Audi,SQ6 Sportback e-tron (20 inch Tires),37,6.74,809
+50380,2027,Audi,SQ6 e-tron (20 inch Tires),37,6.74,809
+50196,2026,BMW,i5 M60 xDrive Sedan (21 inch Wheels),37,6.74,809
+50839,2027,BMW,i5 M60 xDrive Sedan (21 inch Wheels),37,6.74,809
+49618,2026,BMW,i5 xDrive40 Sedan (21 inch Wheels),37,6.74,809
+50364,2027,BMW,i5 xDrive40 Sedan (21 inch Wheels),37,6.74,809
+50606,2027,BMW,i7 xDrive50 Sedan (21 inch Summer Tires),37,6.74,809
+50608,2027,BMW,i7 xDrive60 Sedan (20 inch Summer Tires),37,6.74,809
+49620,2026,BMW,iX xDrive45 (21 inch Wheels),37,6.74,809
+49624,2026,BMW,iX xDrive60 (21 inch Wheels),37,6.74,809
+49631,2026,Cadillac,LYRIQ (11 kW Charger),37,6.74,809
+49632,2026,Cadillac,LYRIQ (19 kW Charger),37,6.74,809
+50612,2027,Cadillac,LYRIQ 11kW Charger,37,6.74,809
+50613,2027,Cadillac,LYRIQ 19kW Charger,37,6.74,809
+50026,2026,Cadillac,OPTIQ AWD V SERIES 11 kW Charger 15 modes,37,6.74,809
+50620,2027,Cadillac,OPTIQ AWD V SERIES 11kW Charger,37,6.74,809
+50202,2026,Ford,Mustang Mach-E GT,37,6.74,809
+50634,2027,Genesis,Electrified GV70 AWD,37,6.74,809
+49661,2026,Hyundai,Ioniq 9 RWD,37,6.74,809
+50375,2027,Hyundai,Ioniq 9 RWD,37,6.74,809
+50223,2026,MINI,Countryman SE ALL4 (19 inch Wheels),37,6.74,809
+49683,2026,Mercedes-Benz,EQS 450 4matic,37,6.74,809
+50228,2026,Nissan,ARIYA PLATINUM+ e-4ORCE 87kWh 19in. Wheels,37,6.74,809
+50225,2026,Nissan,ARIYA e-4ORCE 87kWh,37,6.74,809
+51101,2026,Porsche,Cayenne Coupe Electric,37,6.74,809
+51103,2026,Porsche,Cayenne Electric,37,6.74,809
+51105,2026,Porsche,Cayenne S Coupe Electric,37,6.74,809
+50295,2026,Porsche,Macan 4S Electric,37,6.74,809
+51051,2027,Porsche,Macan 4S Electric,37,6.74,809
+50297,2026,Porsche,Macan GTS Electric,37,6.74,809
+51054,2027,Porsche,Macan GTS Electric,37,6.74,809
+50298,2026,Porsche,Macan Turbo Electric,37,6.74,809
+51055,2027,Porsche,Macan Turbo Electric,37,6.74,809
+50242,2026,Porsche,Taycan Performance Battery,37,6.74,809
+50254,2026,Volvo,EX90,37,6.74,809
+50698,2027,Volvo,EX90,37,6.74,809
+50186,2026,Audi,S e-tron GT (21 inch wheels),38,6.92,831
+50602,2027,Audi,S e-tron GT (21 inch wheels),38,6.92,831
+49940,2026,BMW,i7 eDrive50 Sedan (19 inch Wheels),38,6.92,831
+50604,2027,BMW,i7 xDrive50 Sedan (20 inch All-Season Tires),38,6.92,831
+50605,2027,BMW,i7 xDrive50 Sedan (21 inch All-Season Tires),38,6.92,831
+49945,2026,BMW,i7 xDrive60 Sedan (19 inch Wheels),38,6.92,831
+50607,2027,BMW,i7 xDrive60 Sedan (20 inch All-Season Tires),38,6.92,831
+50609,2027,BMW,i7 xDrive60 Sedan (21 inch All-Season Tires),38,6.92,831
+49622,2026,BMW,iX xDrive45 (23 inch Wheels),38,6.92,831
+51020,2027,BMW,iX5 60 xDrive (21 inch Summer Tires),38,6.92,831
+50614,2027,Cadillac,LYRIQ AWD 11kW Charger,38,6.92,831
+49635,2026,Cadillac,LYRIQ PAWD,38,6.92,831
+49657,2026,Genesis,Electrified GV70 AWD (20 inch Wheels),38,6.92,831
+49655,2026,Genesis,GV60 AWD Performance,38,6.92,831
+50647,2027,Hyundai,Ioniq 6 N,38,6.92,831
+49662,2026,Hyundai,Ioniq 9 AWD,38,6.92,831
+50388,2027,Hyundai,Ioniq 9 AWD,38,6.92,831
+49666,2026,Kia,EV9 Long Range RWD,38,6.92,831
+51035,2027,Kia,EV9 Long Range RWD,38,6.92,831
+49665,2026,Kia,EV9 Standard Range RWD,38,6.92,831
+51036,2027,Kia,EV9 Standard Range RWD,38,6.92,831
+49676,2026,Lucid,Gravity Dream w/21F22R wheels (3R),38,6.92,831
+49677,2026,Lucid,Gravity Dream w/22F23R wheels (3R),38,6.92,831
+51109,2026,Porsche,Cayenne Turbo Coupe Electric w/21in All-Season Tires,38,6.92,831
+50457,2026,Porsche,Taycan 4 Performance Battery,38,6.92,831
+50239,2026,Porsche,Taycan 4S Performance Battery,38,6.92,831
+51113,2026,Porsche,Taycan Turbo S 21in Aero-Design wheel (285/35),38,6.92,831
+49990,2026,Volvo,EX30 Cross Country (18 Inch Wheels),38,6.92,831
+50257,2026,Volvo,EX90 Twin Motor (21 Inch Wheels),38,6.92,831
+50700,2027,Volvo,EX90 Twin Motor (21 Inch Wheels),38,6.92,831
+50259,2026,Volvo,EX90 Twin Motor Performance (21 Inch Wheels),38,6.92,831
+50702,2027,Volvo,EX90 Twin Motor Performance (21 Inch Wheels),38,6.92,831
+49942,2026,BMW,i7 eDrive50 Sedan (21 inch Wheels),39,7.11,853
+50610,2027,BMW,i7 xDrive60 Sedan (21 inch Summer Tires),39,7.11,853
+49947,2026,BMW,i7 xDrive60 Sedan (21 inch Wheels),39,7.11,853
+49625,2026,BMW,iX xDrive60 (22 inch Wheels),39,7.11,853
+49626,2026,BMW,iX xDrive60 (23 inch Wheels),39,7.11,853
+49636,2026,Cadillac,VISTIQ (11 kW Charger),39,7.11,853
+49637,2026,Cadillac,VISTIQ (19 kW Charger),39,7.11,853
+50624,2027,Cadillac,VISTIQ 11kW Charger,39,7.11,853
+50625,2027,Cadillac,VISTIQ 19kW Charger,39,7.11,853
+49647,2026,Dodge,Charger Daytona R/T AWD 305/35ZR20,39,7.11,853
+49648,2026,Dodge,Charger Daytona Scat Pack AWD 305/35ZR20,39,7.11,853
+50631,2027,Dodge,Charger Daytona Scat Pack AWD 305/35ZR20,39,7.11,853
+50210,2026,Jeep,Wagoneer S AWD (Pirelli tire),39,7.11,853
+49680,2026,Mercedes-Benz,EQE 320 4matic,39,7.11,853
+51107,2026,Porsche,Cayenne S Electric,39,7.11,853
+51110,2026,Porsche,Cayenne Turbo Coupe Electric,39,7.11,853
+51112,2026,Porsche,Cayenne Turbo Electric w/21in All-Season Tires,39,7.11,853
+50235,2026,Porsche,Taycan 4 Perf Battery Plus,39,7.11,853
+51056,2027,Porsche,Taycan 4 Perf Battery Plus,39,7.11,853
+50237,2026,Porsche,Taycan 4S Perf Battery Plus,39,7.11,853
+51059,2027,Porsche,Taycan 4S Perf Battery Plus,39,7.11,853
+50240,2026,Porsche,Taycan GTS,39,7.11,853
+51061,2027,Porsche,Taycan GTS,39,7.11,853
+50243,2026,Porsche,Taycan Turbo,39,7.11,853
+51062,2027,Porsche,Taycan Turbo,39,7.11,853
+49694,2026,Rivian,R1T Dual Max (22in),39,7.11,853
+49697,2026,Rivian,R1T Performance Dual Max (22in),39,7.11,853
+50685,2027,Rivian,R1T Premium Long Range (22in),39,7.11,853
+50256,2026,Volvo,EX90 Twin Motor,39,7.11,853
+50699,2027,Volvo,EX90 Twin Motor,39,7.11,853
+50258,2026,Volvo,EX90 Twin Motor Performance,39,7.11,853
+50701,2027,Volvo,EX90 Twin Motor Performance,39,7.11,853
+50184,2026,Audi,RS e-tron GT Performance,40,7.29,875
+50600,2027,Audi,RS e-tron GT Performance,40,7.29,875
+50383,2027,Audi,SQ6 Sportback e-tron (21 inch Tires),40,7.29,875
+50381,2027,Audi,SQ6 e-tron (21 inch Tires),40,7.29,875
+49941,2026,BMW,i7 eDrive50 Sedan (20 inch Wheels),40,7.29,875
+49621,2026,BMW,iX xDrive45 (22 inch Wheels),40,7.29,875
+51022,2027,BMW,iX5 60 xDrive (22 inch Summer Tires),40,7.29,875
+49948,2026,Cadillac,LYRIQ AWD,40,7.29,875
+50615,2027,Cadillac,LYRIQ AWD 19kW Charger,40,7.29,875
+49954,2026,Chevrolet,Blazer EV AWD SS,40,7.29,875
+50627,2027,Chevrolet,Blazer EV AWD SS,40,7.29,875
+49957,2026,Dodge,Charger Daytona R/T AWD 245/55ZR18,40,7.29,875
+50203,2026,Ford,Mustang Mach-E Rally,40,7.29,875
+49663,2026,Hyundai,Ioniq 9 AWD Performance,40,7.29,875
+50389,2027,Hyundai,Ioniq 9 AWD Performance,40,7.29,875
+49667,2026,Kia,EV9 Long Range AWD,40,7.29,875
+51033,2027,Kia,EV9 Long Range AWD,40,7.29,875
+50454,2026,Maserati,Grancabrio Folgore,40,7.29,875
+51100,2026,Maserati,Granturismo Folgore,40,7.29,875
+49690,2026,Mercedes-Benz,EQS 680 4matic Maybach (SUV),40,7.29,875
+51111,2026,Porsche,Cayenne Turbo Electric,40,7.29,875
+49732,2026,Rivian,R1S Dual Large (22in),40,7.29,875
+49719,2026,Rivian,R1S Dual Max (22in),40,7.29,875
+49716,2026,Rivian,R1S Dual Standard (22in),40,7.29,875
+49735,2026,Rivian,R1S Performance Dual Large (22in),40,7.29,875
+49722,2026,Rivian,R1S Performance Dual Max (22in),40,7.29,875
+50670,2027,Rivian,R1S Premium (22in),40,7.29,875
+50673,2027,Rivian,R1S Premium Long Range (22in),40,7.29,875
+49707,2026,Rivian,R1T Dual Large (22in),40,7.29,875
+49691,2026,Rivian,R1T Dual Standard (22in),40,7.29,875
+49710,2026,Rivian,R1T Performance Dual Large (22in),40,7.29,875
+50682,2027,Rivian,R1T Premium (22in),40,7.29,875
+50191,2026,BMW,i4 M60 xDrive Gran Coupe (20 inch Wheels),41,7.47,896
+49946,2026,BMW,i7 xDrive60 Sedan (20 inch Wheels),41,7.47,896
+51021,2027,BMW,iX5 60 xDrive (22 inch All-Season Tires),41,7.47,896
+50027,2026,Cadillac,OPTIQ AWD V SERIES 19 kW charger 15 modes,41,7.47,896
+50621,2027,Cadillac,OPTIQ AWD V SERIES 19kW Charger,41,7.47,896
+49959,2026,Dodge,Charger Daytona R/T AWD 275/40R20,41,7.47,896
+50211,2026,Kia,EV6 AWD GT,41,7.47,896
+50292,2026,Maserati,Grecale Folgore (19 inch wheels),41,7.47,896
+51043,2027,Maserati,Grecale Folgore (19 inch wheels),41,7.47,896
+50455,2026,Maserati,Grecale Folgore (20 inch Wheels),41,7.47,896
+51044,2027,Maserati,Grecale Folgore (20 inch Wheels),41,7.47,896
+49685,2026,Mercedes-Benz,EQE 320 4matic (SUV),41,7.47,896
+50851,2027,Mercedes-Benz,EQE 320 4matic (SUV),41,7.47,896
+50234,2026,Porsche,Taycan 4 Cross Turismo,41,7.47,896
+50241,2026,Porsche,Taycan GTS Sport Turismo,41,7.47,896
+50245,2026,Porsche,Taycan Turbo GT,41,7.47,896
+51063,2027,Porsche,Taycan Turbo GT,41,7.47,896
+49724,2026,Rivian,R1S Dual Large Plus (22in),41,7.47,896
+49726,2026,Rivian,R1S Performance Dual Large Plus (22in),41,7.47,896
+49699,2026,Rivian,R1T Dual Large Plus (22in),41,7.47,896
+49701,2026,Rivian,R1T Performance Dual Large Plus (22in),41,7.47,896
+50859,2027,Rolls-Royce,Spectre (22 inch wheels),41,7.47,896
+50857,2027,Rolls-Royce,Spectre Black Badge (22 inch wheels),41,7.47,896
+49627,2026,BMW,iX M70 (21 inch Wheels),42,7.65,918
+50197,2026,Cadillac,CELESTIQ,42,7.65,918
+49668,2026,Kia,EV9 Long Range AWD GT-Line,42,7.65,918
+51034,2027,Kia,EV9 Long Range AWD GT-Line,42,7.65,918
+49688,2026,Mercedes-Benz,EQS 400 4matic (SUV),42,7.65,918
+50662,2027,Mercedes-Benz,EQS 400 4matic (SUV),42,7.65,918
+49689,2026,Mercedes-Benz,EQS 550 4matic (SUV),42,7.65,918
+50663,2027,Mercedes-Benz,EQS 550 4matic (SUV),42,7.65,918
+50236,2026,Porsche,Taycan 4S Cross Turismo,42,7.65,918
+51058,2027,Porsche,Taycan 4S Cross Turismo,42,7.65,918
+50246,2026,Porsche,Taycan Turbo GT with Weissach Package,42,7.65,918
+50247,2026,Porsche,Taycan Turbo S,42,7.65,918
+51064,2027,Porsche,Taycan Turbo S,42,7.65,918
+49718,2026,Rivian,R1S Dual Max (20in),42,7.65,918
+49721,2026,Rivian,R1S Performance Dual Max (20in),42,7.65,918
+50672,2027,Rivian,R1S Premium Long Range (20in),42,7.65,918
+49693,2026,Rivian,R1T Dual Max (20in),42,7.65,918
+49696,2026,Rivian,R1T Performance Dual Max (20in),42,7.65,918
+50684,2027,Rivian,R1T Premium Long Range (20in),42,7.65,918
+49944,2026,BMW,i7 M70 xDrive Sedan (21 inch Wheels),43,7.83,940
+50616,2027,Cadillac,LYRIQ AWD V SERIES 11kW Charger,43,7.83,940
+50617,2027,Cadillac,LYRIQ AWD V SERIES 19kW Charger,43,7.83,940
+49633,2026,Cadillac,LYRIQ PAWD V SERIES (11 kW Charger),43,7.83,940
+49634,2026,Cadillac,LYRIQ PAWD V SERIES (19 kW Charger),43,7.83,940
+49650,2026,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear A/S,43,7.83,940
+50633,2027,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear A/S,43,7.83,940
+50637,2027,Genesis,GV60 Magma,43,7.83,940
+49965,2026,Hyundai,Ioniq 5 N,43,7.83,940
+49669,2026,Kia,EV9 GT,43,7.83,940
+50244,2026,Porsche,Taycan Turbo Cross Turismo,43,7.83,940
+49720,2026,Rivian,R1S All-Terrain Dual Max (20in),43,7.83,940
+49723,2026,Rivian,R1S All-Terrain Performance  Dual Max (20in),43,7.83,940
+49733,2026,Rivian,R1S Dual Large (20in),43,7.83,940
+49728,2026,Rivian,R1S Dual Large Plus (20in),43,7.83,940
+49717,2026,Rivian,R1S Dual Standard (20in),43,7.83,940
+49736,2026,Rivian,R1S Performance Dual Large (20in),43,7.83,940
+49729,2026,Rivian,R1S Performance Dual Large Plus (20in),43,7.83,940
+50669,2027,Rivian,R1S Premium (20in),43,7.83,940
+50671,2027,Rivian,R1S Premium Long Range (20in AT),43,7.83,940
+49695,2026,Rivian,R1T All-Terrain Dual Max (20in),43,7.83,940
+49698,2026,Rivian,R1T All-Terrain Performance Dual Max (20in),43,7.83,940
+49708,2026,Rivian,R1T Dual Large (20in),43,7.83,940
+49703,2026,Rivian,R1T Dual Large Plus (20in),43,7.83,940
+49692,2026,Rivian,R1T Dual Standard (20in),43,7.83,940
+49711,2026,Rivian,R1T Performance Dual Large (20in),43,7.83,940
+49704,2026,Rivian,R1T Performance Dual Large Plus (20in),43,7.83,940
+50681,2027,Rivian,R1T Premium (20in),43,7.83,940
+50683,2027,Rivian,R1T Premium Long Range (20in AT),43,7.83,940
+50860,2027,Rolls-Royce,Spectre (23 inch Wheels),43,7.83,940
+50858,2027,Rolls-Royce,Spectre Black Badge (23 inch wheels),43,7.83,940
+50039,2026,Tesla,Cybertruck AWD,43,7.83,940
+50460,2026,Tesla,Cybertruck Dual Motor AWD,43,7.83,940
+50249,2026,Tesla,Cybertruck Long Range (20in Cyber wheels),43,7.83,940
+50248,2026,Porsche,Taycan Turbo S Cross Turismo,44,8.02,962
+49734,2026,Rivian,R1S All-Terrain Dual Large (20in),44,8.02,962
+49737,2026,Rivian,R1S All-Terrain Performance Dual Large (20in),44,8.02,962
+50668,2027,Rivian,R1S Premium (20in AT),44,8.02,962
+50676,2027,Rivian,R1S Quad (22in),44,8.02,962
+49740,2026,Rivian,R1S Quad Max (22in),44,8.02,962
+49709,2026,Rivian,R1T All-Terrain Dual Large (20in),44,8.02,962
+49712,2026,Rivian,R1T All-Terrain Performance Dual Large (20in),44,8.02,962
+50680,2027,Rivian,R1T Premium (20in AT),44,8.02,962
+50688,2027,Rivian,R1T Quad (22in),44,8.02,962
+49715,2026,Rivian,R1T Quad Max (22in),44,8.02,962
+49979,2026,Rolls-Royce,Spectre (22 inch Wheels),44,8.02,962
+50373,2027,Vinfast,VF 7 Plus,44,8.02,962
+49943,2026,BMW,i7 M70 xDrive Sedan (20 inch Wheels),45,8.2,984
+49628,2026,BMW,iX M70 (22 inch Wheels),45,8.2,984
+49629,2026,BMW,iX M70 (23 inch Wheels),45,8.2,984
+50632,2027,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear,45,8.2,984
+49686,2026,Mercedes-Benz,AMG EQE 4matic Plus (SUV),45,8.2,984
+50667,2027,Rivian,R1S Performance (22in),45,8.2,984
+49730,2026,Rivian,R1S Tri Max (22in),45,8.2,984
+50679,2027,Rivian,R1T Performance (22in),45,8.2,984
+49705,2026,Rivian,R1T Tri Max (22in),45,8.2,984
+49977,2026,Rolls-Royce,Spectre Black Badge (22 inch Wheels),45,8.2,984
+50639,2027,Vinfast,VF 8 Eco,46,8.38,1006
+50842,2027,Vinfast,VF 8 Plus,46,8.38,1006
+49649,2026,Dodge,Charger Daytona Scat Pack AWD 325/35ZR20 Rear,47,8.56,1028
+50028,2026,Hyundai,Ioniq 5 Robo taxi,47,8.56,1028
+51028,2027,Hyundai,Ioniq 5 Robo taxi,47,8.56,1028
+50449,2026,Jeep,Recon MOAB 4WD,47,8.56,1028
+50293,2026,Maserati,Grecale Folgore (21 inch wheels),47,8.56,1028
+51045,2027,Maserati,Grecale Folgore (21 inch wheels),47,8.56,1028
+49725,2026,Rivian,R1S All-Terrain Dual Large Plus (20in),47,8.56,1028
+49727,2026,Rivian,R1S All-Terrain Performance Dual Large Plus (20in),47,8.56,1028
+50666,2027,Rivian,R1S Performance (20in),47,8.56,1028
+49700,2026,Rivian,R1T All-Terrain Dual Large Plus (20in),47,8.56,1028
+49702,2026,Rivian,R1T All-Terrain Performance Dual Large Plus (20in),47,8.56,1028
+50678,2027,Rivian,R1T Performance (20in),47,8.56,1028
+49638,2026,Chevrolet,"Silverado EV 20-mod battery, 19kW 6-mode charger",48,8.75,1049
+51024,2027,Chevrolet,Silverado EV Ext Range WT (19kW Chgr),48,8.75,1049
+50854,2027,Mercedes-Benz,G 580 with EQ Technology,48,8.75,1049
+50675,2027,Rivian,R1S Quad (22in UHP),48,8.75,1049
+49738,2026,Rivian,R1S Quad Max (22in UHP),48,8.75,1049
+50687,2027,Rivian,R1T Quad (22in UHP),48,8.75,1049
+49713,2026,Rivian,R1T Quad Max (22in UHP),48,8.75,1049
+49980,2026,Rolls-Royce,Spectre (23 inch Wheels),48,8.75,1049
+49978,2026,Rolls-Royce,Spectre Black Badge (23 inch Wheels),48,8.75,1049
+49678,2026,Mercedes-Benz,AMG EQE 4matic Plus,49,8.93,1071
+49643,2026,Chevrolet,"Silverado EV 14-mod battery, 11kW 15-mode charger",50,9.11,1093
+49642,2026,Chevrolet,"Silverado EV 14-mod battery, 11kW 6-mode charger",50,9.11,1093
+49640,2026,Chevrolet,"Silverado EV 20-mod battery, 11kW 15-mode charger",50,9.11,1093
+49639,2026,Chevrolet,"Silverado EV 24-mod battery, 19kW 6-mode charger",50,9.11,1093
+51025,2027,Chevrolet,Silverado EV Max Range WT (19kW Chgr),50,9.11,1093
+51026,2027,Chevrolet,Silverado EV Std Range WT (11kW Chgr),50,9.11,1093
+49660,2026,GMC,"Sierra EV 14-mod battery, 11kW 15-mode charger",50,9.11,1093
+49658,2026,GMC,"Sierra EV 20-mod battery, 11kW 15-mode charger",50,9.11,1093
+49731,2026,Rivian,R1S All-Terrain Tri Max (20in),50,9.11,1093
+50665,2027,Rivian,R1S Performance (20in AT),50,9.11,1093
+50674,2027,Rivian,R1S Quad (20in AT),50,9.11,1093
+49739,2026,Rivian,R1S Quad Max (20in AT),50,9.11,1093
+49706,2026,Rivian,R1T All-Terrain Tri Max (20in),50,9.11,1093
+50677,2027,Rivian,R1T Performance (20in AT),50,9.11,1093
+50686,2027,Rivian,R1T Quad (20in AT),50,9.11,1093
+49714,2026,Rivian,R1T Quad Max (20in AT),50,9.11,1093
+50641,2027,Vinfast,VF 9 Plus,50,9.11,1093
+51023,2027,Chevrolet,Silverado EV Ext Range (11kW Chgr),51,9.29,1115
+51027,2027,GMC,Sierra EV Ext Range (11kW Chgr),51,9.29,1115
+49641,2026,Chevrolet,"Silverado EV 20-mod battery, 19kW 15-mode charger",53,9.66,1159
+49659,2026,GMC,"Sierra EV 20-mod battery, 19kW 15-mode charger",53,9.66,1159
+49687,2026,Mercedes-Benz,G 580 with EQ Technology,54,9.84,1181
