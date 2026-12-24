@@ -1,0 +1,11 @@
+rank,city,state,reports,median_days,slowest_10pct_days,pct_same_or_next_day,pct_within_7_days,pct_within_30_days,pct_still_open,duplicates_removed
+1,New York,NY,106359,0.2,1.7,82.0,99.7,99.9,0.1,4773.0
+2,San Francisco,CA,20047,3.7,8.8,22.7,82.2,99.4,0.0,1484.0
+3,Washington,DC,5604,4.0,25.2,20.6,66.2,93.2,0.0,357.0
+4,Kansas City,MO,4042,5.1,13.3,19.2,69.0,97.6,0.6,8.0
+5,Chicago,IL,52937,10.8,60.6,15.5,38.9,80.9,0.6,0.0
+6,Baltimore,MD,13544,12.9,63.0,13.3,32.1,75.0,0.0,1273.0
+7,Boston,MA,4639,16.7,45.2,3.0,12.5,80.0,3.8,67.0
+8,Baton Rouge,LA,744,31.0,206.0,17.9,30.4,49.2,3.6,0.0
+9,Oakland,CA,17417,79.1,,8.3,20.3,34.6,13.6,3707.0
+10,Pittsburgh,PA,3177,118.8,,8.1,18.8,27.4,35.8,249.0
