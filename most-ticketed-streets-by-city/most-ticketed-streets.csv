@@ -1,29 +1,29 @@
 city,state,rank,street,borough,tickets,pct_of_city_tickets,tickets_per_day
-New York,NY,1,Broadway,Manhattan,72489,1.7,198.6
-New York,NY,2,3rd Ave,Manhattan,49937,1.2,136.8
-New York,NY,3,Madison Ave,Manhattan,42391,1.0,116.1
-New York,NY,4,Lexington Ave,Manhattan,34760,0.8,95.2
-New York,NY,5,2nd Ave,Manhattan,32808,0.8,89.9
-New York,NY,6,1st Ave,Manhattan,30841,0.7,84.5
-New York,NY,7,5th Ave,Manhattan,30553,0.7,83.7
-New York,NY,8,Amsterdam Ave,Manhattan,24938,0.6,68.3
-New York,NY,9,6th Ave,Manhattan,23367,0.5,64.0
-New York,NY,10,Queens Blvd,Queens,22065,0.5,60.5
-New York,NY,11,8th Ave,Manhattan,20202,0.5,55.3
-New York,NY,12,37th Ave,Queens,19632,0.5,53.8
-New York,NY,13,Coney Island Ave,Brooklyn,19538,0.4,53.5
-New York,NY,14,Columbus Ave,Manhattan,19332,0.4,53.0
-New York,NY,15,Jamaica Ave,Queens,18880,0.4,51.7
-New York,NY,16,7th Ave,Manhattan,17538,0.4,48.0
-New York,NY,17,Roosevelt Ave,Queens,17040,0.4,46.7
-New York,NY,18,Ocean Pkwy,Brooklyn,14778,0.3,40.5
-New York,NY,19,Steinway St,Queens,14744,0.3,40.4
-New York,NY,20,Grand Concourse,Bronx,14388,0.3,39.4
-New York,NY,21,10th Ave,Manhattan,14318,0.3,39.2
-New York,NY,22,Park Ave,Manhattan,14083,0.3,38.6
-New York,NY,23,5th Ave,Brooklyn,13705,0.3,37.5
-New York,NY,24,Northern Blvd,Queens,13248,0.3,36.3
-New York,NY,25,White Plains Rd,Bronx,13079,0.3,35.8
+New York,NY,1,Broadway,Manhattan,143907,1.6,394.3
+New York,NY,2,3rd Ave,Manhattan,103606,1.2,283.9
+New York,NY,3,Madison Ave,Manhattan,87351,1.0,239.3
+New York,NY,4,Lexington Ave,Manhattan,70980,0.8,194.5
+New York,NY,5,5th Ave,Manhattan,66481,0.8,182.1
+New York,NY,6,2nd Ave,Manhattan,64003,0.7,175.4
+New York,NY,7,1st Ave,Manhattan,60802,0.7,166.6
+New York,NY,8,Amsterdam Ave,Manhattan,49177,0.6,134.7
+New York,NY,9,6th Ave,Manhattan,47727,0.5,130.8
+New York,NY,10,Queens Blvd,Queens,45157,0.5,123.7
+New York,NY,11,37th Ave,Queens,42589,0.5,116.7
+New York,NY,12,8th Ave,Manhattan,41074,0.5,112.5
+New York,NY,13,Columbus Ave,Manhattan,38844,0.4,106.4
+New York,NY,14,Roosevelt Ave,Queens,37419,0.4,102.5
+New York,NY,15,7th Ave,Manhattan,36474,0.4,99.9
+New York,NY,16,Coney Island Ave,Brooklyn,36134,0.4,99.0
+New York,NY,17,Jamaica Ave,Queens,35801,0.4,98.1
+New York,NY,18,Northern Blvd,Queens,31771,0.4,87.0
+New York,NY,19,10th Ave,Manhattan,31069,0.4,85.1
+New York,NY,20,Steinway St,Queens,29742,0.3,81.5
+New York,NY,21,Park Ave,Manhattan,28411,0.3,77.8
+New York,NY,22,Grand Concourse,Bronx,28225,0.3,77.3
+New York,NY,23,5th Ave,Brooklyn,28144,0.3,77.1
+New York,NY,24,W 39th St,Manhattan,26917,0.3,73.7
+New York,NY,25,White Plains Rd,Bronx,26782,0.3,73.4
 Los Angeles,CA,1,Ventura Blvd,,24005,1.3,65.8
 Los Angeles,CA,2,S Main St,,13063,0.7,35.8
 Los Angeles,CA,3,W 7th St,,11810,0.6,32.4
