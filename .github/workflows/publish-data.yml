@@ -1,0 +1,45 @@
+name: Publish data
+
+# Copies a dataset folder from this repository to Hugging Face and Zenodo.
+# Started by hand or through the API. Never runs on a push or a pull request.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "check, rehearse or publish"
+        required: true
+        default: check
+        type: choice
+        options: [check, rehearse, publish]
+      job:
+        description: "JSON job. See tools/publish.py"
+        required: false
+        default: "{}"
+
+permissions:
+  contents: read
+
+concurrency:
+  group: publish-data
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install --quiet "huggingface_hub>=1.0,<2" "requests>=2.32,<3"
+      - name: Run
+        env:
+          HF_TOKEN: ${{ secrets.HF_TOKEN }}
+          ZENODO_TOKEN: ${{ secrets.ZENODO_TOKEN }}
+          MODE: ${{ inputs.mode }}
+          JOB: ${{ inputs.job }}
+        run: python tools/publish.py
