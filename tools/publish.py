@@ -95,10 +95,21 @@ def hf_run(job, mode):
     if new and not job.get("allow_new"):
         stop(f"new file names on Hugging Face, set allow_new if intended: {new}")
     if mode == "rehearse":
-        api.create_commit(rid, repo_type="dataset", commit_message="Verify data files",
-                          operations=[CommitOperationAdd("README.md", open(
-                              hf_hub_download(rid, "README.md", repo_type="dataset"), "rb").read())])
-        print("Hugging Face: write access works, content unchanged")
+        # A real write on a short-lived branch, which is removed again. The public files stay as they are.
+        api.create_branch(rid, repo_type="dataset", branch="write-test", exist_ok=True)
+        try:
+            n = next(iter(files))
+            b = files[n] + b"\n"
+            c = api.create_commit(rid, repo_type="dataset", revision="write-test", commit_message="Write test",
+                                  operations=[CommitOperationAdd(n, b)])
+            got = open(hf_hub_download(rid, n, repo_type="dataset", revision=c.oid), "rb").read()
+            if c.oid == before.sha or md5(got) != md5(b):
+                stop("Hugging Face write test failed")
+        finally:
+            api.delete_branch(rid, repo_type="dataset", branch="write-test")
+        if api.dataset_info(rid).sha != before.sha:
+            stop("Hugging Face main branch changed during the test")
+        print("Hugging Face: real upload written, read back and removed; public files unchanged")
         return
     api.create_commit(rid, repo_type="dataset", commit_message=job.get("summary") or "Update data",
                       operations=[CommitOperationAdd(n, b) for n, b in files.items()])
@@ -113,7 +124,7 @@ def hf_run(job, mode):
 # ---------- Zenodo ----------
 def zen(method, path, ok=(200, 201, 202, 204), **kw):
     h = {"Authorization": "Bearer " + os.environ["ZENODO_TOKEN"].strip(),
-         "Accept": "application/vnd.inveniordm.v1+json"}
+         "Accept": "application/json" if "/files" in path else "application/vnd.inveniordm.v1+json"}
     h.update(kw.pop("headers", {}))
     for i in range(4):
         r = requests.request(method, ZEN + path, headers=h, timeout=120, **kw)
