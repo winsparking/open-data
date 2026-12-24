@@ -1,0 +1,5 @@
+group,tickets,hearings_decided,dismissed,reduced,guilty,pct_dismissed,pct_reduced,pct_of_tickets_fought
+Commercial plates,1511754,952484,83386,695003,174095,8.8,73.0,63.0
+Passenger plates,13172928,1194473,290920,61945,841608,24.4,5.2,9.1
+"Passenger plates, camera tickets",5964390,208798,35450,7667,165681,17.0,3.7,3.5
+"Passenger plates, tickets written by a person",7208538,985675,255470,54278,675927,25.9,5.5,13.7
