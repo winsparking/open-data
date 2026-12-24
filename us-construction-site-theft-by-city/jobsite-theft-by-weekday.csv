@@ -1,0 +1,64 @@
+city,state,weekday,jobsite_thefts
+Atlanta,GA,Monday,40
+Atlanta,GA,Tuesday,26
+Atlanta,GA,Wednesday,30
+Atlanta,GA,Thursday,24
+Atlanta,GA,Friday,45
+Atlanta,GA,Saturday,27
+Atlanta,GA,Sunday,16
+Austin,TX,Monday,48
+Austin,TX,Tuesday,36
+Austin,TX,Wednesday,55
+Austin,TX,Thursday,52
+Austin,TX,Friday,55
+Austin,TX,Saturday,43
+Austin,TX,Sunday,43
+Baltimore,MD,Monday,11
+Baltimore,MD,Tuesday,7
+Baltimore,MD,Wednesday,11
+Baltimore,MD,Thursday,11
+Baltimore,MD,Friday,18
+Baltimore,MD,Saturday,6
+Baltimore,MD,Sunday,2
+Charlotte,NC,Monday,122
+Charlotte,NC,Tuesday,106
+Charlotte,NC,Wednesday,93
+Charlotte,NC,Thursday,104
+Charlotte,NC,Friday,198
+Charlotte,NC,Saturday,87
+Charlotte,NC,Sunday,36
+Chicago,IL,Monday,17
+Chicago,IL,Tuesday,14
+Chicago,IL,Wednesday,15
+Chicago,IL,Thursday,16
+Chicago,IL,Friday,21
+Chicago,IL,Saturday,14
+Chicago,IL,Sunday,5
+Dallas,TX,Monday,43
+Dallas,TX,Tuesday,70
+Dallas,TX,Wednesday,62
+Dallas,TX,Thursday,56
+Dallas,TX,Friday,70
+Dallas,TX,Saturday,44
+Dallas,TX,Sunday,28
+Nashville,TN,Monday,45
+Nashville,TN,Tuesday,21
+Nashville,TN,Wednesday,27
+Nashville,TN,Thursday,29
+Nashville,TN,Friday,62
+Nashville,TN,Saturday,35
+Nashville,TN,Sunday,19
+New York,NY,Monday,52
+New York,NY,Tuesday,42
+New York,NY,Wednesday,50
+New York,NY,Thursday,47
+New York,NY,Friday,81
+New York,NY,Saturday,43
+New York,NY,Sunday,43
+Phoenix,AZ,Monday,22
+Phoenix,AZ,Tuesday,20
+Phoenix,AZ,Wednesday,15
+Phoenix,AZ,Thursday,18
+Phoenix,AZ,Friday,39
+Phoenix,AZ,Saturday,13
+Phoenix,AZ,Sunday,9

@@ -1,0 +1,193 @@
+city,state,hour,jobsite_thefts,hour_label
+Atlanta,GA,0,10,12 AM
+Atlanta,GA,1,7,1 AM
+Atlanta,GA,2,4,2 AM
+Atlanta,GA,3,6,3 AM
+Atlanta,GA,4,2,4 AM
+Atlanta,GA,5,5,5 AM
+Atlanta,GA,6,8,6 AM
+Atlanta,GA,7,4,7 AM
+Atlanta,GA,8,5,8 AM
+Atlanta,GA,9,3,9 AM
+Atlanta,GA,10,12,10 AM
+Atlanta,GA,11,11,11 AM
+Atlanta,GA,12,21,12 PM
+Atlanta,GA,13,17,1 PM
+Atlanta,GA,14,10,2 PM
+Atlanta,GA,15,12,3 PM
+Atlanta,GA,16,12,4 PM
+Atlanta,GA,17,22,5 PM
+Atlanta,GA,18,13,6 PM
+Atlanta,GA,19,6,7 PM
+Atlanta,GA,20,3,8 PM
+Atlanta,GA,21,5,9 PM
+Atlanta,GA,22,7,10 PM
+Atlanta,GA,23,3,11 PM
+Austin,TX,0,5,12 AM
+Austin,TX,1,15,1 AM
+Austin,TX,2,10,2 AM
+Austin,TX,3,8,3 AM
+Austin,TX,4,5,4 AM
+Austin,TX,5,8,5 AM
+Austin,TX,6,10,6 AM
+Austin,TX,7,5,7 AM
+Austin,TX,8,10,8 AM
+Austin,TX,9,9,9 AM
+Austin,TX,10,8,10 AM
+Austin,TX,11,8,11 AM
+Austin,TX,12,29,12 PM
+Austin,TX,13,10,1 PM
+Austin,TX,14,10,2 PM
+Austin,TX,15,15,3 PM
+Austin,TX,16,12,4 PM
+Austin,TX,17,40,5 PM
+Austin,TX,18,26,6 PM
+Austin,TX,19,17,7 PM
+Austin,TX,20,8,8 PM
+Austin,TX,21,8,9 PM
+Austin,TX,22,9,10 PM
+Austin,TX,23,9,11 PM
+Baltimore,MD,0,5,12 AM
+Baltimore,MD,1,0,1 AM
+Baltimore,MD,2,3,2 AM
+Baltimore,MD,3,3,3 AM
+Baltimore,MD,4,0,4 AM
+Baltimore,MD,5,3,5 AM
+Baltimore,MD,6,2,6 AM
+Baltimore,MD,7,5,7 AM
+Baltimore,MD,8,3,8 AM
+Baltimore,MD,9,2,9 AM
+Baltimore,MD,10,2,10 AM
+Baltimore,MD,11,1,11 AM
+Baltimore,MD,12,2,12 PM
+Baltimore,MD,13,1,1 PM
+Baltimore,MD,14,4,2 PM
+Baltimore,MD,15,8,3 PM
+Baltimore,MD,16,7,4 PM
+Baltimore,MD,17,5,5 PM
+Baltimore,MD,18,3,6 PM
+Baltimore,MD,19,1,7 PM
+Baltimore,MD,20,1,8 PM
+Baltimore,MD,21,1,9 PM
+Baltimore,MD,22,2,10 PM
+Baltimore,MD,23,2,11 PM
+Chicago,IL,0,5,12 AM
+Chicago,IL,1,2,1 AM
+Chicago,IL,2,1,2 AM
+Chicago,IL,3,4,3 AM
+Chicago,IL,4,1,4 AM
+Chicago,IL,5,2,5 AM
+Chicago,IL,6,3,6 AM
+Chicago,IL,7,2,7 AM
+Chicago,IL,8,1,8 AM
+Chicago,IL,9,1,9 AM
+Chicago,IL,10,9,10 AM
+Chicago,IL,11,4,11 AM
+Chicago,IL,12,5,12 PM
+Chicago,IL,13,4,1 PM
+Chicago,IL,14,8,2 PM
+Chicago,IL,15,15,3 PM
+Chicago,IL,16,7,4 PM
+Chicago,IL,17,10,5 PM
+Chicago,IL,18,3,6 PM
+Chicago,IL,19,2,7 PM
+Chicago,IL,20,1,8 PM
+Chicago,IL,21,3,9 PM
+Chicago,IL,22,7,10 PM
+Chicago,IL,23,2,11 PM
+Dallas,TX,0,16,12 AM
+Dallas,TX,1,13,1 AM
+Dallas,TX,2,8,2 AM
+Dallas,TX,3,11,3 AM
+Dallas,TX,4,4,4 AM
+Dallas,TX,5,5,5 AM
+Dallas,TX,6,11,6 AM
+Dallas,TX,7,16,7 AM
+Dallas,TX,8,10,8 AM
+Dallas,TX,9,16,9 AM
+Dallas,TX,10,13,10 AM
+Dallas,TX,11,5,11 AM
+Dallas,TX,12,29,12 PM
+Dallas,TX,13,19,1 PM
+Dallas,TX,14,13,2 PM
+Dallas,TX,15,20,3 PM
+Dallas,TX,16,24,4 PM
+Dallas,TX,17,43,5 PM
+Dallas,TX,18,38,6 PM
+Dallas,TX,19,21,7 PM
+Dallas,TX,20,11,8 PM
+Dallas,TX,21,9,9 PM
+Dallas,TX,22,12,10 PM
+Dallas,TX,23,6,11 PM
+Nashville,TN,0,15,12 AM
+Nashville,TN,1,5,1 AM
+Nashville,TN,2,2,2 AM
+Nashville,TN,3,5,3 AM
+Nashville,TN,4,5,4 AM
+Nashville,TN,5,2,5 AM
+Nashville,TN,6,9,6 AM
+Nashville,TN,7,5,7 AM
+Nashville,TN,8,11,8 AM
+Nashville,TN,9,2,9 AM
+Nashville,TN,10,7,10 AM
+Nashville,TN,11,4,11 AM
+Nashville,TN,12,14,12 PM
+Nashville,TN,13,6,1 PM
+Nashville,TN,14,12,2 PM
+Nashville,TN,15,17,3 PM
+Nashville,TN,16,26,4 PM
+Nashville,TN,17,42,5 PM
+Nashville,TN,18,25,6 PM
+Nashville,TN,19,7,7 PM
+Nashville,TN,20,6,8 PM
+Nashville,TN,21,3,9 PM
+Nashville,TN,22,4,10 PM
+Nashville,TN,23,4,11 PM
+New York,NY,0,17,12 AM
+New York,NY,1,17,1 AM
+New York,NY,2,20,2 AM
+New York,NY,3,17,3 AM
+New York,NY,4,24,4 AM
+New York,NY,5,14,5 AM
+New York,NY,6,4,6 AM
+New York,NY,7,9,7 AM
+New York,NY,8,9,8 AM
+New York,NY,9,4,9 AM
+New York,NY,10,14,10 AM
+New York,NY,11,6,11 AM
+New York,NY,12,4,12 PM
+New York,NY,13,14,1 PM
+New York,NY,14,11,2 PM
+New York,NY,15,53,3 PM
+New York,NY,16,37,4 PM
+New York,NY,17,26,5 PM
+New York,NY,18,13,6 PM
+New York,NY,19,5,7 PM
+New York,NY,20,8,8 PM
+New York,NY,21,4,9 PM
+New York,NY,22,9,10 PM
+New York,NY,23,19,11 PM
+Phoenix,AZ,0,1,12 AM
+Phoenix,AZ,1,3,1 AM
+Phoenix,AZ,2,4,2 AM
+Phoenix,AZ,3,1,3 AM
+Phoenix,AZ,4,3,4 AM
+Phoenix,AZ,5,2,5 AM
+Phoenix,AZ,6,2,6 AM
+Phoenix,AZ,7,6,7 AM
+Phoenix,AZ,8,4,8 AM
+Phoenix,AZ,9,6,9 AM
+Phoenix,AZ,10,2,10 AM
+Phoenix,AZ,11,3,11 AM
+Phoenix,AZ,12,3,12 PM
+Phoenix,AZ,13,5,1 PM
+Phoenix,AZ,14,12,2 PM
+Phoenix,AZ,15,16,3 PM
+Phoenix,AZ,16,13,4 PM
+Phoenix,AZ,17,12,5 PM
+Phoenix,AZ,18,4,6 PM
+Phoenix,AZ,19,4,7 PM
+Phoenix,AZ,20,2,8 PM
+Phoenix,AZ,21,2,9 PM
+Phoenix,AZ,22,4,10 PM
+Phoenix,AZ,23,4,11 PM

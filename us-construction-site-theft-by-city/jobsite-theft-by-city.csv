@@ -1,0 +1,10 @@
+city,state,population_2025,jobsite_thefts,per_100k_people,break_ins,thefts,thefts_from_vehicles,stolen_vehicles,pct_6pm_to_6am,pct_weekend,peak_month
+Charlotte,NC,964784,746,77.3,287,391,56,12,,16,May
+Dallas,TX,1329491,373,28.1,55,292,21,5,41,19,May
+New York,NY,8584629,358,4.2,273,84,0,1,47,24,August
+Austin,TX,1002632,332,33.1,160,142,22,8,44,26,August
+Nashville,TN,721074,238,33.0,16,193,17,12,35,23,February
+Atlanta,GA,529110,208,39.3,41,106,56,5,34,21,October
+Phoenix,AZ,1665481,136,8.2,27,103,0,6,29,16,March
+Chicago,IL,2731585,102,3.7,42,56,3,1,32,19,October
+Baltimore,MD,569997,66,11.6,25,32,7,2,36,12,November

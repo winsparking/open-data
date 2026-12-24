@@ -1,0 +1,109 @@
+city,state,month,jobsite_thefts
+Atlanta,GA,1,9
+Atlanta,GA,2,13
+Atlanta,GA,3,16
+Atlanta,GA,4,16
+Atlanta,GA,5,16
+Atlanta,GA,6,14
+Atlanta,GA,7,18
+Atlanta,GA,8,22
+Atlanta,GA,9,22
+Atlanta,GA,10,25
+Atlanta,GA,11,17
+Atlanta,GA,12,20
+Austin,TX,1,24
+Austin,TX,2,22
+Austin,TX,3,21
+Austin,TX,4,27
+Austin,TX,5,29
+Austin,TX,6,23
+Austin,TX,7,26
+Austin,TX,8,43
+Austin,TX,9,34
+Austin,TX,10,34
+Austin,TX,11,32
+Austin,TX,12,17
+Baltimore,MD,1,5
+Baltimore,MD,2,7
+Baltimore,MD,3,5
+Baltimore,MD,4,3
+Baltimore,MD,5,7
+Baltimore,MD,6,5
+Baltimore,MD,7,7
+Baltimore,MD,8,5
+Baltimore,MD,9,7
+Baltimore,MD,10,6
+Baltimore,MD,11,7
+Baltimore,MD,12,2
+Charlotte,NC,1,80
+Charlotte,NC,2,48
+Charlotte,NC,3,65
+Charlotte,NC,4,57
+Charlotte,NC,5,88
+Charlotte,NC,6,45
+Charlotte,NC,7,39
+Charlotte,NC,8,59
+Charlotte,NC,9,60
+Charlotte,NC,10,76
+Charlotte,NC,11,65
+Charlotte,NC,12,64
+Chicago,IL,1,9
+Chicago,IL,2,5
+Chicago,IL,3,6
+Chicago,IL,4,6
+Chicago,IL,5,11
+Chicago,IL,6,7
+Chicago,IL,7,11
+Chicago,IL,8,9
+Chicago,IL,9,8
+Chicago,IL,10,13
+Chicago,IL,11,11
+Chicago,IL,12,6
+Dallas,TX,1,32
+Dallas,TX,2,25
+Dallas,TX,3,34
+Dallas,TX,4,34
+Dallas,TX,5,44
+Dallas,TX,6,40
+Dallas,TX,7,23
+Dallas,TX,8,23
+Dallas,TX,9,31
+Dallas,TX,10,27
+Dallas,TX,11,32
+Dallas,TX,12,28
+Nashville,TN,1,21
+Nashville,TN,2,27
+Nashville,TN,3,25
+Nashville,TN,4,17
+Nashville,TN,5,14
+Nashville,TN,6,14
+Nashville,TN,7,15
+Nashville,TN,8,21
+Nashville,TN,9,20
+Nashville,TN,10,22
+Nashville,TN,11,22
+Nashville,TN,12,20
+New York,NY,1,26
+New York,NY,2,33
+New York,NY,3,29
+New York,NY,4,26
+New York,NY,5,30
+New York,NY,6,31
+New York,NY,7,26
+New York,NY,8,44
+New York,NY,9,26
+New York,NY,10,24
+New York,NY,11,43
+New York,NY,12,20
+Phoenix,AZ,1,18
+Phoenix,AZ,2,14
+Phoenix,AZ,3,23
+Phoenix,AZ,4,16
+Phoenix,AZ,5,15
+Phoenix,AZ,6,18
+Phoenix,AZ,7,19
+Phoenix,AZ,8,12
+Phoenix,AZ,9,1
+Phoenix,AZ,10,0
+Phoenix,AZ,11,0
+Phoenix,AZ,12,0
