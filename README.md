@@ -6,6 +6,9 @@ Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https:
 
 | Dataset | The question | One finding |
 |---|---|---|
+| [nyc-parking-ticket-dismissal-rates](nyc-parking-ticket-dismissal-rates) | Do NYC parking tickets get dismissed? | 24% of passenger-car tickets that went to a hearing were thrown out |
+| [most-ticketed-streets-by-city](most-ticketed-streets-by-city) | Which streets get the most parking tickets? | Broadway in Manhattan got 72,489 tickets in 2025, or 199 a day |
+| [parking-lot-hit-and-runs](parking-lot-hit-and-runs) | How often do drivers leave after a parking lot crash? | 48% of the time in Chicago when a parked car is hit, 76% in Denver |
 | [us-rest-area-overnight-parking-rules](us-rest-area-overnight-parking-rules) | Can you sleep in your car at a rest area? | You can park overnight in 15 states. 8 ban it |
 | [us-holiday-parking-tickets](us-holiday-parking-tickets) | Do they ticket on Christmas, Thanksgiving or Sundays? | New York City wrote 4,386 tickets on Christmas Day 2025. Cambridge wrote 0 |
 | [us-parking-ticket-fines-by-city](us-parking-ticket-fines-by-city) | What does a parking ticket cost? | An expired meter costs $108 in downtown San Francisco and $15 in Jacksonville |
@@ -21,6 +24,9 @@ Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https:
 
 | Dataset | The question | One finding |
 |---|---|---|
+| [us-ev-home-charging-cost-by-state](us-ev-home-charging-cost-by-state) | What does it cost to charge an EV at home? | $5.47 for 100 miles at the U.S. average, $3.80 in North Dakota, $14.09 in Hawaii |
+| [tesla-supercharger-build-times](tesla-supercharger-build-times) | How long does it take to build a Supercharger? | 109 days for the middle U.S. site that opened in 2026 |
+| [food-and-coffee-near-ev-fast-chargers](food-and-coffee-near-ev-fast-chargers) | Can you get food while you charge? | 91% of fast chargers have food within a 5-minute walk. 689 have nothing |
 | [tesla-superchargers-open-to-non-tesla](tesla-superchargers-open-to-non-tesla) | Which Tesla Superchargers can other EVs use? | 72.7% of U.S. locations are open to other brands |
 | [us-national-park-ev-charging](us-national-park-ev-charging) | Which national parks have EV charging? | 42 of the 63 national parks have no public charging listed |
 | [us-public-ev-charging-stations](us-public-ev-charging-stations) | Where is every public charger? | 85,803 station records |
@@ -38,6 +44,9 @@ Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https:
 
 | Dataset | The question | One finding |
 |---|---|---|
+| [us-building-permits-by-county](us-building-permits-by-county) | Where is America building homes? | Los Angeles County leads with 27,203 homes permitted, January to November 2026 |
+| [us-construction-site-theft-by-city](us-construction-site-theft-by-city) | When does construction site theft happen? | 35% of jobsite thefts begin between 3 PM and 7 PM |
+| [us-construction-weather-days-by-city](us-construction-weather-days-by-city) | How many rain days should a schedule allow? | Seattle gets 94 rain days a year. Las Vegas gets 11 |
 | [us-freeze-dates-by-zip](us-freeze-dates-by-zip) | When is the first freeze in my ZIP code? | Chicago usually freezes by November 5 |
 | [us-concrete-pouring-calendar](us-concrete-pouring-calendar) | When can you pour concrete in your city? | Denver gets 151 cold-free days, May 7 to October 4 |
 | [us-data-center-construction-projects](us-data-center-construction-projects) | Where are data centers being built? | 77 projects in 29 states with 43,403 MW planned |
@@ -48,6 +57,9 @@ Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https:
 
 | Dataset | The question | One finding |
 |---|---|---|
+| [us-robotaxi-crash-reports](us-robotaxi-crash-reports) | How many robotaxi crashes have been reported? | 1,946 since June 2025. The robotaxi was stopped in 51% of them |
+| [us-snow-plow-days-by-city](us-snow-plow-days-by-city) | How many days a year does it snow enough to plow? | Syracuse gets 20.5 days with 2 inches or more |
+| [us-abandoned-car-response-times](us-abandoned-car-response-times) | How long until the city deals with an abandoned car? | 5 hours in New York, 11 days in Chicago, 119 in Pittsburgh |
 | [us-car-break-ins-and-thefts-by-city](us-car-break-ins-and-thefts-by-city) | When and where do car break-ins happen? | 6 PM to midnight holds 36% of break-ins |
 | [us-pothole-repair-times](us-pothole-repair-times) | How long does a city take to close a pothole report? | 1 day in Austin, 9 in Chicago, 350 in Oakland |
 | [commercial-vehicle-overnight-street-parking-rules](commercial-vehicle-overnight-street-parking-rules) | Can you park a work truck on the street overnight? | Weight, size and time limits in 15 cities |
