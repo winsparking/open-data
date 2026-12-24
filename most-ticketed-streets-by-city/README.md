@@ -1,6 +1,6 @@
 # The Most Ticketed Streets in 7 U.S. Cities
 
-The 25 streets that got the most parking tickets in each of seven cities in 2025, and the 25 worst blocks in six of them. Based on 12.7 million tickets. Published by [Park Graph](https://parkgraph.com). Version 2, checked December 24, 2026.
+The 25 streets that got the most parking tickets in each of seven cities in 2025, and the 25 worst blocks in six of them. Based on 12.7 million tickets. Published by [Park Graph](https://parkgraph.com). Version 3, checked December 24, 2026.
 
 Charts, full tables and answers: [parkgraph.com/data/most-ticketed-streets](https://parkgraph.com/data/most-ticketed-streets)
 
@@ -21,7 +21,7 @@ Charts, full tables and answers: [parkgraph.com/data/most-ticketed-streets](http
 | San Francisco, CA | Mission St | 37,406 | 102 | 1,358,017 |
 | Baltimore, MD | Charles St | 12,328 | 34 | 304,497 |
 | Cambridge, MA | Massachusetts Ave | 29,658 | 81 | 282,478 |
-| Syracuse, NY | Walnut Pl | 1,706 | 5 | 31,068 |
+| Syracuse, NY | Walnut Pl | 3,170 | 9 | 62,058 |
 | Everett, WA | Colby Ave | 1,726 | 5 | 12,524 |
 
 ## Top 10 in New York City
@@ -62,10 +62,11 @@ We counted every 2025 parking ticket in the open data of seven cities and groupe
 
 ## Limits
 
-Long streets collect more tickets than short ones, so use the block list to compare places of the same size. Some tickets have no usable address. They are left out of the street lists but stay in the city totals. New York block counts are not included because many tickets there have no house number.
+Long streets collect more tickets than short ones, so use the block list to compare places of the same size. Some tickets have no usable address. They are left out of the street lists but stay in the city totals. In Syracuse that includes tickets written in city lots and parks. New York block counts are not included because many tickets there have no house number.
 
 ## Changes
 
+- **Version 3, December 24, 2026:** corrected Syracuse. Earlier versions read only about half of the city's records. The other six cities did not change.
 - **Version 2, December 24, 2026:** corrected New York. Version 1 counted only January to June 2025 there and linked to the wrong city file. The other six cities did not change.
 
 ## Sources
