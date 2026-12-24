@@ -1,0 +1,92 @@
+city,state,crashes,with_injury,in_parking_lots,robotaxi_stopped,companies
+San Francisco,CA,469,36,5,317,"Waymo, Zoox"
+Los Angeles,CA,318,54,14,183,Waymo
+Austin,TX,262,24,45,126,"Waymo, Tesla, Avride, Zoox"
+Phoenix,AZ,127,11,25,64,"Waymo, Zoox"
+Atlanta,GA,104,16,4,56,"Waymo, May Mobility"
+Dallas,TX,91,11,10,24,"Avride, Waymo, Tesla"
+Las Vegas,NV,59,6,6,26,"Zoox, Motional, Waymo"
+Tempe,AZ,58,7,15,24,Waymo
+Miami,FL,48,1,6,22,"Waymo, Zoox"
+Scottsdale,AZ,33,5,5,13,Waymo
+Houston,TX,31,2,7,7,"Waymo, Nuro, Tesla, Bot Auto"
+Santa Monica,CA,26,5,3,14,"Waymo, Zoox"
+Inglewood,CA,18,4,0,10,Waymo
+Nashville,TN,17,1,1,12,Waymo
+Orlando,FL,17,1,5,9,"Waymo, MOIA (Volkswagen)"
+Beverly Hills,CA,15,2,1,5,"Waymo, MOIA (Volkswagen)"
+Mountain View,CA,15,1,1,9,"Waymo, Nuro"
+West Hollywood,CA,13,1,1,9,Waymo
+Culver City,CA,12,0,0,6,"Waymo, Zoox"
+Palo Alto,CA,11,1,0,8,Waymo
+Redwood City,CA,10,0,1,3,Waymo
+South San Francisco,CA,10,0,1,7,Waymo
+Arlington,TX,9,0,0,2,May Mobility
+Mesa,AZ,9,0,1,2,Waymo
+San Diego,CA,8,1,3,3,Waymo
+Denver,CO,8,1,0,1,Waymo
+Daly City,CA,7,0,1,2,Waymo
+San Mateo,CA,7,0,1,3,"Waymo, Zoox"
+Washington,DC,7,2,0,1,"Waymo, Beep"
+Philadelphia,PA,7,1,0,1,Waymo
+Sunnyvale,CA,6,1,2,1,"Waymo, Nuro"
+Miami Beach,FL,6,1,0,4,Waymo
+San Jose,CA,6,0,0,4,"Waymo, WeRide Corp"
+Chandler,AZ,5,0,3,0,Waymo
+Venice,CA,5,1,0,3,Waymo
+San Antonio,TX,5,0,0,2,Waymo
+Santa Clara,CA,5,1,0,2,"Nuro, Waymo"
+Jacksonville,FL,4,0,0,0,"Beep, Oxbotica"
+New Orleans,LA,4,2,0,0,Waymo
+Tampa,FL,4,0,1,2,"Waymo, Tesla"
+Paradise,NV,3,1,0,3,"Zoox, Hyundai Motor America"
+San Bruno,CA,3,0,0,0,Waymo
+Gilbert,AZ,2,0,0,0,Waymo
+Brisbane,CA,2,0,0,1,Waymo
+Aledo,TX,2,0,0,0,Aurora
+Marina del Rey,CA,2,0,1,1,Waymo
+Paradise Valley,AZ,2,0,0,0,Waymo
+Peoria,AZ,2,0,0,0,Gatik
+Peachtree Corners,GA,2,1,0,0,May Mobility
+San Carlos,CA,2,0,0,0,Waymo
+Sacramento,CA,2,0,0,0,Waymo
+Spring Valley,NV,2,1,0,0,Zoox
+Minneapolis,MN,2,0,1,1,Waymo
+Menlo Park,CA,2,0,0,1,Waymo
+Detroit,MI,2,0,0,0,Waymo
+Burlingame,CA,2,0,0,0,Waymo
+Buda,TX,1,0,0,0,PlusAI
+Carson,CA,1,0,0,0,Waymo
+Charlotte,NC,1,1,0,1,Waymo
+Fort Worth,TX,1,0,0,0,"TORC Robotics, Inc."
+Fairfield,TX,1,1,0,0,Waabi
+Emeryville,CA,1,1,0,0,Waymo
+El Paso,TX,1,0,0,0,Aurora
+Edgewood,NM,1,0,0,0,Stack AV
+Eden Prairie,MN,1,0,0,0,May Mobility
+Del Valle,TX,1,0,0,0,Waymo
+Deming,NM,1,0,0,0,Aurora
+Crestview,FL,1,0,0,0,Stack AV
+Cupertino,CA,1,0,0,0,Waymo
+Decatur,GA,1,0,0,1,Waymo
+Harbor City,CA,1,0,0,0,Waymo
+Las Cruces,NM,1,1,0,0,Aurora
+Lowell,AR,1,0,0,0,Gatik
+Grand Rapids,MN,1,0,0,0,May Mobility
+Guadalupe,AZ,1,0,0,0,Waymo
+Pacifica,CA,1,0,0,0,Waymo
+Not stated,TX,1,0,0,0,PlusAI
+Montebello,CA,1,0,0,1,Waymo
+Mount Pleasant,PA,1,0,0,0,Stack AV
+Midland,TX,1,0,0,0,Aurora
+Kingwood,TX,1,0,0,0,Aurora
+Lennox,CA,1,0,0,1,Waymo
+Glendale,AZ,1,0,0,0,Gatik
+Hutchins,TX,1,0,0,0,Waabi
+Saint Paul,MN,1,0,0,1,Waymo
+Pittsburgh,PA,1,0,0,0,Motional
+Red Oak,TX,1,0,0,0,Waabi
+Riverside,CA,1,1,0,0,"Ohmio, Inc."
+Sheffield,TX,1,0,0,0,Aurora
+Strawn,TX,1,0,0,0,Aurora
+Winchester,NV,1,0,0,1,Zoox
