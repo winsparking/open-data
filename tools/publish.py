@@ -27,6 +27,7 @@ import requests
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OWNER = "winsparking"
 ZEN = os.environ.get("ZENODO_URL", "https://zenodo.org")
+WAIT = int(os.environ.get("ZENODO_WAIT", "8"))
 MIN_DAYS = 25  # shortest gap between two Zenodo versions of one record
 
 
@@ -122,13 +123,13 @@ def hf_run(job, mode):
 
 
 # ---------- Zenodo ----------
-def zen(method, path, ok=(200, 201, 202, 204), **kw):
+def zen(method, path, ok=(200, 201, 202, 204), tries=4, **kw):
     h = {"Authorization": "Bearer " + os.environ["ZENODO_TOKEN"].strip(),
          "Accept": "application/json" if "/files" in path else "application/vnd.inveniordm.v1+json"}
     h.update(kw.pop("headers", {}))
-    for i in range(4):
+    for i in range(tries):
         r = requests.request(method, ZEN + path, headers=h, timeout=120, **kw)
-        if r.status_code not in (429, 502, 503, 504) or method == "POST":
+        if r.status_code not in (429, 502, 503, 504) or method == "POST" or i == tries - 1:
             break
         time.sleep(15 * (i + 1))
     if r.status_code not in ok:
@@ -162,6 +163,29 @@ def zen_check():
     return True
 
 
+def zen_upload(new, k, b):
+    """Upload one file. If Zenodo drops a step, clear the half-made file and start it again."""
+    base, last = f"/api/records/{new}/draft/files", None
+    for i in range(5):
+        try:
+            if i:
+                zen("DELETE", f"{base}/{k}", ok=(200, 204, 400, 404))
+            zen("POST", base, json=[{"key": k}])
+            zen("PUT", f"{base}/{k}/content", tries=1, data=b,
+                headers={"Content-Type": "application/octet-stream"})
+            zen("POST", f"{base}/{k}/commit")
+            got = {f["key"]: (f.get("checksum") or "").split(":")[-1]
+                   for f in zen("GET", base).json()["entries"]}
+            if got.get(k) == md5(b):
+                return
+            last = RuntimeError(f"Zenodo copy differs: {k}")
+        except (RuntimeError, requests.RequestException) as e:
+            last = e
+        print(f"Zenodo: {k} did not go through, trying again ({i + 1})")
+        time.sleep(WAIT * (i + 1))
+    raise last
+
+
 def zen_run(job, mode):
     rec = str(job["record"])
     if not rec.isdigit():
@@ -185,11 +209,8 @@ def zen_run(job, mode):
             raise RuntimeError("expected a draft")
         for f in zen("GET", f"/api/records/{new}/draft/files").json().get("entries", []):
             zen("DELETE", f"/api/records/{new}/draft/files/{f['key']}")
-        zen("POST", f"/api/records/{new}/draft/files", json=[{"key": k} for k in files])
         for k, b in files.items():
-            zen("PUT", f"/api/records/{new}/draft/files/{k}/content", data=b,
-                headers={"Content-Type": "application/octet-stream"})
-            zen("POST", f"/api/records/{new}/draft/files/{k}/commit")
+            zen_upload(new, k, b)
         m = dict(old["metadata"])
         m["publication_date"] = job.get("date") or dt.date.today().isoformat()
         m["version"] = job["version"]
@@ -212,7 +233,11 @@ def zen_run(job, mode):
         if got != {k: md5(v) for k, v in files.items()}:
             raise RuntimeError("Zenodo copy differs from this repository")
         if mode == "publish":
-            zen("POST", f"/api/records/{new}/draft/actions/publish")
+            try:
+                zen("POST", f"/api/records/{new}/draft/actions/publish")
+            except (RuntimeError, requests.RequestException):
+                time.sleep(20)  # the answer can get lost although the version went out
+                zen("GET", f"/api/records/{new}")
             done = True
             print(f"Zenodo: version {job['version']} published and verified, {ZEN}/records/{new}")
         else:
