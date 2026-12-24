@@ -2,6 +2,25 @@
 
 Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https://chargingnear.me), [JOLT](https://joltrents.com) and [Wins Parking](https://winsparking.com). Built from public records and official sources. Every folder has a README with the method, the checks and the limits. License: CC BY 4.0 unless the folder has its own LICENSE.md.
 
+## Charts
+
+Free to use with credit. Click a chart for the data. All sizes are in [charts](charts).
+
+<p>
+<a href="us-robotaxi-crash-reports"><img src="charts/robotaxi-crash-reports-1.jpg" width="240" alt="51% of reported robotaxi crashes happened while the robotaxi was not moving."></a>
+<a href="us-ev-home-charging-cost-by-state"><img src="charts/ev-home-charging-cost-by-state-1.jpg" width="240" alt="$5.47 drives an EV 100 miles on home power, at the U.S. average."></a>
+<a href="most-ticketed-streets-by-city"><img src="charts/most-ticketed-streets-1.jpg" width="240" alt="394 parking tickets a day on Broadway in Manhattan."></a>
+<a href="us-building-permits-by-county"><img src="charts/building-permits-by-county-1.jpg" width="240" alt="27,203 new homes permitted in Los Angeles County in 11 months, up 38%."></a>
+<a href="parking-lot-hit-and-runs"><img src="charts/parking-lot-hit-and-runs-1.jpg" width="240" alt="76% of the time a parked car was hit in a Denver lot, the driver left."></a>
+<a href="tesla-supercharger-build-times"><img src="charts/supercharger-build-times-1.jpg" width="240" alt="109 days is the middle build time for a U.S. Tesla Supercharger that opened in 2026."></a>
+<a href="nyc-parking-ticket-dismissal-rates"><img src="charts/nyc-parking-ticket-dismissal-rates-1.jpg" width="240" alt="24% of passenger-car tickets that went to a hearing were thrown out."></a>
+<a href="us-construction-site-theft-by-city"><img src="charts/construction-site-theft-1.jpg" width="240" alt="5 PM is the most common start time for a construction site theft. Not midnight."></a>
+<a href="us-snow-plow-days-by-city"><img src="charts/snow-plow-days-by-city-1.jpg" width="240" alt="20.5 days a year Syracuse gets 2 inches of new snow or more. How many does your city get?"></a>
+<a href="food-and-coffee-near-ev-fast-chargers"><img src="charts/food-near-fast-chargers-1.jpg" width="240" alt="91% of U.S. fast chargers have food within a 5-minute walk."></a>
+<a href="us-abandoned-car-response-times"><img src="charts/abandoned-car-response-times-1.jpg" width="240" alt="119 days is how long Pittsburgh takes to close the middle abandoned car report."></a>
+<a href="us-construction-weather-days-by-city"><img src="charts/construction-weather-days-1.jpg" width="240" alt="94 rain days a year in Seattle. How many should your schedule allow?"></a>
+</p>
+
 ## Parking
 
 | Dataset | The question | One finding |
