@@ -1,0 +1,133 @@
+name,state,stalls,construction_first_seen,days_so_far
+"Houston, TX - Bellaire Blvd",TX,4,2026-12-19,5
+"Kissimmee, FL - W Vine St",FL,12,2026-12-17,7
+"San Marcos, TX - I 35 Frontage Rd",TX,16,2026-12-17,7
+"Walla Walla, WA - N 2nd Ave",WA,4,2026-12-17,7
+"Pleasant View, TN",TN,8,2026-12-17,7
+"Sulphur, LA - Pintail St",LA,8,2026-12-15,9
+"Orlando, FL - 3951 Central Florida Pkwy",FL,16,2026-12-15,9
+"Goodyear, AZ - N Bullard Ave",AZ,,2026-12-15,9
+"Austin, TX - US-290",TX,4,2026-12-10,14
+"North Little Rock, AR - MacArthur Dr",AR,8,2026-12-10,14
+"Firebaugh, CA - Panoche Station",CA,232,2026-12-04,20
+"Winter Garden, FL - Daniels Rd",FL,16,2026-12-03,21
+"Dexter, OR",OR,8,2026-12-03,21
+"Miami, FL - NW 7th St",FL,20,2026-11-30,24
+"Culver City, CA - La Cienega Blvd",CA,,2026-11-30,24
+"Colorado Springs, CO - E Cheyenne Mountain Blvd",CO,8,2026-11-24,30
+"Columbia, SC - LeGrand Rd",SC,8,2026-11-21,33
+"Orlando, FL - S Semoran Blvd",FL,16,2026-11-20,34
+"Lebanon, TN",TN,8,2026-11-19,35
+"El Reno, OK",OK,4,2026-11-19,35
+"Van Buren Township, MI",MI,4,2026-11-19,35
+"Amherst, NY",NY,,2026-11-18,36
+"Streetsboro, OH",OH,8,2026-11-17,37
+"Arlington, TX - Eden Rd",TX,4,2026-11-13,41
+"Lake Havasu City, AZ - AZ-95",AZ,,2026-11-08,46
+"Nampa, ID",ID,8,2026-11-07,47
+"Collinsville, IL - N Bluff Rd",IL,8,2026-11-06,48
+"St Clairsville, OH",OH,8,2026-11-05,49
+"Sachse, TX",TX,8,2026-11-01,53
+"East Hartford, CT",CT,8,2026-10-21,64
+"Jacksonville, FL - 7790 Gate Pkwy",FL,15,2026-10-14,71
+"Merced, CA - S Coffee St",CA,4,2026-10-14,71
+"Stockton, CA - E Hammer Ln",CA,16,2026-10-14,71
+"Myrtle Beach, SC - Sayebrook Pkwy",SC,,2026-10-13,72
+"Palm Springs, CA -  Ramon Rd",CA,16,2026-10-12,73
+"Culver City, CA - Jefferson Blvd",CA,24,2026-10-12,73
+"Las Vegas, NV - Boulder Hwy",NV,8,2026-10-09,76
+"Newton Grove, NC",NC,8,2026-10-07,78
+"Denver, CO - S Colorado Blvd",CO,8,2026-10-07,78
+"Mt Pleasant, TX",TX,4,2026-10-07,78
+"Las Vegas, NV - Blue Diamond Rd",NV,24,2026-10-07,78
+"Las Vegas, NV - 8180 Las Vegas Blvd S",NV,,2026-10-06,79
+"Whittier, CA - Whittier Blvd",CA,8,2026-10-06,79
+"Schaumburg, IL - N Roselle Rd",IL,8,2026-10-05,80
+"Miami, FL - SW 112th Ave",FL,24,2026-10-02,83
+"Corona, CA - W 6th St",CA,28,2026-10-01,84
+"Madison, AL - Cleghorn Blvd",AL,,2026-10-01,84
+"Tampa, FL - W Cass St",FL,8,2026-09-30,85
+"Armstrong Creek, WI",WI,4,2026-09-28,87
+"Phoenix, AZ - E Ray Rd",AZ,,2026-09-27,88
+"Savannah, GA - E Victory Dr",GA,8,2026-09-25,90
+"Pooler, GA - 1000 US-80",GA,16,2026-09-24,91
+"Newport, ME",ME,8,2026-09-24,91
+"Arlington, TX - N Collins St",TX,8,2026-09-23,92
+"Naples, FL - Tollgate Blvd",FL,20,2026-09-23,92
+"Grand Prairie, TX - E Mayfield Rd",TX,8,2026-09-22,93
+"Topeka, KS - SW Burlingame Rd",KS,4,2026-09-22,93
+"Killeen, TX - E Central Texas Expy",TX,8,2026-09-21,94
+"Prosper, TX",TX,,2026-09-21,94
+"Binghamton, NY -  Chenango Bridge Rd",NY,8,2026-09-21,94
+"Tomball, TX",TX,16,2026-09-18,97
+"Fresno, CA - S Clovis Ave",CA,,2026-09-11,104
+"Homewood, IL",IL,16,2026-09-09,106
+"Houston, TX - Shearn St",TX,24,2026-08-31,115
+"Cypress, TX",TX,16,2026-08-28,118
+"Houston, TX - Eldridge Pkwy S",TX,48,2026-08-24,122
+"Chicago, IL - S Wentworth Ave",IL,16,2026-08-23,123
+"Moreno Valley, CA - Pigeon Pass Rd",CA,16,2026-08-23,123
+"West Orange, NJ",NJ,8,2026-08-19,127
+"Memphis, TN - US-64",TN,8,2026-08-17,129
+"Campbell, NY",NY,8,2026-08-11,135
+"Orlando, FL - 3100 S Orange Ave",FL,8,2026-08-11,135
+"Paw Paw, MI",MI,12,2026-08-11,135
+"San Bernardino, CA - N Varsity Ave",CA,16,2026-08-10,136
+"Irving, TX - Market Pl Blvd",TX,16,2026-08-10,136
+"Houston, TX - 9762 Katy Fwy",TX,12,2026-08-07,139
+"Buena Park, CA - Artesia Blvd",CA,,2026-08-07,139
+"Rockwall, TX",TX,8,2026-08-05,141
+"Daly City, CA - Serramonte Center",CA,24,2026-08-04,142
+"Laredo, TX - San Dario Ave",TX,12,2026-08-04,142
+"Maspeth, NY",NY,64,2026-07-27,150
+"Rochdale, NY",NY,,2026-07-27,150
+"Waldorf, MD - Western Pkwy",MD,16,2026-07-26,151
+"New Windsor, NY",NY,8,2026-07-25,152
+"Poughkeepsie, NY",NY,8,2026-07-25,152
+"West Lebanon, NH - Glen Rd",NH,20,2026-07-22,155
+"Rehoboth Beach, DE - DE-1",DE,8,2026-07-21,156
+"Brisbane, CA",CA,16,2026-07-17,160
+"Colma, CA",CA,16,2026-07-14,163
+"Dallas, TX - S Polk St",TX,12,2026-07-09,168
+"Weatherford, TX",TX,8,2026-07-04,173
+"Little River, CA",CA,8,2026-07-02,175
+"Torrance, CA - W Knox St",CA,32,2026-07-02,175
+"North Richland Hills, TX - Dick Lewis Dr",TX,8,2026-07-01,176
+"Sanford, FL - Hickman Dr",FL,12,2026-06-26,181
+"Natick, MA",MA,16,2026-06-25,182
+"Gallup, NM - US-491",NM,16,2026-06-25,182
+"Petersburg, VA - Boydton Plank Rd",VA,8,2026-06-25,182
+"Seligman, AZ",AZ,8,2026-06-25,182
+"Clermont, FL",FL,20,2026-06-24,183
+"Burleson, TX - SW Wilshire Blvd",TX,12,2026-06-20,187
+"Pelham, NY",NY,12,2026-06-19,188
+"Moreno Valley, CA - Eucalyptus Ave",CA,16,2026-06-18,189
+"Antioch, CA - Contra Loma Blvd",CA,24,2026-06-09,198
+"Folsom, CA - E Bidwell St",CA,16,2026-06-09,198
+"Front Royal, VA",VA,12,2026-06-03,204
+"Wheat Ridge, CO",CO,12,2026-05-30,208
+"Pembroke Pines, FL - NW 150th Ave",FL,20,2026-05-30,208
+"Pinole, CA - Fitzgerald Dr",CA,16,2026-05-30,208
+"Weston, FL",FL,16,2026-05-30,208
+"Bonita Springs, FL",FL,8,2026-05-26,212
+"Granada Hills, CA - N Balboa Blvd",CA,20,2026-05-23,215
+"Lynnwood, WA - Hwy 99",WA,16,2026-05-18,220
+"Yonkers, NY - Ridge Hill, Cole St Garage",NY,20,2026-05-11,227
+"Milpitas, CA - Serra Way",CA,24,2026-04-20,248
+"Pflugerville, TX",TX,4,2026-04-17,251
+"Renton, WA",WA,24,2026-04-16,252
+"Romulus, MI",MI,32,2026-03-11,288
+"Fort Myers, FL - Daniels Pkwy",FL,20,2026-03-05,294
+"San Francisco, CA - Cambon Dr",CA,16,2026-03-05,294
+"Miami, FL - NE 167th St",FL,8,2026-03-05,294
+"Seattle, WA - SW Morgan St",WA,4,2026-03-02,297
+"College Point, NY",NY,8,2026-01-18,340
+"Brooklyn, NY - Ocean Ave",NY,16,2025-11-26,393
+"Dorchester, MA",MA,8,2025-11-22,397
+"Northridge, CA - Corbin Ave",CA,24,2025-11-03,416
+"Monroe, NY",NY,16,2025-09-13,467
+"Bellflower, CA",CA,16,2025-07-03,539
+"Spring Valley, NY",NY,24,2025-04-28,605
+"Queens, NY - Queens Blvd",NY,20,2024-11-15,769
+"San Germán, PR",PR,8,2024-05-30,938
+"Edison, NJ - 1003 US-1",NJ,16,2023-04-10,1354

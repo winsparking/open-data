@@ -1,0 +1,37 @@
+state,state_name,sites,median_build_days
+ID,Idaho,10,35
+OK,Oklahoma,35,45
+AL,Alabama,9,50
+UT,Utah,20,56
+KS,Kansas,6,66
+TN,Tennessee,19,67
+MO,Missouri,9,68
+WA,Washington,30,70
+GA,Georgia,27,71
+MN,Minnesota,5,72
+IL,Illinois,14,76
+MS,Mississippi,6,76
+NC,North Carolina,12,79
+SC,South Carolina,17,81
+WI,Wisconsin,6,82
+OR,Oregon,19,84
+CO,Colorado,24,84
+IN,Indiana,9,87
+OH,Ohio,7,92
+AK,Alaska,5,95
+NH,New Hampshire,5,102
+FL,Florida,85,104
+AR,Arkansas,6,104
+MI,Michigan,5,110
+NV,Nevada,19,117
+VA,Virginia,31,120
+TX,Texas,75,130
+MA,Massachusetts,8,136
+PA,Pennsylvania,25,137
+NM,New Mexico,8,138
+CA,California,190,142
+AZ,Arizona,18,142
+MD,Maryland,21,145
+NJ,New Jersey,30,146
+CT,Connecticut,7,148
+NY,New York,30,164

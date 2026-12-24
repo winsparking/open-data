@@ -1,0 +1,20 @@
+country_code,country,sites,median_build_days
+FI,Finland,14,20
+NO,Norway,37,36
+TH,Thailand,17,39
+AU,Australia,59,57
+DK,Denmark,12,58
+AT,Austria,13,64
+TR,Turkey,29,64
+FR,France,74,71
+DE,Germany,84,82
+HU,Hungary,11,86
+GB,United Kingdom,58,86
+US,United States,876,108
+RO,Romania,10,135
+IT,Italy,22,156
+PL,Poland,15,160
+CA,Canada,68,162
+ES,Spain,28,220
+TW,Taiwan,14,252
+SE,Sweden,18,426
