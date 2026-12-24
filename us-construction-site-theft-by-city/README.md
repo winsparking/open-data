@@ -1,6 +1,6 @@
 # When Does Construction Site Theft Happen? 9 U.S. Cities
 
-2,559 thefts and break-ins that police recorded at construction sites in nine cities during 2025, by hour, weekday and month. Published by [JOLT Rents](https://joltrents.com). Checked December 24, 2026.
+2,610 thefts and break-ins that police recorded at construction sites in nine cities during 2025, by hour, weekday and month. Published by [JOLT Rents](https://joltrents.com). Checked December 24, 2026.
 
 Charts, full tables and answers: [joltrents.com/data/construction-site-theft/](https://joltrents.com/data/construction-site-theft/)
 
@@ -23,7 +23,7 @@ Charts, full tables and answers: [joltrents.com/data/construction-site-theft/](h
 | Austin, TX | 332 | 33.1 | 160 | 44% | 26% | August |
 | Nashville, TN | 238 | 33.0 | 16 | 35% | 23% | February |
 | Atlanta, GA | 208 | 39.3 | 41 | 34% | 21% | October |
-| Phoenix, AZ | 136 | 8.2 | 27 | 29% | 16% | March |
+| Phoenix, AZ | 187 | 11.2 | 44 | 31% | 19% | March |
 | Chicago, IL | 102 | 3.7 | 42 | 32% | 19% | October |
 | Baltimore, MD | 66 | 11.6 | 25 | 36% | 12% | November |
 
@@ -53,6 +53,10 @@ Each city publishes its police incidents with a code for the kind of place. We k
 ## Limits
 
 Many thefts are never reported. Officers do not always pick the construction-site code, and they may use the street address type instead, so compare the timing first and the city totals second. Start times are often the last time someone saw the property.
+
+## Changes
+
+- **Version 2, December 24, 2026:** corrected Phoenix. Version 1 left out most Phoenix records after mid-September 2025, because the city changed its date format. Phoenix went from 136 to 187. The other eight cities did not change.
 
 ## Sources
 
