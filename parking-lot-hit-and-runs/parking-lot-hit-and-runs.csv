@@ -1,0 +1,7 @@
+city,state,place,crashes,hit_and_runs,pct_hit_and_run
+Chicago,IL,Parking lots,7151,2427,33.9
+Chicago,IL,"Parking lots, a parked car was hit",3744,1791,47.8
+Chicago,IL,Streets and all other places,101969,30453,29.9
+Denver,CO,Parking lots,1732,1124,64.9
+Denver,CO,"Parking lots, a parked car was hit",1113,850,76.4
+Denver,CO,Streets and all other places,15851,5368,33.9

@@ -1,0 +1,11 @@
+city,state,crash_type,parking_lot_crashes,hit_and_runs,pct_hit_and_run
+Chicago,IL,Hit a parked car,3744,1791,47.8
+Chicago,IL,Angle,630,98,15.6
+Chicago,IL,Other,528,121,22.9
+Chicago,IL,Rear to side,520,62,11.9
+Chicago,IL,Hit a fixed object,463,60,13.0
+Chicago,IL,Rear to front,313,57,18.2
+Chicago,IL,Rear end,283,75,26.5
+Chicago,IL,Rear to rear,259,42,16.2
+Chicago,IL,Turning,238,40,16.8
+Chicago,IL,Hit a pedestrian,173,81,46.8

@@ -1,0 +1,15 @@
+city,state,weekday,parking_lot_crashes,hit_and_runs
+Chicago,IL,Monday,1040,375
+Chicago,IL,Tuesday,1027,322
+Chicago,IL,Wednesday,1003,326
+Chicago,IL,Thursday,1011,335
+Chicago,IL,Friday,1108,343
+Chicago,IL,Saturday,1039,377
+Chicago,IL,Sunday,923,349
+Denver,CO,Monday,230,144
+Denver,CO,Tuesday,239,152
+Denver,CO,Wednesday,239,153
+Denver,CO,Thursday,289,176
+Denver,CO,Friday,243,156
+Denver,CO,Saturday,254,182
+Denver,CO,Sunday,238,161
