@@ -1,0 +1,151 @@
+city,state,rank,block,tickets,tickets_per_day
+Los Angeles,CA,1,2000 block of Corinth Ave,3507,9.6
+Los Angeles,CA,2,3000 block of Canyon Lake Dr,3261,8.9
+Los Angeles,CA,3,1300 block of Electric Ave,3141,8.6
+Los Angeles,CA,4,3100 block of Canyon Lake Dr,2858,7.8
+Los Angeles,CA,5,11600 block of San Vicente Blvd,2722,7.5
+Los Angeles,CA,6,600 block of S Hill St,2439,6.7
+Los Angeles,CA,7,1600 block of Irving Tabor Ct,2289,6.3
+Los Angeles,CA,8,11300 block of Mississippi Ave,2221,6.1
+Los Angeles,CA,9,11100 block of Weddington St,2154,5.9
+Los Angeles,CA,10,900 block of W 7th St,2042,5.6
+Los Angeles,CA,11,1100 block of Lemoyne St,2027,5.6
+Los Angeles,CA,12,12100 block of Ventura Blvd,1984,5.4
+Los Angeles,CA,13,100 block of N Larchmont Blvd,1969,5.4
+Los Angeles,CA,14,600 block of S Mariposa Ave,1937,5.3
+Los Angeles,CA,15,700 block of S Figueroa St,1888,5.2
+Los Angeles,CA,16,700 block of S Los Angeles St,1860,5.1
+Los Angeles,CA,17,400 block of S Spring St,1821,5.0
+Los Angeles,CA,18,3100 block of Glendale Blvd,1811,5.0
+Los Angeles,CA,19,1700 block of N Orange Dr,1797,4.9
+Los Angeles,CA,20,2200 block of Corinth Ave,1788,4.9
+Los Angeles,CA,21,1400 block of Edgecliffe Dr,1775,4.9
+Los Angeles,CA,22,600 block of S Main St,1768,4.8
+Los Angeles,CA,23,500 block of S Spring St,1741,4.8
+Los Angeles,CA,24,1100 block of S Grand Ave,1739,4.8
+Los Angeles,CA,25,11000 block of Mccormick St,1689,4.6
+San Francisco,CA,1,First block of Drumm St,7990,21.9
+San Francisco,CA,2,500 block of Terry A Francois Blvd,3392,9.3
+San Francisco,CA,3,2700 block of Mission St,3294,9.0
+San Francisco,CA,4,1100 block of Mission St,2167,5.9
+San Francisco,CA,5,1300 block of Embarcadero N,2078,5.7
+San Francisco,CA,6,First block of Mission St,2059,5.6
+San Francisco,CA,7,1000 block of Mission St,2034,5.6
+San Francisco,CA,8,300 block of 12th St,2007,5.5
+San Francisco,CA,9,1900 block of Mission St,1851,5.1
+San Francisco,CA,10,2100 block of Chestnut St,1846,5.1
+San Francisco,CA,11,First block of Embarcadero N,1740,4.8
+San Francisco,CA,12,500 block of Ellis St,1702,4.7
+San Francisco,CA,13,100 block of Spear St,1688,4.6
+San Francisco,CA,14,700 block of Terry A Francois Blvd,1681,4.6
+San Francisco,CA,15,3200 block of Pierce St,1674,4.6
+San Francisco,CA,16,500 block of Beale St,1672,4.6
+San Francisco,CA,17,900 block of Howard St,1648,4.5
+San Francisco,CA,18,2400 block of California St,1616,4.4
+San Francisco,CA,19,200 block of Channel St,1605,4.4
+San Francisco,CA,20,4000 block of 24th St,1600,4.4
+San Francisco,CA,21,First block of Townsend St,1550,4.2
+San Francisco,CA,22,500 block of Brannan St,1528,4.2
+San Francisco,CA,23,First block of Hoff St,1526,4.2
+San Francisco,CA,24,500 block of Minna St,1389,3.8
+San Francisco,CA,25,400 block of Castro St,1380,3.8
+Baltimore,MD,1,First block of Calvert St,2338,6.4
+Baltimore,MD,2,800 block of Broadway,1758,4.8
+Baltimore,MD,3,800 block of Ann St,1601,4.4
+Baltimore,MD,4,800 block of Battery Ave,1497,4.1
+Baltimore,MD,5,800 block of Aliceanna St,1433,3.9
+Baltimore,MD,6,900 block of Fell St,1324,3.6
+Baltimore,MD,7,First block of Charles St,1226,3.4
+Baltimore,MD,8,800 block of 36th St,1189,3.3
+Baltimore,MD,9,First block of Paca St,1142,3.1
+Baltimore,MD,10,1200 block of Charles St,1138,3.1
+Baltimore,MD,11,400 block of Wolfe St,1126,3.1
+Baltimore,MD,12,600 block of Central Ave,1121,3.1
+Baltimore,MD,13,700 block of Ann St,1074,2.9
+Baltimore,MD,14,600 block of Broadway,1050,2.9
+Baltimore,MD,15,700 block of President St,1040,2.8
+Baltimore,MD,16,First block of Read St,1039,2.8
+Baltimore,MD,17,700 block of Lombard St,1034,2.8
+Baltimore,MD,18,1000 block of Charles St,1020,2.8
+Baltimore,MD,19,800 block of Bond St,1000,2.7
+Baltimore,MD,20,300 block of Warren Ave,941,2.6
+Baltimore,MD,21,500 block of Broadway,936,2.6
+Baltimore,MD,22,300 block of Charles St,897,2.5
+Baltimore,MD,23,1400 block of Point St,872,2.4
+Baltimore,MD,24,1100 block of 36th St,853,2.3
+Baltimore,MD,25,1600 block of Lancaster St,852,2.3
+Cambridge,MA,1,First block of Brattle St,8239,22.6
+Cambridge,MA,2,First block of JFK St,5740,15.7
+Cambridge,MA,3,"City lot 5, Bishop Allen Dr",5319,14.6
+Cambridge,MA,4,"City lot 2, Mt Auburn St",5247,14.4
+Cambridge,MA,5,100 block of Mt Auburn St,5088,13.9
+Cambridge,MA,6,First block of Oxford St,4273,11.7
+Cambridge,MA,7,1100 block of Massachusetts Ave,4218,11.6
+Cambridge,MA,8,First block of Mt Auburn St,4110,11.3
+Cambridge,MA,9,100 block of Fulkerson St,3885,10.6
+Cambridge,MA,10,1700 block of Massachusetts Ave,3813,10.4
+Cambridge,MA,11,1600 block of Massachusetts Ave,3752,10.3
+Cambridge,MA,12,First block of Plympton St,3478,9.5
+Cambridge,MA,13,1200 block of Massachusetts Ave,2762,7.6
+Cambridge,MA,14,200 block of Vassar St,2694,7.4
+Cambridge,MA,15,300 block of Charles St,2653,7.3
+Cambridge,MA,16,First block of First St,2522,6.9
+Cambridge,MA,17,300 block of Main St,2497,6.8
+Cambridge,MA,18,First block of Quincy St,2431,6.7
+Cambridge,MA,19,200 block of B Rdwy,2414,6.6
+Cambridge,MA,20,First block of Church St,2325,6.4
+Cambridge,MA,21,First block of Holyoke St,2233,6.1
+Cambridge,MA,22,First block of Rogers St,2157,5.9
+Cambridge,MA,23,First block of Dunster St,2116,5.8
+Cambridge,MA,24,"City lot 6, Bishop Allen Dr",2022,5.5
+Cambridge,MA,25,First block of Garden St,2012,5.5
+Syracuse,NY,1,200 block of Walnut Pl,693,1.9
+Syracuse,NY,2,100 block of Walnut Pl,579,1.6
+Syracuse,NY,3,300 block of Montgomery St,561,1.5
+Syracuse,NY,4,100 block of Marshall St,516,1.4
+Syracuse,NY,5,300 block of Walnut Pl,432,1.2
+Syracuse,NY,6,200 block of W Jefferson St,431,1.2
+Syracuse,NY,7,700 block of Comstock Ave,406,1.1
+Syracuse,NY,8,600 block of Walnut Ave,392,1.1
+Syracuse,NY,9,200 block of S Warren St,382,1.0
+Syracuse,NY,10,300 block of S Crouse Ave,360,1.0
+Syracuse,NY,11,300 block of Waverly Ave,359,1.0
+Syracuse,NY,12,500 block of Walnut Ave,345,0.9
+Syracuse,NY,13,700 block of Irving Ave,336,0.9
+Syracuse,NY,14,400 block of S Warren St,336,0.9
+Syracuse,NY,15,200 block of W Genesee St,324,0.9
+Syracuse,NY,16,200 block of E Jefferson St,316,0.9
+Syracuse,NY,17,900 block of Walnut Ave,311,0.9
+Syracuse,NY,18,400 block of Montgomery St,301,0.8
+Syracuse,NY,19,400 block of Marshall St,286,0.8
+Syracuse,NY,20,300 block of S Warren St,269,0.7
+Syracuse,NY,21,200 block of Waverly Ave,257,0.7
+Syracuse,NY,22,500 block of S State St,236,0.6
+Syracuse,NY,23,500 block of S Clinton St,236,0.6
+Syracuse,NY,24,300 block of S Salina St,230,0.6
+Syracuse,NY,25,200 block of Prospect Ave,226,0.6
+Everett,WA,1,2900 block of Rockefeller Ave,406,1.1
+Everett,WA,2,2500 block of Colby Ave,390,1.1
+Everett,WA,3,1700 block of Wall St,354,1.0
+Everett,WA,4,1800 block of Wall St,354,1.0
+Everett,WA,5,2900 block of Colby Ave,331,0.9
+Everett,WA,6,2700 block of Colby Ave,328,0.9
+Everett,WA,7,2900 block of Grand Ave,261,0.7
+Everett,WA,8,2700 block of Rockefeller Ave,250,0.7
+Everett,WA,9,2800 block of Rockefeller Ave,250,0.7
+Everett,WA,10,2800 block of Grand Ave,237,0.6
+Everett,WA,11,2800 block of Colby Ave,233,0.6
+Everett,WA,12,2900 block of Hoyt Ave,202,0.6
+Everett,WA,13,1400 block of Wall St,184,0.5
+Everett,WA,14,2900 block of Wetmore Ave,163,0.4
+Everett,WA,15,2800 block of Wetmore Ave,160,0.4
+Everett,WA,16,3000 block of Colby Ave,155,0.4
+Everett,WA,17,1500 block of Wall St,141,0.4
+Everett,WA,18,2800 block of Lombard Ave,137,0.4
+Everett,WA,19,3000 block of Grand Ave,132,0.4
+Everett,WA,20,1900 block of Wall St,120,0.3
+Everett,WA,21,2900 block of Oakes Ave,113,0.3
+Everett,WA,22,2700 block of Hoyt Ave,109,0.3
+Everett,WA,23,3000 block of Wetmore Ave,103,0.3
+Everett,WA,24,2000 block of Wall St,102,0.3
+Everett,WA,25,2700 block of Wetmore Ave,96,0.3
