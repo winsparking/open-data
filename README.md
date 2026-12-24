@@ -7,7 +7,7 @@ Free datasets from [Park Graph](https://parkgraph.com), [ChargingNear.me](https:
 | Dataset | The question | One finding |
 |---|---|---|
 | [nyc-parking-ticket-dismissal-rates](nyc-parking-ticket-dismissal-rates) | Do NYC parking tickets get dismissed? | 24% of passenger-car tickets that went to a hearing were thrown out |
-| [most-ticketed-streets-by-city](most-ticketed-streets-by-city) | Which streets get the most parking tickets? | Broadway in Manhattan got 72,489 tickets in 2025, or 199 a day |
+| [most-ticketed-streets-by-city](most-ticketed-streets-by-city) | Which streets get the most parking tickets? | Broadway in Manhattan got 143,907 tickets in 2025, or 394 a day |
 | [parking-lot-hit-and-runs](parking-lot-hit-and-runs) | How often do drivers leave after a parking lot crash? | 48% of the time in Chicago when a parked car is hit, 76% in Denver |
 | [us-rest-area-overnight-parking-rules](us-rest-area-overnight-parking-rules) | Can you sleep in your car at a rest area? | You can park overnight in 15 states. 8 ban it |
 | [us-holiday-parking-tickets](us-holiday-parking-tickets) | Do they ticket on Christmas, Thanksgiving or Sundays? | New York City wrote 4,386 tickets on Christmas Day 2025. Cambridge wrote 0 |
